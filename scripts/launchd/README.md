@@ -82,7 +82,9 @@ la configurazione precedente è in `ArchiveBox.conf.prima-del-2026-11-28`):
   `DNS`, `LITEPARSE` (testo dei PDF, pochi KB);
 - spenti: `RESPONSES`, `SINGLEFILE`, `WGET`, `CHROME_MHTML`, `DOM`, `MERCURY`, `DEFUDDLE`, `TRAFILATURA`,
   `HTMLTOTEXT`, `ACCESSIBILITY`, `SEO`, `CONSOLELOG`, `CHROME_SCREENCAST`, `PARSE_HTML_URLS`,
-  `PARSE_DOM_OUTLINKS`, `MOBILESIZE`.
+  `PARSE_DOM_OUTLINKS`, `MOBILESIZE`, e `ARCHIVEDOTORG` (spento il 2026-11-28: mandava ogni URL alla Wayback
+  Machine a ogni giro, doppione degli snapshot che chiedono già `archive_sources.py`, `documenti_ufficiali.py`
+  e la sorveglianza, con le chiavi e le pause giuste).
 
 Il primo giro (28.11.2026, 264 URL) occupava 5,3 GB con tutti i formati. Con i formati tenuti, misurati sullo
 stesso giro: 2,9 MB per scheda, 4,5 MB per pagina, 2,1 MB per PDF. Stima con la nuova frequenza: circa
