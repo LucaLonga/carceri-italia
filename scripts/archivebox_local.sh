@@ -5,8 +5,9 @@
 #   ARCHIVEBOX_DATA=~/ArchiveBoxData ./scripts/archivebox_local.sh [--prova]
 #
 # Raccoglie gli URL da:
-#   - sources.yml (archivia: true)                    pagine che cambiano: una copia nuova a ogni lancio
-#   - data/reference/istituti_dap.csv (url_scheda)    le 190 schede trasparenza: una copia nuova a ogni lancio
+#   - sources.yml (archivia: true)                    pagine che cambiano: una copia nuova a ogni lancio (settimanale)
+#   - data/reference/istituti_dap.csv (url_scheda)    le 190 schede trasparenza: una copia nuova solo nei giri
+#                                                     dei primi sette giorni del mese (il primo lunedì, col servizio)
 #   - archive/extra_urls.txt                          documenti e articoli: una copia sola
 #   - data/rassegna/documenti.csv (url), se esiste    documenti ufficiali della rassegna: una copia sola
 #   - ../carceri-italia-redazione/rassegna/*.csv (url), se il repository privato è accanto: rassegna stampa
@@ -15,6 +16,7 @@
 # ArchiveBox non riarchivia un URL già presente: per avere una copia datata delle pagine che cambiano
 # si aggiunge all'indirizzo un frammento con la data (#AAAA-MM-GG), che il server non riceve.
 # Con --prova stampa solo l'elenco e non archivia niente.
+# SCHEDE=si|no|auto (default auto: solo se il giorno del mese è tra 1 e 7). OGGI=AAAA-MM-GG simula una data.
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
@@ -24,16 +26,18 @@ PROVA="${1:-}"
 TMP="$(mktemp)"
 trap 'rm -f "$TMP"' EXIT
 python3 - "$REPO" > "$TMP" <<'PY'
-import csv, datetime, pathlib, sys
+import csv, datetime, os, pathlib, sys
 import yaml
 
 repo = pathlib.Path(sys.argv[1])
-oggi = datetime.date.today().isoformat()
+oggi = os.environ.get("OGGI") or datetime.date.today().isoformat()
+schede = os.environ.get("SCHEDE", "auto")
+con_schede = schede == "si" or (schede == "auto" and int(oggi[8:10]) <= 7)
 datati, una_volta = [], []
 
 datati += [f["url"] for f in yaml.safe_load((repo / "sources.yml").read_text())["fonti"] if f.get("archivia")]
 ref = repo / "data" / "reference" / "istituti_dap.csv"
-if ref.exists():
+if ref.exists() and con_schede:
     datati += [r["url_scheda"] for r in csv.DictReader(ref.open(encoding="utf-8")) if r.get("url_scheda")]
 
 extra = repo / "archive" / "extra_urls.txt"

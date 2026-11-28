@@ -63,6 +63,31 @@ I cloni si creano da soli al primo giro; nei cloni mai commit né push. Lo scrip
 a ogni giro), `archive/extra_urls.txt`, la rassegna pubblica e quella stampa del privato (una copia sola).
 Con `--prova` aggiorna i cloni e conta gli URL senza archiviare.
 
+### Che cosa si archivia e quanto spesso (decisione del 2026-11-28)
+
+| URL | Quando | |
+|---|---|---|
+| fonti di `sources.yml` (13 pagine) | ogni lunedì, copia datata | |
+| 190 schede trasparenza | solo nei giri dei primi sette giorni del mese (il primo lunedì), copia datata | |
+| documenti (`extra_urls.txt`, rassegna pubblica) e articoli (rassegna del privato) | una volta sola | |
+| prova a vuoto del 30.11.2026 | 74 URL: 13 copie datate, 61 già in archivio (saltati) | |
+| prova a vuoto del 7.12.2026 | 264 URL: 203 copie datate (13 + 190 schede) | |
+
+`SCHEDE=si|no|auto` e `OGGI=AAAA-MM-GG` in `archivebox_local.sh` forzano o simulano (per le prove).
+
+**Formati** (impostati con `archivebox config --set …_ENABLED=False` in `~/ArchiveBoxData/ArchiveBox.conf`;
+la configurazione precedente è in `ArchiveBox.conf.prima-del-2026-11-28`):
+- tenuti: WACZ (`ARCHIVEWEBPAGE`), `PDF`, `SCREENSHOT`, un solo testo estratto (`READABILITY`), `FAVICON`,
+  `SSLCERTS`, `HASHES`, `TITLE`; per funzionare restano `CHROME`, `STATICFILE` (i PDF), `HEADERS`, `REDIRECTS`,
+  `DNS`, `LITEPARSE` (testo dei PDF, pochi KB);
+- spenti: `RESPONSES`, `SINGLEFILE`, `WGET`, `CHROME_MHTML`, `DOM`, `MERCURY`, `DEFUDDLE`, `TRAFILATURA`,
+  `HTMLTOTEXT`, `ACCESSIBILITY`, `SEO`, `CONSOLELOG`, `CHROME_SCREENCAST`, `PARSE_HTML_URLS`,
+  `PARSE_DOM_OUTLINKS`, `MOBILESIZE`.
+
+Il primo giro (28.11.2026, 264 URL) occupava 5,3 GB con tutti i formati. Con i formati tenuti, misurati sullo
+stesso giro: 2,9 MB per scheda, 4,5 MB per pagina, 2,1 MB per PDF. Stima con la nuova frequenza: circa
+**11 GB all'anno** (schede 6,7; pagine settimanali 3,0; documenti e articoli nuovi circa 1,2).
+
 Installazione (dal repository di lavoro, una volta; si ripete solo se cambia `archivebox_servizio.sh`):
 
 ```bash
