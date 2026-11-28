@@ -7,7 +7,8 @@
 3. salva:
    - data/raw/schede-trasparenza/latest.csv          campi numerici principali (una riga per istituto)
    - data/raw/schede-trasparenza/AAAA-MM-GG_schede.csv  copia datata, solo se i numeri sono cambiati
-   - data/raw/schede-trasparenza/json/AAAA-MM-GG.json.gz tutto il contenuto di tutte le schede, solo se è cambiato
+   - data/raw/schede-trasparenza/json/AAAA-MM-GG.json.gz tutto il contenuto di tutte le schede: fuori da git, nella
+     release mensile documenti-AAAA-MM se il contenuto è cambiato (json/indice.csv in git)
    - data/raw/schede-trasparenza/struttura/AAAA-MM-GG.json.gz modello comune di sezioni e campi e differenze di
      ogni scheda (struttura_schede.py), solo se la struttura è cambiata
    - data/reference/istituti_dap.csv                 anagrafica ufficiale (codice, MII, indirizzo della scheda, coordinate)
@@ -19,7 +20,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import gzip
 import html as htmllib
 import json
 import re
@@ -27,7 +27,7 @@ import sys
 
 from bs4 import BeautifulSoup
 
-from common import DATA, get, scrivi_gz, to_int, today
+from common import DATA, get, pubblica_in_release, scrivi_gz, sha256, to_int, today
 from struttura_schede import compatta, espandi, file_struttura, leggi, uguali
 
 MAPPA = "https://www.giustizia.it/giustizia/page/it/istituti_penitenziari"
@@ -157,15 +157,6 @@ def riga_numerica(ist: dict, sch: dict) -> dict:
     return out
 
 
-def ultimo_file(cartella, motivo: str):
-    files = sorted(cartella.glob(motivo)) if cartella.exists() else []
-    return files[-1] if files else None
-
-
-def gzip_leggi(p) -> str:
-    return gzip.decompress(p.read_bytes()).decode("utf-8")
-
-
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limite", type=int, default=0, help="solo i primi N istituti (prove)")
@@ -221,12 +212,27 @@ def main() -> int:
     def senza_agg(schede_):
         return [{k: v for k, v in s.items() if k not in ("agg_capienza", "agg_spazi", "semplici")} for s in schede_]
 
-    ultimo_json = ultimo_file(OUT / "json", "*.json.gz")
-    precedente = json.loads(gzip_leggi(ultimo_json))["schede"] if ultimo_json else None
-    if precedente is None or senza_agg(precedente) != senza_agg(schede):
-        scrivi_gz(OUT / "json" / f"{today()}.json.gz",
-                  json.dumps({"scaricato": today(), "istituti": istituti, "schede": schede}, ensure_ascii=False))
-        print("contenuto delle schede cambiato: salvato json")
+    # Il json completo resta fuori da git (json/ è in .gitignore): si scrive sempre in locale (lo legge
+    # estrai_attivita.py) e, se il contenuto è cambiato, va nella release mensile documenti-AAAA-MM.
+    # In git resta json/indice.csv: data, impronta del contenuto, sha256 e dimensione del file, release_url.
+    (OUT / "json").mkdir(exist_ok=True)
+    dest = OUT / "json" / f"{today()}.json.gz"
+    scrivi_gz(dest, json.dumps({"scaricato": today(), "istituti": istituti, "schede": schede}, ensure_ascii=False))
+    impronta = sha256(json.dumps(senza_agg(schede), ensure_ascii=False, sort_keys=True).encode("utf-8"))
+    indice = OUT / "json" / "indice.csv"
+    righe_ind = list(csv.DictReader(indice.open(encoding="utf-8"))) if indice.exists() else []
+    if not righe_ind or righe_ind[-1]["impronta_contenuto"] != impronta:
+        dati = dest.read_bytes()
+        riga = {"data": today(), "impronta_contenuto": impronta, "sha256": sha256(dati), "dimensione": len(dati),
+                "release_url": pubblica_in_release(dest, f"schede-trasparenza_{dest.name}")}
+        with indice.open("a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(riga))
+            if not righe_ind:
+                w.writeheader()
+            w.writerow(riga)
+        print("contenuto delle schede cambiato: json nella release,", riga["release_url"])
+    else:
+        print("contenuto delle schede invariato: json solo in locale")
     # struttura: modello comune + differenze di ogni scheda (struttura_schede.py), compressa; un file nuovo
     # solo se le voci di qualche scheda sono cambiate rispetto all'ultima copia salvata
     (OUT / "struttura").mkdir(exist_ok=True)
