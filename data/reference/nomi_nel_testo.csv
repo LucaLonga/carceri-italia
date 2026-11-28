@@ -221,3 +221,6 @@ FF04,Uccella,luogo_o_soprannome,si,nome comune o di altri luoghi
 AA11,Brissogne,luogo_o_soprannome,no,
 FF36,Trani femminile,luogo_o_soprannome,no,
 FF15;FF36,Trani,luogo_o_soprannome,si,nome comune o di altri luoghi
+HH03,Panzera,luogo_o_soprannome,si,nome di persona (dedica dell'istituto)
+HH08,Barcellona PG,luogo_o_soprannome,no,abbreviazione
+HH08,Barcellona P.G.,luogo_o_soprannome,no,abbreviazione

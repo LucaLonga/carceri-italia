@@ -1,0 +1,43 @@
+anno,grandezza,livello,fonte,voce_nella_fonte,valore,nota
+2019,decessi (tutte le cause),nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Decessi,162,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2020,decessi (tutte le cause),nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Decessi,168,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2021,decessi (tutte le cause),nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Decessi,182,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2022,decessi (tutte le cause),nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Decessi,214,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2023,decessi (tutte le cause),nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Decessi,213,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2024,decessi (tutte le cause),nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Decessi,245,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2025,decessi (tutte le cause),nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Decessi,254,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2019,decessi per cause naturali,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Decessi per cause naturali | valore assoluto,90,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2020,decessi per cause naturali,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Decessi per cause naturali | valore assoluto,93,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2021,decessi per cause naturali,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Decessi per cause naturali | valore assoluto,91,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2022,decessi per cause naturali,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Decessi per cause naturali | valore assoluto,87,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2023,decessi per cause naturali,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Decessi per cause naturali | valore assoluto,122,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2024,decessi per cause naturali,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Decessi per cause naturali | valore assoluto,126,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2025,decessi per cause naturali,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Decessi per cause naturali | valore assoluto,108,"definizioni diverse: il Ministero conta le cause naturali, il Garante tutti i decessi"
+2019,presenza media detenuti,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Totale media detenuti presenti,60610,fonti concordi
+2019,presenza media detenuti,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Presenza media detenuti (*),60610,fonti concordi
+2020,presenza media detenuti,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Totale media detenuti presenti,55445,fonti concordi
+2020,presenza media detenuti,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Presenza media detenuti (*),55445,fonti concordi
+2021,presenza media detenuti,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Totale media detenuti presenti,53758,fonti concordi
+2021,presenza media detenuti,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Presenza media detenuti (*),53758,fonti concordi
+2022,presenza media detenuti,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Totale media detenuti presenti,55269,fonti concordi
+2022,presenza media detenuti,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Presenza media detenuti (*),55269,fonti concordi
+2023,presenza media detenuti,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Totale media detenuti presenti,57967,fonti concordi
+2023,presenza media detenuti,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Presenza media detenuti (*),57967,fonti concordi
+2024,presenza media detenuti,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Totale media detenuti presenti,61507,fonti concordi
+2024,presenza media detenuti,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Presenza media detenuti (*),61507,fonti concordi
+2025,presenza media detenuti,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Totale media detenuti presenti,62841,fonti concordi
+2025,presenza media detenuti,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Presenza media detenuti (*),62841,fonti concordi
+2019,suicidi,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Suicidi,55,fonti diverse: 53 / 55
+2019,suicidi,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Suicidi | valore assoluto,53,fonti diverse: 53 / 55
+2020,suicidi,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Suicidi,62,fonti diverse: 61 / 62
+2020,suicidi,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Suicidi | valore assoluto,61,fonti diverse: 61 / 62
+2021,suicidi,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Suicidi,59,fonti diverse: 57 / 59
+2021,suicidi,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Suicidi | valore assoluto,57,fonti diverse: 57 / 59
+2022,suicidi,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Suicidi,84,fonti concordi
+2022,suicidi,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Suicidi | valore assoluto,84,fonti concordi
+2023,suicidi,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Suicidi,68,fonti diverse: 66 / 68
+2023,suicidi,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Suicidi | valore assoluto,66,fonti diverse: 66 / 68
+2024,suicidi,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Suicidi,84,fonti diverse: 83 / 84
+2024,suicidi,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Suicidi | valore assoluto,83,fonti diverse: 83 / 84
+2025,suicidi,nazionale,"Garante nazionale, Relazione al Parlamento 2026 (dati 2025), Tabella 34",Suicidi,76,fonti diverse: 74 / 76
+2025,suicidi,nazionale,"Ministero della Giustizia, DAP: Eventi critici negli istituti penitenziari - Anni 1992-2025",Suicidi | valore assoluto,74,fonti diverse: 74 / 76
