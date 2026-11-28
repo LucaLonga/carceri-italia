@@ -1,0 +1,22 @@
+anno,regione,presenti_in_lista,prioritari,prioritari_in_ip_sine_titulo,prioritari_in_spdc,non_prioritari,non_prioritari_con_ptri_non_rems,temporaneamente_non_inseribili,non_inseribili_in_ip_cum_titulo,non_inseribili_in_rems_extra_regione,permanenza_meno_6_mesi,permanenza_6_12_mesi,permanenza_oltre_1_anno,permanenza_media_giorni,nuove_assegnazioni,revocati_da_lista,inseriti_in_rems
+2025,Abruzzo,15,1,0,0,0,0,14,1,0,3,5,2,231,7,4,6
+2025,Basilicata,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025,Calabria,59,51,2,1,0,0,8,4,0,1,0,0,154,9,0,1
+2025,Campania,90,14,5,0,44,21,32,17,0,16,5,14,374,26,21,14
+2025,Emilia-Romagna,16,1,0,1,3,0,12,6,0,10,1,4,257,2,6,9
+2025,Friuli-Venezia Giulia,5,0,0,0,0,0,5,2,1,1,0,0,110,1,0,1
+2025,Lazio,161,128,18,12,17,6,16,7,6,10,4,6,291,54,1,19
+2025,Liguria,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+2025,Lombardia,67,41,2,2,0,0,26,19,2,59,14,15,180,23,15,73
+2025,Marche,18,9,1,0,0,0,9,4,0,2,2,2,393,5,3,3
+2025,Molise,3,0,0,0,0,0,3,0,0,1,0,1,211,2,0,2
+2025,P.A. Bolzano,1,1,0,0,0,0,0,0,0,1,0,0,8,0,0,1
+2025,P.A. Trento,8,7,0,3,0,0,1,1,1,5,1,0,109,3,0,6
+2025,Piemonte,61,44,4,2,3,2,14,6,4,10,4,6,271,27,8,12
+2025,Puglia,0,0,0,0,0,0,0,0,0,1,0,0,4,0,0,1
+2025,Sardegna,4,3,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+2025,Sicilia,228,124,1,8,63,8,41,30,0,15,9,19,590,43,19,24
+2025,Toscana,48,28,1,3,0,0,20,11,0,9,5,18,543,15,16,16
+2025,Umbria,18,13,1,3,0,0,5,3,0,1,0,7,1049,4,6,2
+2025,Valle d’Aosta,0,0,0,0,0,0,0,0,0,1,0,0,17,0,0,1
+2025,Veneto,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0

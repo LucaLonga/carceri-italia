@@ -33,11 +33,17 @@ jobs:
         working-directory: scripts
         run: python fetch_serie.py
 
+      - name: Esecuzione penale esterna (DGMC)
+        working-directory: scripts
+        env:
+          GH_TOKEN: ${{ github.token }}   # copie dei PDF nella release documenti-AAAA-MM
+        run: python fetch_uepe.py
+
       - name: Commit solo se qualcosa è cambiato
         run: |
           git config user.name  "raccolta-automatica"
           git config user.email "actions@users.noreply.github.com"
-          git add data/storico data/raw/storico data/serie data/raw/serie
+          git add data/storico data/raw/storico data/serie data/raw/serie archive
           if git diff --cached --quiet; then
             echo "Nessun cambiamento."
           else

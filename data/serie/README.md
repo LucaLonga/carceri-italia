@@ -37,6 +37,22 @@ Una serie che supera 1 MB sta in una cartella con un file per anno (`<serie>/<an
 | `posizione_giuridica_regione/<anno>.csv`, `posizione_giuridica_anni.csv` | in attesa di primo giudizio, condannati non definitivi (appellanti, ricorrenti, misti), definitivi, internati | regione mensile; nazionale annuale | 2019; 2008 | D13 |
 | `madri_asili_nido.csv` | asili nido, ICAM, madri, bambini, detenute in gravidanza | regione | 2019 | D13 |
 
+## Esecuzione penale esterna (DGMC, dati SIEPE degli UEPE)
+
+Raccolta: `scripts/fetch_uepe.py`, dall'elenco `statistiche?selectedNode=0_2_25` (inventario in
+`data/storico/inventario_dgmc.csv`, 36 voci il 2026-11-28). Tutti i PDF sono conservati interi nella release
+mensile, con il testo in `archive/text/dgmc-*.md`.
+
+| File | Contenuto | Livello | Dal |
+|---|---|---|---|
+| `uepe_regione.csv` | soggetti in carico al 31 dicembre per misura: affidamento in prova, detenzione domiciliare, semilibertà, misure sostitutive, libertà vigilata, LPU, sospensione condizionale, messa alla prova, totale. Ogni riga ha `controllo`: 249 su 249 con la somma che torna | regione e nazionale | 2014 |
+| `uepe_ufficio.csv` | dati di flusso: soggetti in carico nell'anno per voce, formato lungo; nazionale ≠ somma degli uffici (un soggetto in più UEPE si conta una volta) | ufficio UEPE (85) e nazionale | 2018 |
+| `uepe_ufficio_da_verificare.csv` | 3 righe con celle vuote nel PDF (L'Aquila, Prato): non indovinate | | |
+
+Le fotografie quindicinali "Adulti in area penale esterna - <data>" sono conservate come documenti, senza
+tabelle [DA FARE se servono].
+
 **Eventi critici**: la serie pubblicata ha solo suicidi e decessi per cause naturali, a livello nazionale.
-Autolesionismi, tentati suicidi, aggressioni e il dettaglio per istituto non ci sono [DA CERCARE: Garante,
-Antigone, risposte alle interrogazioni].
+Autolesionismi, tentati suicidi, aggressioni e il dettaglio per istituto non ci sono. La Relazione 2026 del
+Garante (già in archivio) ha la Tabella 34 "Principali eventi critici - Serie storica 2019-2025" e tabelle per
+istituto (invii in ospedale, sezioni SAI e ATSM, disagio psichico) [DA FARE: estrarle come le REMS].
