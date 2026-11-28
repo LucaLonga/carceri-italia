@@ -230,7 +230,8 @@ def main() -> int:
             if not righe_ind:
                 w.writeheader()
             w.writerow(riga)
-        print("contenuto delle schede cambiato: json nella release,", riga["release_url"])
+        # la verifica (sha256 dell'allegato) e l'eventuale recupero li fa recupera_release.py, passo successivo
+        print("contenuto delle schede cambiato: json caricato nella release,", riga["release_url"])
     else:
         print("contenuto delle schede invariato: json solo in locale")
     # struttura: modello comune + differenze di ogni scheda (struttura_schede.py), compressa; un file nuovo

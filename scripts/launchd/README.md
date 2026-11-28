@@ -55,13 +55,16 @@ il volume esterno: "Operation not permitted", errore 126).
   carceri-italia-redazione/     clone del privato, per gli URL della rassegna stampa (stesso trattamento)
   venv/                         Python con pyyaml
 ~/ArchiveBoxData                archivio ArchiveBox
+~/carceri-italia-release         terza copia dei JSON completi delle schede, dalla release (sha256 verificata)
 ~/Library/Logs/carceri-archivebox.log
 ```
 
 I cloni si creano da soli al primo giro; nei cloni mai commit né push. Lo script lancia
 `carceri-italia/scripts/archivebox_local.sh` del clone: fonti di `sources.yml` e le 190 schede (copia datata
 a ogni giro), `archive/extra_urls.txt`, la rassegna pubblica e quella stampa del privato (una copia sola).
-Con `--prova` aggiorna i cloni e conta gli URL senza archiviare.
+Prima di ArchiveBox, `copia_release_schede.py` scarica dalla release, senza autenticazione, i JSON completi
+delle schede elencati in `data/raw/schede-trasparenza/json/indice.csv` che non ha ancora, verificando la
+sha256 (circa 25 MB l'anno). Con `--prova` aggiorna i cloni e conta gli URL senza archiviare.
 
 ### Che cosa si archivia e quanto spesso (decisione del 2026-11-28)
 
@@ -90,7 +93,8 @@ Il primo giro (28.11.2026, 264 URL) occupava 5,3 GB con tutti i formati. Con i f
 stesso giro: 2,9 MB per scheda, 4,5 MB per pagina, 2,1 MB per PDF. Stima con la nuova frequenza: circa
 **11 GB all'anno** (schede 6,7; pagine settimanali 3,0; documenti e articoli nuovi circa 1,2).
 
-Installazione (dal repository di lavoro, una volta; si ripete solo se cambia `archivebox_servizio.sh`):
+Lo script si aggiorna da solo: a ogni giro, se nel clone c'è una versione diversa, la copia in
+Application Support e riparte con quella. L'installazione si fa una volta:
 
 ```bash
 mkdir -p ~/Library/Application\ Support/carceri-italia

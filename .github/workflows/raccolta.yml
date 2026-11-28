@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  actions: read      # recupera_release.py legge gli artifact dei run precedenti
 
 concurrency:
   group: raccolta
@@ -55,6 +56,36 @@ jobs:
           GH_TOKEN: ${{ github.token }}   # json completo delle schede nella release documenti-AAAA-MM
         run: python fetch_schede.py && python estrai_attivita.py
 
+      # Il json completo delle schede va solo nella release: si verifica che ci sia con la stessa sha256 di
+      # json/indice.csv e si ricaricano quelli mancanti (anche delle settimane passate, dagli artifact).
+      # Se ne manca anche uno il passo fallisce: GitHub manda la mail.
+      - name: JSON delle schede nella release (verifica e recupero)
+        if: github.event.schedule == '17 5 * * 1' || inputs.cosa == 'tutto' || inputs.cosa == 'schede'
+        working-directory: scripts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python recupera_release.py
+
+      - name: JSON delle schede come artifact (solo se qualcosa è fallito)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: schede-json-${{ github.run_id }}
+          path: data/raw/schede-trasparenza/json/*.json.gz
+          retention-days: 90
+          if-no-files-found: ignore
+
+      - name: Come recuperare il JSON (solo se qualcosa è fallito)
+        if: failure()
+        run: |
+          {
+            echo "## JSON delle schede non verificato nella release"
+            echo "Il file è conservato per 90 giorni come artifact \`schede-json-${{ github.run_id }}\` di questo run."
+            echo "- da qui: sezione *Artifacts* in fondo alla pagina del run;"
+            echo "- dal terminale: \`gh run download ${{ github.run_id }} -R ${{ github.repository }} -n schede-json-${{ github.run_id }}\`;"
+            echo "- in automatico: alla prossima raccolta \`recupera_release.py\` lo cerca negli artifact e lo ricarica."
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Tabelle mensili del Ministero
         if: github.event.schedule == '37 5 12 * *' || inputs.cosa == 'tutto' || inputs.cosa == 'ministero'
         working-directory: scripts
@@ -71,6 +102,7 @@ jobs:
         continue-on-error: true   # la Wayback Machine a volte rifiuta: non deve bloccare i dati
 
       - name: Controlli
+        if: always()
         working-directory: scripts
         run: python checks.py
 
