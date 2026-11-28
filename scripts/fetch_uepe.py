@@ -33,7 +33,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 from archive_sources import CAMPI as CAMPI_MANIFEST, MANIFEST, pdf_a_markdown
-from common import ARCHIVE, DATA, ROOT, data_da_titolo, get, pubblica_in_release, release_gia_caricata, scrivi_testo, sha256, to_int, today
+from common import ARCHIVE, DATA, LIMITE_GIT, ROOT, data_da_titolo, get, pubblica_in_release, release_gia_caricata, scrivi_testo, sha256, to_int, today
 
 logging.getLogger("pypdf").setLevel(logging.ERROR)
 
@@ -134,6 +134,27 @@ def serie_uffici(testo: str) -> tuple[list[dict], list[dict]]:
     return righe, incomplete
 
 
+def scrivi_csv(p: Path, cols: list[str], righe: list[dict]) -> None:
+    """Un file solo; se supera il limite di git, una cartella con un file per anno (<nome>/<anno>.csv)."""
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=cols, lineterminator="\n")
+    w.writeheader()
+    w.writerows(righe)
+    cartella = p.with_suffix("")
+    for vecchio in [p, *sorted(cartella.glob("*.csv"))]:
+        vecchio.unlink(missing_ok=True)
+    if len(buf.getvalue().encode("utf-8")) <= 0.9 * LIMITE_GIT:
+        p.write_text(buf.getvalue(), encoding="utf-8")
+        return
+    cartella.mkdir(exist_ok=True)
+    chiave = "anno" if "anno" in cols else "data"
+    for anno in sorted({str(r[chiave])[:4] for r in righe}):
+        with (cartella / f"{anno}.csv").open("w", newline="", encoding="utf-8") as f:
+            ww = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
+            ww.writeheader()
+            ww.writerows(r for r in righe if str(r[chiave])[:4] == anno)
+
+
 def main() -> int:
     voci = inventario()
     INVENTARIO.parent.mkdir(parents=True, exist_ok=True)
@@ -192,10 +213,7 @@ def main() -> int:
                 w = csv.DictWriter(f, fieldnames=["territorio", "voce", "valori_letti", "anni", "nota"])
                 w.writeheader()
                 w.writerows(incomplete)
-        with (DATA / "serie" / uscita).open("w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=cols)
-            w.writeheader()
-            w.writerows(righe)
+        scrivi_csv(DATA / "serie" / uscita, cols, righe)
         print(f"{uscita}: {len(righe)} righe da «{ultima}», {nota}")
     return 0
 

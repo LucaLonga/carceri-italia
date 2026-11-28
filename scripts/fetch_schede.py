@@ -8,7 +8,8 @@
    - data/raw/schede-trasparenza/latest.csv          campi numerici principali (una riga per istituto)
    - data/raw/schede-trasparenza/AAAA-MM-GG_schede.csv  copia datata, solo se i numeri sono cambiati
    - data/raw/schede-trasparenza/json/AAAA-MM-GG.json.gz tutto il contenuto di tutte le schede, solo se è cambiato
-   - data/raw/schede-trasparenza/struttura/AAAA-MM-GG.json gruppi, sezioni e campi di ogni scheda, solo se è cambiata
+   - data/raw/schede-trasparenza/struttura/AAAA-MM-GG.json.gz modello comune di sezioni e campi e differenze di
+     ogni scheda (struttura_schede.py), solo se la struttura è cambiata
    - data/reference/istituti_dap.csv                 anagrafica ufficiale (codice, MII, indirizzo della scheda, coordinate)
 
 La cronologia dei commit di latest.csv è la serie storica.
@@ -27,6 +28,7 @@ import sys
 from bs4 import BeautifulSoup
 
 from common import DATA, get, scrivi_gz, to_int, today
+from struttura_schede import compatta, espandi, file_struttura, leggi, uguali
 
 MAPPA = "https://www.giustizia.it/giustizia/page/it/istituti_penitenziari"
 SCHEDA = "https://www.giustizia.it/giustizia/page/it/dettaglio_scheda_istituto_penitenziario"
@@ -225,15 +227,16 @@ def main() -> int:
         scrivi_gz(OUT / "json" / f"{today()}.json.gz",
                   json.dumps({"scaricato": today(), "istituti": istituti, "schede": schede}, ensure_ascii=False))
         print("contenuto delle schede cambiato: salvato json")
+    # struttura: modello comune + differenze di ogni scheda (struttura_schede.py), compressa; un file nuovo
+    # solo se le voci di qualche scheda sono cambiate rispetto all'ultima copia salvata
     (OUT / "struttura").mkdir(exist_ok=True)
-    ultima_str = ultimo_file(OUT / "struttura", "*.json")
-    strutture = dict(sorted(strutture.items()))
-    if (ultima_str is None or json.loads(ultima_str.read_text())["schede"] != strutture):
-        # una riga per scheda: file leggibile e differenze piccole tra una copia e l'altra
-        righe_str = ",\n".join(f"  {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in strutture.items())
-        (OUT / "struttura" / f"{today()}.json").write_text(
-            f'{{"scaricato": "{today()}", "schede": {{\n{righe_str}\n}}}}\n', encoding="utf-8")
+    salvate = file_struttura(OUT / "struttura")
+    if not salvate or not uguali(espandi(leggi(salvate[-1])), strutture):
+        compatto = compatta(dict(sorted(strutture.items())), today())
+        scrivi_gz(OUT / "struttura" / f"{today()}.json.gz", json.dumps(compatto, ensure_ascii=False, separators=(",", ":")))
         print("struttura delle schede cambiata: salvata copia datata")
+    else:
+        print("struttura delle schede invariata")
 
     ref = DATA / "reference" / "istituti_dap.csv"
     ref.parent.mkdir(parents=True, exist_ok=True)

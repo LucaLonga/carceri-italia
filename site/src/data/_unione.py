@@ -187,10 +187,9 @@ def leggi_ministero(ref: list[dict], avvisi: list[str]) -> tuple[dict, dict]:
                 mappa[k] = r["codice_dap"].strip()
     mesi = {}
     # Tabelle mensili: quelle della raccolta (data/raw/ministero) e quelle rilette dallo storico
-    # (data/storico/per_istituto_mensile.csv, dal 2019). A parità di data vale la raccolta.
+    # (data/storico/per_istituto_mensile/AAAA.csv, dal 2019). A parità di data vale la raccolta.
     sorgenti: dict[str, list[dict]] = {}
-    storico = DATA / "storico" / "per_istituto_mensile.csv"
-    if storico.exists():
+    for storico in sorted((DATA / "storico" / "per_istituto_mensile").glob("*.csv")):
         with storico.open(encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 sorgenti.setdefault(row["data"], []).append(row)

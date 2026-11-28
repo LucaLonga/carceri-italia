@@ -17,7 +17,7 @@ Uscite (data/storico/):
   presenti_semestrali.csv    serie 1991-oggi
   nazionale_mensile.csv      totali nazionali mensili dal 2019 (dalla riga "Totale")
   regionale_mensile.csv      stesse tabelle per regione
-  per_istituto_mensile.csv   capienze per istituto dal 2019 (formato lungo), con controllo sui totali
+  per_istituto_mensile/AAAA.csv  capienze per istituto dal 2019 (formato lungo), un file per anno (limite di 1 MB)
   copertura.csv              per ogni anno dal 2000: che cosa esiste, da dove viene, che cosa manca
 Il grezzo (HTML compresso) va in data/raw/storico/.
 
@@ -234,7 +234,7 @@ def copertura() -> list[dict]:
         return list(csv.DictReader(p.open(encoding="utf-8"))) if p.exists() else []
     sem = leggi(OUT / "presenti_semestrali.csv")
     naz = leggi(OUT / "nazionale_mensile.csv")
-    per_ist = sorted({r["data"] for r in leggi(OUT / "per_istituto_mensile.csv")})
+    per_ist = sorted({r["data"] for p in sorted((OUT / "per_istituto_mensile").glob("*.csv")) for r in leggi(p)})
     schede = sorted(p.name[:10] for p in (DATA / "raw" / "schede-trasparenza").glob("*_schede.csv"))
     ant = leggi(DATA / "antigone" / "visite.csv")
     out = []
@@ -279,7 +279,11 @@ def main() -> None:
         scrivi(OUT / "nazionale_mensile.csv", naz, ["data", "istituti", "capienza_regolamentare", "presenti", "donne", "stranieri", "fonte"])
         scrivi(OUT / "regionale_mensile.csv", reg, ["data", "regione", "istituti", "capienza_regolamentare", "presenti", "donne", "stranieri"])
         pi = per_istituto(voci, errori)
-        scrivi(OUT / "per_istituto_mensile.csv", pi, ["data", "regione", "provincia", "istituto", "tipo", "capienza_regolamentare", "presenti", "donne", "stranieri"])
+        # un file per anno: il file unico supererebbe 1 MB, il limite di git del progetto
+        (OUT / "per_istituto_mensile.csv").unlink(missing_ok=True)
+        for anno in sorted({r["data"][:4] for r in pi}):
+            scrivi(OUT / "per_istituto_mensile" / f"{anno}.csv", [r for r in pi if r["data"][:4] == anno],
+                   ["data", "regione", "provincia", "istituto", "tipo", "capienza_regolamentare", "presenti", "donne", "stranieri"])
     if a.solo_copertura and (OUT / "indice.json").exists():
         errori = json.loads((OUT / "indice.json").read_text(encoding="utf-8")).get("errori", [])  # dell'ultima raccolta completa
     cop = copertura()

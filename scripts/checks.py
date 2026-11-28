@@ -17,6 +17,7 @@ import sys
 import subprocess
 
 from common import DATA, LIMITE_GIT, ROOT, norm_name, today
+from struttura_schede import espandi, file_struttura, leggi
 
 REF = DATA / "reference" / "istituti.csv"
 
@@ -32,12 +33,12 @@ def _voci(schede: dict) -> dict[str, set]:
 
 
 def confronta_strutture() -> list[str]:
-    files = sorted((DATA / "raw" / "schede-trasparenza" / "struttura").glob("*.json"))
+    files = file_struttura(DATA / "raw" / "schede-trasparenza" / "struttura")
     if len(files) < 2:
         return ["\n## Struttura delle schede\n", f"- copie salvate: {len(files)}; niente da confrontare"]
-    prima, dopo = (json.loads(f.read_text(encoding="utf-8"))["schede"] for f in files[-2:])
+    prima, dopo = (espandi(leggi(f)) for f in files[-2:])
     vp, vd = _voci(prima), _voci(dopo)
-    righe = ["\n## Struttura delle schede\n", f"- confronto {files[-2].stem} → {files[-1].stem}"]
+    righe = ["\n## Struttura delle schede\n", f"- confronto {files[-2].name.split('.')[0]} → {files[-1].name.split('.')[0]}"]
     nuove, sparite = sorted(set(vd) - set(vp)), sorted(set(vp) - set(vd))
     righe.append(f"- voci nuove in tutte le schede: {len(nuove)}; voci sparite: {len(sparite)}")
     righe += [f"  - AVVISO nuova: {v} ({len(vd[v])} schede)" for v in nuove]

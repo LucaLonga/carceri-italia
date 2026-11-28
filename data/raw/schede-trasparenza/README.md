@@ -12,7 +12,7 @@ Il Ministero aggiorna le schede ogni giorno e sovrascrive il dato precedente: la
 | `latest.csv` | campi numerici principali, una riga per istituto (`;`) | a ogni raccolta | [verificata] |
 | `AAAA-MM-GG_schede.csv` | copia datata di `latest.csv` | solo se cambiano i numeri | [verificata] |
 | `json/AAAA-MM-GG.json.gz` | tutto il contenuto di tutte le schede: tabelle, sottocampi (nome: valore), campi semplici ("dati aggiornati al") | solo se cambia il contenuto (le date di aggiornamento non contano) | [verificata] |
-| `struttura/AAAA-MM-GG.json` | per ogni scheda, nell'ordine della pagina: gruppo, sezione, tipo (tabella, campi, semplice) e nomi dei campi; una riga per scheda | solo se cambia la struttura | [verificata] |
+| `struttura/AAAA-MM-GG.json.gz` | modello comune delle sezioni (gruppo, sezione, tipo, campi, quante schede le hanno), la sequenza tipica e per ogni scheda solo le differenze (sezioni assenti o in più); formato in `scripts/struttura_schede.py`. Circa 4 KB (il vecchio formato, una lista completa per scheda, pesava 956 KB) | solo se cambia la struttura di qualche scheda | [verificata] |
 | `attivita/*.csv` | tabelle estratte dalla copia json più recente (vedi sotto) | a ogni raccolta | [verificata] |
 
 `data/checks/ultimo.md` confronta le ultime due copie di `struttura/` e segnala come **AVVISO** le voci
