@@ -237,3 +237,58 @@ fonti:
       istituti, posti, presenti, personale, stanze), tabelle mensili del Ministero dal 2019 (bulletines.csv),
       anagrafica degli istituti. Copia, normalizzazione, abbinamento ai codici DAP e confronto con le nostre
       letture in data/esterni/dalla-stella/. Sorvegliato dal repository privato (watchlist dalla-stella-repo).
+
+  - id: saporiti-wired-2024
+    ente: Riccardo Saporiti, inchiesta per Wired.it (ottobre 2024)
+    url: https://github.com/sapomnia/Le-carceri-in-Italia
+    tipo: csv
+    metodo: download (scripts/importa_saporiti_wired.py, a mano; commit d83e820, l'ultimo)
+    frequenza: nessuna (pubblicazione chiusa, 2024-10-27)
+    archivia: true
+    licenza: "CC BY 4.0 (file LICENSE (1).md nel repository). Citare Riccardo Saporiti, Wired.it; per le stanze onData; per gli eventi il Garante nazionale."
+    note: >
+      Stanze non disponibili all'11.10.2024 (estrazione onData, campagna "Liberiamoli tutti"); capienza,
+      presenti e organico di polizia penitenziaria al 30.06.2024 (accesso civico generalizzato); suicidi,
+      tentati suicidi e autolesionismo nel 2024 dal Garante (11.10.2024). Il foglio dei suicidi ha record
+      individuali senza nomi: nel pubblico solo conteggi per istituto, l'originale nel repository privato.
+      In data/esterni/saporiti-wired-2024/ e in data/eventi_critici/confronto_fonti.csv.
+
+  - id: saporiti-monitor
+    ente: Riccardo Saporiti, MonitorCarceriItalia
+    url: https://github.com/sapomnia/MonitorCarceriItalia
+    tipo: csv
+    metodo: download (scripts/importa_saporiti_monitor.py, a mano; legge solo GitHub)
+    frequenza: settimanale alla fonte (lunedì, dal 13.07.2026)
+    archivia: true
+    licenza: "[DA CHIEDERE] nessuna licenza nel repository. Citare Riccardo Saporiti."
+    note: >
+      Fonte di controllo: posti regolamentari, posti non disponibili e presenti di 188 schede DAP, ogni
+      settimana. Confronto con Dalla Stella e con le nostre letture in data/esterni/saporiti-monitor/.
+      Sorvegliato dal repository privato (watchlist saporiti-monitor-repo).
+
+  - id: saporiti-carceri-minorili
+    ente: Riccardo Saporiti
+    url: https://github.com/sapomnia/carceri-minorili
+    tipo: csv
+    metodo: nessuno (solo riferimento)
+    frequenza: "aggiornamenti a mano (ultimo commit 2026-10-25)"
+    archivia: false
+    licenza: "nessuna licenza nel repository"
+    note: >
+      FUORI PERIMETRO: istituti penali per i minorenni (IPM), non compresi in questo progetto (istituti per
+      adulti). Presenze, affollamento, trasferimenti dai report DGMC (31.12.2025-30.09.2026), capienze
+      dal Garante e dal Ministero, confronto con Antigone (ragazzidentro.it). Nessun dato importato.
+
+  - id: un-mistico-giustizia-dashboard
+    ente: progetto repo_italia (un-mistico)
+    url: https://github.com/un-mistico/giustizia-dashboard
+    tipo: csv
+    metodo: nessuno
+    frequenza: "-"
+    archivia: false
+    licenza: "CC BY 4.0 dichiarata (LICENSE.md)"
+    note: >
+      NON USARE COME FONTE (decisione del 2026-11-30). Registrato solo perché non venga rivalutato:
+      data/carceri.csv ha valori annuali arrotondati (es. 61.000 detenuti nel 2019), fonte "DAP / Antigone"
+      senza distinguere, stime ("Stima nov") e un "affollamento effettivo" stimato senza metodo dichiarato.
+
