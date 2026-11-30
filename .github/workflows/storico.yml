@@ -33,11 +33,7 @@ jobs:
         working-directory: scripts
         run: python fetch_serie.py
 
-      - name: Esecuzione penale esterna (DGMC)
-        working-directory: scripts
-        env:
-          GH_TOKEN: ${{ github.token }}   # copie dei PDF nella release documenti-AAAA-MM
-        run: python fetch_uepe.py
+      # Esecuzione penale esterna (DGMC): dal 2026-11-30 nel workflow dgmc (mensile).
 
       - name: Commit solo se qualcosa è cambiato
         run: |

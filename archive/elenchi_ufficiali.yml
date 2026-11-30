@@ -57,3 +57,17 @@ elenchi:
     url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/pubblicazioni_relazioni.page
     link: '(contentId=|\.pdf$)'
     tipo: relazione
+
+  - id: garante-rapporti
+    ente: Garante nazionale
+    ambito: [A, C, D, E]
+    url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/rapporti_interventi.page
+    link: 'contentId=RPT\d+'
+    tipo: rapporto di visita
+
+  - id: garante-fami
+    ente: Garante nazionale (FAMI, rimpatri forzati)
+    ambito: [E]
+    url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/fami.page
+    link: 'contentId=FMR\d+'
+    tipo: rapporto

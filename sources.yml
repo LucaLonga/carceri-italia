@@ -5,6 +5,8 @@
 #   ente        chi la pubblica
 #   ambito      A carceri per adulti, B misure alternative, C REMS, D minori, E migranti (lista).
 #               Fuori da A: solo archivio, serie e sorveglianza, nessuna analisi. Riconoscimento nei testi: scripts/ambito.py
+#   elenco_pubblico  (fuori da A) si = la fonte ha un elenco o un archivio pubblico dei documenti; no = no
+#               (si vede solo l'ultimo, o i dati stanno dentro altri documenti); in note che cosa manca
 #   url         indirizzo da cui si legge o si scarica
 #   tipo        html | pdf | csv | xlsx | looker | flourish
 #   metodo      scrape (script automatico) | download (script scarica il file) | manuale (si ottiene a mano, si tiene copia in data/manual)
@@ -314,4 +316,179 @@ fonti:
       NON USARE COME FONTE (decisione del 2026-11-30). Registrato solo perché non venga rivalutato:
       data/carceri.csv ha valori annuali arrotondati (es. 61.000 detenuti nel 2019), fonte "DAP / Antigone"
       senza distinguere, stime ("Stima nov") e un "affollamento effettivo" stimato senza metodo dichiarato.
+
+  # --- B · Misure alternative ------------------------------------------------
+  - id: dgmc-uepe
+    ente: Ministero della Giustizia, Dipartimento per la giustizia minorile e di comunità (DGMC)
+    ambito: [B]
+    url: https://www.giustizia.it/giustizia/page/it/statistiche?selectedNode=0_2_25
+    tipo: pdf
+    metodo: "scrape (scripts/fetch_uepe.py, workflow storico: mensile dal 2026-11-30)"
+    frequenza: quindicinale (fotografie "Adulti in area penale esterna"), annuale (serie territoriali)
+    archivia: true
+    elenco_pubblico: si
+    licenza: "[VERIFICARE] note legali giustizia.it"
+    note: >
+      Esecuzione penale esterna (UEPE, dati SIEPE): PDF in release, testo in archive/text/, serie in
+      data/serie/uepe_regione.csv e uepe_ufficio.csv. Solo serie, nessuna analisi.
+
+  # --- C · REMS -----------------------------------------------------------------
+  - id: garante-rems-smop
+    ente: Garante nazionale (dati SMOP, Regione Campania)
+    ambito: [C]
+    url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/pubblicazioni_relazioni.page
+    tipo: pdf
+    metodo: download (relazioni al Parlamento, documenti_ufficiali.py) + estrazione a mano (scripts/estrai_rems_garante.py)
+    frequenza: annuale (Relazione al Parlamento)
+    archivia: true
+    elenco_pubblico: "no per i dati SMOP: nessuna pubblicazione propria; stanno solo nelle tabelle della Relazione"
+    licenza: "[VERIFICARE]"
+    note: >
+      Capienza, ospiti e liste d'attesa delle REMS dal sistema SMOP (non pubblico, gestito dalla Regione
+      Campania). Sorvegliate: relazioni (garante-relazioni) e rapporti di visita alle REMS (garante-rapporti).
+      Ministero della Salute: nessuna statistica nazionale pubblica [DA CERCARE].
+
+  # --- D · Minori ------------------------------------------------------------------
+  - id: dgmc-servizi-minorili
+    ente: Ministero della Giustizia, DGMC, Sezione statistica
+    ambito: [D]
+    url: https://www.giustizia.it/giustizia/page/it/statistiche?selectedNode=0_6
+    tipo: pdf
+    metodo: "scrape (scripts/fetch_dgmc_minori.py, workflow storico: mensile)"
+    frequenza: quindicinale ("Minorenni e giovani adulti in carico ai Servizi minorili"); annuale (flussi di IPM, CPA, comunità, USSM, centri diurni); semestrale fino al 2020
+    archivia: true
+    elenco_pubblico: si
+    licenza: "[VERIFICARE] note legali giustizia.it"
+    note: >
+      PDF in release, testo in archive/text/, tabelle in data/minori/ (presenti nei servizi residenziali; IPM per
+      sede: ingressi, presenza media, presenti). VUOTO: il DGMC non pubblica la capienza degli IPM, né nei
+      report quindicinali né nei flussi annuali.
+
+  - id: garante-osservatorio-minori
+    ente: Garante nazionale, Osservatorio penitenziario minori e giovani adulti
+    ambito: [D]
+    url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/approfondimenti.page?metadata_category_frame4=report
+    tipo: pdf
+    metodo: download (elenco garante-report, documenti_ufficiali.py)
+    frequenza: "irregolare (ultimo noto: report al 31.03.2025)"
+    archivia: true
+    elenco_pubblico: si
+    licenza: "[VERIFICARE]"
+    note: >
+      Capienze DGMC degli IPM al 31.03.2025 e presenti al 31 dicembre 2020-2024: l'unica fonte nota della
+      capienza degli IPM (dato del DGMC riportato dal Garante). Copia locale nel repository di Saporiti
+      (fonti/20250331_osservatorio_ipm.pdf) [DA FARE: indirizzo ufficiale nel sito del Garante].
+
+  - id: antigone-ragazzidentro
+    ente: Associazione Antigone, Osservatorio sulla giustizia minorile
+    ambito: [D]
+    url: https://www.ragazzidentro.it/istituti/istituti-penali-per-minorenni/
+    tipo: html
+    metodo: "nessuno per ora (solo riferimento) [DA DECIDERE: raccolta come per l'Osservatorio adulti]"
+    frequenza: dopo ogni visita
+    archivia: false
+    copia_locale: false
+    elenco_pubblico: si
+    licenza: "come Antigone: nessuna licenza dichiarata, solo metadati e link"
+    note: "Schede degli IPM con le capienze rilevate nelle visite (confronto con DGMC e Garante)."
+
+  # --- E · Migranti ----------------------------------------------------------------
+  - id: garante-relazioni-migranti
+    ente: Garante nazionale, Unità privazione della libertà e persone migranti
+    ambito: [E]
+    url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/pubblicazioni_relazioni.page
+    tipo: pdf
+    metodo: download (documenti_ufficiali.py, elenco garante-relazioni)
+    frequenza: annuale
+    archivia: true
+    elenco_pubblico: "si per le relazioni; no per i dati: CPR (capienza, transitati, rimpatriati), locali idonei e camere di sicurezza stanno solo nelle tabelle della Relazione, fonte Dipartimento libertà civili e immigrazione"
+    licenza: "[VERIFICARE]"
+    note: "Tabelle sui CPR, hotspot, centri per la procedura di frontiera, Gjadër, locali idonei. Estrazione [DA FARE]."
+
+  - id: garante-rapporti
+    ente: Garante nazionale
+    ambito: [A, C, D, E]
+    url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/rapporti_interventi.page
+    tipo: pdf
+    metodo: download (documenti_ufficiali.py, elenco garante-rapporti)
+    frequenza: irregolare
+    archivia: true
+    elenco_pubblico: si
+    licenza: "[VERIFICARE]"
+    note: "Rapporti sulle visite a carceri, REMS, CPR, IPM (ad es. CPR di Torino, 26.3.2026)."
+
+  - id: garante-fami-rimpatri
+    ente: Garante nazionale, progetto FAMI "Rimpatri forzati e tutela dei diritti"
+    ambito: [E]
+    url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/fami.page
+    tipo: pdf
+    metodo: download (documenti_ufficiali.py, elenco garante-fami)
+    frequenza: annuale (relazioni sulle operazioni di rimpatrio) e notizie
+    archivia: true
+    elenco_pubblico: si
+    licenza: "[VERIFICARE]"
+    note: "Relazioni e dati sulle operazioni di rimpatrio forzato monitorate."
+
+  - id: interno-centri-immigrazione
+    ente: Ministero dell'Interno, Dipartimento per le libertà civili e l'immigrazione
+    ambito: [E]
+    url: https://www.interno.gov.it/it/temi/immigrazione-e-asilo/sistema-accoglienza-sul-territorio/centri-limmigrazione
+    tipo: html
+    metodo: sorveglianza (watchlist del privato, interno-centri-immigrazione)
+    frequenza: irregolare
+    archivia: true
+    elenco_pubblico: "no: pagina descrittiva con l'elenco delle città sede di CPR (9 al 2026-11-30), senza capienze e senza Gjadër"
+    licenza: "[VERIFICARE] note legali interno.gov.it"
+    note: "robots.txt di interno.gov.it vieta solo cartelle di sistema (2026-11-30)."
+
+  - id: interno-cruscotto-sbarchi
+    ente: Ministero dell'Interno, Dipartimento per le libertà civili e l'immigrazione
+    ambito: [E]
+    url: https://www.interno.gov.it/it/stampa-e-comunicazione/dati-e-statistiche/sbarchi-e-accoglienza-dei-migranti-tutti-i-dati
+    tipo: pdf
+    metodo: "nessuno per ora: la pagina cambia ogni giorno (una issue a settimana sarebbe rumore); raccolta settimanale del PDF [DA DECIDERE]"
+    frequenza: giornaliera
+    archivia: false
+    elenco_pubblico: "no: la pagina tiene solo l'ultimo PDF (cruscotto_statistico_giornaliero_<data>.pdf); nessun archivio pubblico"
+    licenza: "[VERIFICARE]"
+    note: >
+      Sbarchi e accoglienza, non trattenimento: periferico per E. Il PDF del 27.11.2026 (206 KB) non nomina CPR né
+      hotspot nel testo estraibile. Una copia a settimana costerebbe circa 11 MB l'anno.
+
+  - id: interno-decreti-comunicazioni
+    ente: Ministero dell'Interno
+    ambito: [E]
+    url: https://www.interno.gov.it/it/amministrazione-trasparente/disposizioni-generali/atti-generali
+    tipo: html
+    metodo: nessuno
+    frequenza: "-"
+    archivia: false
+    elenco_pubblico: "no: decreti sui CPR e sulle zone di frontiera (es. DM 21.7.2026) e comunicazioni sui posti ('comunicazione 2026') non hanno un elenco pubblico dedicato; si trovano in Gazzetta Ufficiale, Normattiva e nelle relazioni del Garante"
+    licenza: "-"
+    note: "Fonte di riferimento; i decreti si cercano in Gazzetta Ufficiale [DA FARE: sorveglianza della GU per parole chiave]."
+
+  - id: gjader-fonti
+    ente: Ministero della Giustizia (tabelle mensili), Garante nazionale, Ministero dell'Interno
+    ambito: [E]
+    url: https://github.com/LucaLonga/carceri-italia/blob/main/docs/schede/gjader.md
+    tipo: html
+    metodo: manuale (docs/schede/gjader.md, registro dei fatti F-001)
+    frequenza: "-"
+    archivia: false
+    elenco_pubblico: "no: nessuna fonte dedicata; righe nelle tabelle DAP (7 mesi su 93) e tabelle del Garante"
+    licenza: "-"
+    note: "Raccolta delle fonti su Gjadër in docs/schede/gjader.md."
+
+  - id: sospatto-mappa
+    ente: SOS Patto (Studio Legale Oltre)
+    ambito: [E]
+    url: https://www.sospatto.it/mappa-luoghi-detenzione
+    tipo: html
+    metodo: solo sorveglianza nel repository privato (sospatto-mappa-detenzione, sospatto-luoghi, sospatto-giurisprudenza)
+    frequenza: settimanale
+    archivia: false
+    copia_locale: false
+    elenco_pubblico: si
+    licenza: "termini contraddittori (CC BY 4.0 nel piè di pagina, diritti riservati in 'Il progetto') [VERIFICARE]"
+    note: "Nessun dato di SOS Patto in questo repository finché i termini non sono chiari."
 
