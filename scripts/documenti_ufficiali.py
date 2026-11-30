@@ -20,6 +20,7 @@ Uso:  python scripts/documenti_ufficiali.py [--solo ID] [--arretrati N] [--no-wa
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timezone
 import csv
 import re
 import sys
@@ -151,6 +152,8 @@ def conserva(doc: dict, el: dict, titolo: str, usa_wayback: bool) -> str:
             "data": today(), "id": fid, "url": doc["url"], "sha256": h, "dimensione": len(doc["contenuto"]),
             "file": str(dest.relative_to(ROOT)), "release_url": release, "wayback": snap,
             "esito": "salvato (documenti_ufficiali)"})
+    if el.get("rassegna") == "no":  # tabelle statistiche salvate per archivio (es. cruscotto settimanale): niente rassegna
+        return ""
     rid = prossimo_id_rassegna()
     with RASSEGNA.open(encoding="utf-8") as f:
         cols = next(csv.reader(f))
@@ -176,6 +179,9 @@ def main() -> int:
     nuovi_visti, errori = [], []
     for el in carica_elenchi():
         if a.solo and el["id"] != a.solo:
+            continue
+        # elenchi settimanali (es. il cruscotto del Viminale, che cambia ogni giorno): solo il lunedì, o con --solo
+        if el.get("frequenza") == "settimanale" and not a.solo and datetime.now(timezone.utc).weekday() != 0:
             continue
         try:
             docs = documenti_dell_elenco(get(el["url"], pause=2).text, el)

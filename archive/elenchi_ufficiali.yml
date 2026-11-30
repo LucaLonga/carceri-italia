@@ -8,6 +8,8 @@
 #   link    espressione regolare: quali link dell'elenco sono documenti
 #   tipo    tipo della rassegna
 #   tutti_pertinenti  si = nessun filtro per parole chiave (elenchi dedicati)
+#   rassegna  no = si archivia senza riga in data/rassegna/documenti.csv
+#   frequenza  settimanale = solo il lunedì (il workflow documenti gira ogni giorno)
 #   ambito  ambiti che l'elenco può contenere (A-E); quello di ogni documento si calcola dal testo (scripts/ambito.py)
 elenchi:
   - id: min-risposte-interrogazioni
@@ -74,3 +76,14 @@ elenchi:
     link: 'contentId=FMR\d+'
     tipo: rapporto
     tutti_pertinenti: si   # elenco dedicato: ogni documento è nel perimetro (anche PDF scansionati)
+
+  - id: interno-cruscotto-sbarchi
+    ente: Ministero dell'Interno, Dipartimento per le libertà civili e l'immigrazione
+    ambito: [E]
+    url: https://www.interno.gov.it/it/stampa-e-comunicazione/dati-e-statistiche/sbarchi-e-accoglienza-dei-migranti-tutti-i-dati
+    link: 'cruscotto_statistico_giornaliero.*\.pdf$'
+    tipo: tabella statistica
+    tutti_pertinenti: si   # la pagina tiene solo l'ultimo PDF: una copia a settimana è l'unico archivio
+    frequenza: settimanale # solo il lunedì (il PDF cambia ogni giorno)
+    rassegna: "no"          # archivio (manifest, release, testo), non una riga di rassegna a settimana
+

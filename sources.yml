@@ -3,8 +3,8 @@
 # Ogni fonte ha:
 #   id          identificativo stabile (usato nei nomi dei file)
 #   ente        chi la pubblica
-#   ambito      A carceri per adulti, B misure alternative, C REMS, D minori, E migranti (lista).
-#               Fuori da A: solo archivio, serie e sorveglianza, nessuna analisi. Riconoscimento nei testi: scripts/ambito.py
+#   ambito      A carceri per adulti, B fuori dal carcere, C REMS, D minori, E migranti (lista; §3 bis del piano).
+#               A con B dentro e C come passaggio: inchiesta principale. D ed E: per ora solo archivio, serie e sorveglianza. Riconoscimento nei testi: scripts/ambito.py
 #   elenco_pubblico  (fuori da A) si = la fonte ha un elenco o un archivio pubblico dei documenti; no = no
 #               (si vede solo l'ultimo, o i dati stanno dentro altri documenti); in note che cosa manca
 #   url         indirizzo da cui si legge o si scarica
@@ -317,7 +317,7 @@ fonti:
       data/carceri.csv ha valori annuali arrotondati (es. 61.000 detenuti nel 2019), fonte "DAP / Antigone"
       senza distinguere, stime ("Stima nov") e un "affollamento effettivo" stimato senza metodo dichiarato.
 
-  # --- B · Misure alternative ------------------------------------------------
+  # --- B · Fuori dal carcere (misure alternative, detenzione domiciliare, pene sostitutive) ---
   - id: dgmc-uepe
     ente: Ministero della Giustizia, Dipartimento per la giustizia minorile e di comunità (DGMC)
     ambito: [B]
@@ -330,7 +330,7 @@ fonti:
     licenza: "[VERIFICARE] note legali giustizia.it"
     note: >
       Esecuzione penale esterna (UEPE, dati SIEPE): PDF in release, testo in archive/text/, serie in
-      data/serie/uepe_regione.csv e uepe_ufficio.csv. Solo serie, nessuna analisi.
+      data/serie/uepe_regione.csv e uepe_ufficio.csv. Analisi dentro l'inchiesta principale (domanda 15).
 
   # --- C · REMS -----------------------------------------------------------------
   - id: garante-rems-smop
@@ -446,14 +446,14 @@ fonti:
     ambito: [E]
     url: https://www.interno.gov.it/it/stampa-e-comunicazione/dati-e-statistiche/sbarchi-e-accoglienza-dei-migranti-tutti-i-dati
     tipo: pdf
-    metodo: "nessuno per ora: la pagina cambia ogni giorno (una issue a settimana sarebbe rumore); raccolta settimanale del PDF [DA DECIDERE]"
+    metodo: "download settimanale (lunedì) con documenti_ufficiali.py, elenco interno-cruscotto-sbarchi: PDF nella release, testo in archive/text/, nessuna riga di rassegna"
     frequenza: giornaliera
-    archivia: false
+    archivia: true
     elenco_pubblico: "no: la pagina tiene solo l'ultimo PDF (cruscotto_statistico_giornaliero_<data>.pdf); nessun archivio pubblico"
     licenza: "[VERIFICARE]"
     note: >
-      Sbarchi e accoglienza, non trattenimento: periferico per E. Il PDF del 27.11.2026 (206 KB) non nomina CPR né
-      hotspot nel testo estraibile. Una copia a settimana costerebbe circa 11 MB l'anno.
+      Sbarchi e accoglienza (periferico per E). Decisione del 2026-11-30: una copia a settimana, l'unico
+      archivio possibile (il sito tiene solo l'ultimo PDF). Circa 11 MB l'anno. Prima copia: 30.11.2026.
 
   - id: interno-decreti-comunicazioni
     ente: Ministero dell'Interno

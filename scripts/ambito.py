@@ -1,12 +1,13 @@
 """Ambiti del progetto e loro riconoscimento in un testo.
 
   A  carceri per adulti (istituti penitenziari, DAP)
-  B  misure alternative ed esecuzione penale esterna (UEPE, DGMC adulti)
+  B  fuori dal carcere: misure alternative, detenzione domiciliare, pene sostitutive (UEPE, DGMC adulti)
   C  REMS e misure di sicurezza detentive (SMOP)
   D  minori (istituti penali per i minorenni, servizi della giustizia minorile)
   E  persone migranti trattenute (CPR, hotspot, locali idonei, Gjadër)
 
-Fuori da A si fa solo archivio, serie e sorveglianza, nessuna analisi.
+Perimetro e ciclo (§3 bis del piano): B entra nell'inchiesta principale (domanda 15), C come passaggio;
+D ed E per ora solo archivio, serie e sorveglianza (episodi del ciclo dopo la primavera 2027).
 
 ambiti(testo) conta le parole chiave di ogni ambito e restituisce gli ambiti sopra soglia, in ordine A-E. A usa le
 parole chiave di istituti_nel_testo.py (le stesse della pertinenza sul carcere). Le liste B-E sono strette di
@@ -22,7 +23,7 @@ from istituti_nel_testo import punteggio
 
 AMBITI = {
     "A": "carceri per adulti",
-    "B": "misure alternative",
+    "B": "fuori dal carcere",
     "C": "REMS",
     "D": "minori",
     "E": "migranti",
@@ -31,7 +32,7 @@ AMBITI = {
 _PAROLE = {
     "B": [r"misure alternative", r"esecuzione penale esterna", r"\bU\.?L?\.?E\.?P\.?E\.?\b", r"\bUEPE\b",
           r"affidamento in prova", r"detenzione domiciliare", r"messa alla prova", r"semilibert[àa]",
-          r"lavoro di pubblica utilit[àa]", r"sanzioni (?:di comunit[àa]|sostitutive)"],
+          r"lavoro di pubblica utilit[àa]", r"sanzioni (?:di comunit[àa]|sostitutive)", r"pene sostitutive"],
     "C": [r"\bREMS\b", r"residenz[ae] per l'esecuzione delle misure di sicurezza", r"misure? di sicurezza detentiv[ae]",
           r"\bSMOP\b", r"ospedal[ei] psichiatric[oi] giudiziari[oi]", r"\bOPG\b"],
     "D": [r"\bIPM\b", r"istitut[oi] penal[ei] (?:per i )?minor(?:enni|ili)", r"carcer[ei] minoril[ei]",

@@ -1,12 +1,12 @@
 name: dgmc
 
-# Ambiti B (misure alternative) e D (minori): statistiche del Dipartimento per la giustizia minorile e di comunità.
-# Una volta al mese, il 20 (le edizioni quindicinali di fine mese escono intorno al 16 del mese dopo), e a mano.
+# Ambiti B (fuori dal carcere) e D (minori): statistiche del Dipartimento per la giustizia minorile e di comunità.
+# Due volte al mese, il 5 e il 20, come le edizioni quindicinali (escono circa due settimane dopo la data), e a mano.
 # Solo archivio e serie: PDF nella release documenti-AAAA-MM, testo in archive/text/, tabelle in data/serie e
 # data/minori. Le pagine già viste non si riaprono: poche richieste al Ministero (vedi i README).
 on:
   schedule:
-    - cron: "47 5 20 * *"   # giorno 20, 05:47 UTC
+    - cron: "47 5 5,20 * *"   # giorni 5 e 20, 05:47 UTC
   workflow_dispatch:
 
 permissions:
@@ -50,7 +50,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nessun cambiamento."
           else
-            git commit -m "dati: DGMC (misure alternative e minori) del $(date -u +%Y-%m-%d)"
+            git commit -m "dati: DGMC (fuori dal carcere e minori) del $(date -u +%Y-%m-%d)"
             git pull --rebase
             git push
           fi

@@ -6,8 +6,10 @@ Seconda versione del progetto [DV-24.01](https://lucalonga.com/projects/dv-24-01
 era la fotografia di un giorno; qui i dati si raccolgono da soli ogni settimana e ogni mese, e la
 cronologia dei commit diventa la serie storica.
 
-**Perimetro.** L'analisi riguarda le carceri per adulti (ambito A). Dal 2026-11-30 si raccolgono anche, solo
-come archivio, serie e sorveglianza: misure alternative (B), REMS (C), minori (D), persone migranti trattenute (E).
+**Perimetro** (§3 bis del piano, "raccogliere tutto da subito, raccontare una cosa alla volta"). L'inchiesta
+principale riguarda le carceri per adulti (A), con dentro ciò che sta fuori dal carcere (B: misure alternative,
+detenzione domiciliare, pene sostitutive) e un passaggio sulle REMS (C). Minori (D) e persone migranti trattenute (E)
+si raccolgono da subito come archivio, serie e sorveglianza; l'analisi è rimandata agli episodi del ciclo.
 Ambiti, fonti, vuoti e costi in [`docs/ambiti.md`](docs/ambiti.md).
 
 ## Che cosa c'è
@@ -59,7 +61,7 @@ GitHub Actions (`.github/workflows/raccolta.yml`):
 - ogni giorno (`documenti.yml`): documenti ufficiali nuovi e pertinenti dagli elenchi di `archive/elenchi_ufficiali.yml`,
   conservati interi con testo e Wayback, e nuove righe in `data/rassegna/documenti.csv`;
 - ogni tre mesi e a mano (`antigone.yml`): schede dell'Osservatorio di Antigone e abbinamento;
-- il 20 di ogni mese e a mano (`dgmc.yml`): statistiche DGMC su misure alternative (B, UEPE) e minori (D);
+- il 5 e il 20 di ogni mese e a mano (`dgmc.yml`): statistiche DGMC fuori dal carcere (B, UEPE) e minori (D);
 - solo a mano (`storico.yml`): serie storica dal Ministero.
 
 In locale:

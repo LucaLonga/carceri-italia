@@ -1,6 +1,6 @@
 # data/serie
 
-**Ambito**: A (carceri per adulti); B (misure alternative) per `uepe_regione.csv`, `uepe_ufficio.csv`, `uepe_ufficio_da_verificare.csv`: solo serie, nessuna analisi.
+**Ambito**: A (carceri per adulti); B (fuori dal carcere: misure alternative, detenzione domiciliare, pene sostitutive) per `uepe_regione.csv`, `uepe_ufficio.csv`, `uepe_ufficio_da_verificare.csv`; B entra nell'inchiesta principale (domanda 15).
 
 Serie statistiche del Ministero della Giustizia (DAP, Sezione statistica) oltre le capienze, scelte il
 2026-11-28 (proposta e livello di ogni serie in `data/storico/inventario_serie.csv`). Raccolta:

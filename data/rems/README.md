@@ -1,6 +1,6 @@
 # data/rems
 
-**Ambito**: C (REMS e misure di sicurezza detentive): solo archivio e serie, nessuna analisi.
+**Ambito**: C (REMS e misure di sicurezza detentive); un passaggio nell'inchiesta principale (§3 bis del piano).
 
 Residenze per l'esecuzione delle misure di sicurezza (REMS). Non esiste una statistica pubblica nazionale del
 Ministero della Salute [DA CERCARE]; i dati vengono dal **SMOP** (Sistema informativo per il monitoraggio del

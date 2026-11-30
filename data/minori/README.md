@@ -5,7 +5,7 @@ serie, nessuna analisi.
 
 Fonte: Ministero della Giustizia, **Dipartimento per la giustizia minorile e di comunità (DGMC)**, Sezione
 statistica, pagina [statistiche › minorenni](https://www.giustizia.it/giustizia/page/it/statistiche?selectedNode=0_6).
-Raccolta: `scripts/fetch_dgmc_minori.py`, workflow `dgmc` ogni mese (il 20) e a mano.
+Raccolta: `scripts/fetch_dgmc_minori.py`, workflow `dgmc` il 5 e il 20 di ogni mese (le edizioni sono quindicinali) e a mano.
 
 ## Che cosa si raccoglie
 
