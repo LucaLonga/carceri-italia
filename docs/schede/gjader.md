@@ -100,9 +100,4 @@ Che cosa non torna [DA CHIARIRE]:
 
 ## 5. Altre fonti (non ufficiali)
 
-- **SOS Patto**, [mappa dei luoghi di privazione della libertà](https://www.sospatto.it/mappa-luoghi-detenzione), letta il 2026-11-30, dati aggiornati al 2026-11-11 secondo la pagina. Gjadër è un luogo della mappa (tipo "gjader", posizione a livello di comune), con i numeri citati sopra:
-  - 880 posti per la procedura di frontiera (2025);
-  - CPR, capienza 144 e 96 posti effettivi al 31.12.2025;
-  - 273 persone transitate e 59 rimpatriate nel 2025.
-
-  Contenuti dichiarati CC BY 4.0 [VERIFICARE, vedi watchlist del repository privato].
+- **SOS Patto**, [mappa dei luoghi di privazione della libertà](https://www.sospatto.it/mappa-luoghi-detenzione): Gjadër è tra i luoghi della mappa. I suoi dati non si riportano qui finché i termini d'uso del sito sono contraddittori [VERIFICARE]; la mappa è sorvegliata dal repository privato.
