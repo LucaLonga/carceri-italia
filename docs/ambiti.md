@@ -46,6 +46,11 @@ sul carcere per adulti. Lo stesso vale per gli articoli delle testate con filtro
     - decreti e comunicazioni sui posti non hanno un elenco dedicato.
   - CPR (capienza, transitati, rimpatriati) e locali idonei: i dati stanno solo nelle tabelle della Relazione del Garante, con fonte il Dipartimento libertà civili e immigrazione.
 
+## Estrazioni rimandate
+
+- **E · CPR e locali idonei** (decisione del 2026-11-30): le tabelle del Garante su CPR (capienza, transitati, rimpatriati, permanenza) e su locali idonei e camere di sicurezza stanno nelle Relazioni al Parlamento (fonte Dipartimento libertà civili e immigrazione). Sono annotate qui e si estraggono **dopo la primavera 2027**, con l'episodio sull'ambito E. I documenti sono già in archivio.
+- **C · REMS**: la serie degli ospiti per regione è in `data/rems/ospiti_regione.csv` (2021, 2021, 2022, 2025). La Relazione 2024 non ha tabelle SMOP.
+
 ## Costo stimato in più, all'anno
 
 Le stime usano le dimensioni misurate il 2026-11-30 (manifest, testi, durate dei workflow degli ultimi giorni).
