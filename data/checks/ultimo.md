@@ -1,4 +1,4 @@
-# Controlli del 2026-11-28
+# Controlli del 2026-11-30
 
 ## Ministero, tabella al 2026-10-31
 
@@ -9,7 +9,7 @@
 
 - istituti: 190; codici nuovi: nessuno; codici spariti: nessuno
 - righe incoerenti (non disponibili > totale): nessuna
-- totali: {'posti_reg': 51289, 'posti_non_disp': 4804, 'presenti': 66096, 'stanze': 31898}
+- totali: {'posti_reg': 51289, 'posti_non_disp': 4810, 'presenti': 66134, 'stanze': 31898}
 
 ## Struttura delle schede
 
