@@ -1,5 +1,7 @@
 # data/reference
 
+**Ambito**: A (carceri per adulti).
+
 ## istituti.csv: tabella di raccordo degli istituti
 
 Una riga per istituto come lo conta il Ministero nella tabella mensile (189 al 31.10.2026).

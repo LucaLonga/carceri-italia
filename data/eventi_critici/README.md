@@ -1,5 +1,7 @@
 # data/eventi_critici
 
+**Ambito**: A (carceri per adulti); le sezioni A.T.S.M. sono articolazioni per la salute mentale dentro gli istituti, non REMS (C).
+
 Eventi critici, morti e sanità in carcere: **solo aggregati** (per istituto, regione o nazionali). I dati
 individuali, dove esistono (dossier, articoli), stanno solo nel repository privato del progetto.
 Dove le fonti non coincidono si riportano tutti i valori, senza sceglierne uno (`confronto_fonti.csv`).

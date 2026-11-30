@@ -1,5 +1,7 @@
 # data/rassegna
 
+**Ambito**: A-E, riga per riga nella colonna `ambito` (A carceri per adulti, B misure alternative, C REMS, D minori, E migranti; `scripts/ambito.py`).
+
 Rassegna dei **documenti ufficiali**: circolari, risposte alle interrogazioni, relazioni, audizioni, norme,
 sentenze, rapporti di autorità pubbliche. Una riga per documento.
 

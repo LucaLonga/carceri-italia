@@ -1,5 +1,7 @@
 # data/esterni/dalla-stella
 
+**Ambito**: A (carceri per adulti).
+
 Storico delle schede trasparenza del DAP raccolto ogni giorno da **Marco Dalla Stella**, progetto
 *Sovraffollamento carcerario*:
 

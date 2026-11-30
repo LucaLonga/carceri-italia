@@ -1,5 +1,7 @@
 # data/serie
 
+**Ambito**: A (carceri per adulti); B (misure alternative) per `uepe_regione.csv`, `uepe_ufficio.csv`, `uepe_ufficio_da_verificare.csv`: solo serie, nessuna analisi.
+
 Serie statistiche del Ministero della Giustizia (DAP, Sezione statistica) oltre le capienze, scelte il
 2026-11-28 (proposta e livello di ogni serie in `data/storico/inventario_serie.csv`). Raccolta:
 `scripts/fetch_serie.py` (workflow `storico`, a mano, dopo l'aggiornamento dell'inventario). Grezzo

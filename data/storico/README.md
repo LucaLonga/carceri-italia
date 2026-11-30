@@ -1,5 +1,7 @@
 # data/storico
 
+**Ambito**: A (carceri per adulti); B (misure alternative) per `inventario_dgmc.csv`.
+
 Serie storica dal Ministero della Giustizia (DAP, Sezione statistica). Raccolta: `scripts/fetch_storico.py`
 (solo a mano, workflow `storico.yml`). Grezzo in `data/raw/storico/` e `data/raw/ministero/html/`.
 

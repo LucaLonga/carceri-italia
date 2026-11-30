@@ -3,7 +3,8 @@ circolari, relazioni del Commissario e del Garante).
 
 Per ogni documento nuovo di un elenco:
   1. lo scarica e ne estrae il testo (PDF o pagina HTML);
-  2. misura la pertinenza: parole chiave sul carcere (almeno SOGLIA_DOCUMENTI) e istituti citati;
+  2. misura la pertinenza: almeno SOGLIA_DOCUMENTI parole chiave sul carcere per adulti o su uno degli ambiti
+     B-E (scripts/ambito.py: misure alternative, REMS, minori, migranti) e istituti citati; etichetta di ambito;
   3. se è pertinente: copia intera in archive/files/<id>/ (fuori da git) caricata nella release mensile
      documenti-AAAA-MM, testo in archive/text/<id>.md, snapshot Wayback
      (si riusa uno snapshot recente se c'è già), riga in archive/manifest.csv e in data/rassegna/documenti.csv
@@ -32,6 +33,7 @@ from bs4 import BeautifulSoup
 
 from archive_sources import CAMPI as CAMPI_MANIFEST, MANIFEST, html_a_markdown, pdf_a_markdown, wayback
 from common import ARCHIVE, DATA, ROOT, get, pubblica_in_release, release_gia_caricata, scrivi_testo, session, sha256, today
+from ambito import conteggi, etichetta_documento
 from istituti_nel_testo import SOGLIA_DOCUMENTI, codici_dap, punteggio, riconosci
 
 ELENCHI = ARCHIVE / "elenchi_ufficiali.yml"
@@ -79,9 +81,12 @@ def analizza(url: str, pausa: float = 1.0) -> dict:
     certi, ambigui = codici_dap(md)
     nomi = sorted({t["testo"] for t in riconosci(md)})
     p = punteggio(md)
+    c = conteggi(md)
+    # pertinente: carcere per adulti (A) o uno degli ambiti B-E (misure alternative, REMS, minori, migranti)
+    pert = max(c.values()) >= SOGLIA_DOCUMENTI
     return {"url": url, "url_file": url_file, "contenuto": contenuto, "estensione": ".pdf" if pdf else ".html",
             "testo": md, "punteggio": p,
-            "pertinente": p >= SOGLIA_DOCUMENTI, "codici_dap": certi, "codici_dap_ambigui": ambigui,
+            "pertinente": pert, "ambito": etichetta_documento(md) if pert else "", "codici_dap": certi, "codici_dap_ambigui": ambigui,
             "istituti_citati": nomi}
 
 
@@ -152,7 +157,7 @@ def conserva(doc: dict, el: dict, titolo: str, usa_wayback: bool) -> str:
     with RASSEGNA.open("a", newline="", encoding="utf-8") as f:
         csv.DictWriter(f, fieldnames=cols).writerow({
             "id": rid, "data": data_dal_documento(doc["url"], titolo), "ente_o_testata": el["ente"], "tipo": el["tipo"],
-            "titolo": titolo, "url": doc["url"], "wayback": snap if snap.startswith("https://web.archive.org/web/") else "",
+            "ambito": doc.get("ambito", ""), "titolo": titolo, "url": doc["url"], "wayback": snap if snap.startswith("https://web.archive.org/web/") else "",
             "archivebox": "", "file_privato": "", "codici_dap": ";".join(doc["codici_dap"]),
             "temi": DA_COMPILARE, "affermazioni": DA_COMPILARE, "verifica_dati": DA_COMPILARE, "stato_giudiziario": "",
             "nota": f"aggiunto da documenti_ufficiali.py ({el['id']}, {today()}); punteggio {doc['punteggio']}"

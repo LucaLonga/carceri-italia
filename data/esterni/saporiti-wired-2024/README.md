@@ -1,5 +1,7 @@
 # data/esterni/saporiti-wired-2024
 
+**Ambito**: A (carceri per adulti).
+
 Dati dell'inchiesta di **Riccardo Saporiti** sulle carceri italiane per **Wired.it** (ottobre 2024).
 Repository: <https://github.com/sapomnia/Le-carceri-in-Italia>.
 

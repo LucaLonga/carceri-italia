@@ -1,5 +1,7 @@
 # data/raw/schede-trasparenza
 
+**Ambito**: A (carceri per adulti).
+
 Schede trasparenza dei 190 istituti (Ministero della Giustizia, DAP). Raccolta: `scripts/fetch_schede.py`
 ogni lunedì (workflow `raccolta`), poi `scripts/estrai_attivita.py`. Indirizzo di ogni scheda:
 `url_scheda` in `data/reference/istituti_dap.csv`.

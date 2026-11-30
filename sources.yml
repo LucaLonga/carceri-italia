@@ -3,6 +3,8 @@
 # Ogni fonte ha:
 #   id          identificativo stabile (usato nei nomi dei file)
 #   ente        chi la pubblica
+#   ambito      A carceri per adulti, B misure alternative, C REMS, D minori, E migranti (lista).
+#               Fuori da A: solo archivio, serie e sorveglianza, nessuna analisi. Riconoscimento nei testi: scripts/ambito.py
 #   url         indirizzo da cui si legge o si scarica
 #   tipo        html | pdf | csv | xlsx | looker | flourish
 #   metodo      scrape (script automatico) | download (script scarica il file) | manuale (si ottiene a mano, si tiene copia in data/manual)
@@ -18,6 +20,7 @@ fonti:
   # --- Ministero della Giustizia / DAP -------------------------------------
   - id: min-capienze-istituto
     ente: Ministero della Giustizia, DAP, Sezione statistica
+    ambito: [A]
     url: https://www.giustizia.it/giustizia/page/it/statistiche?selectedNode=0_2
     tipo: html
     metodo: scrape
@@ -31,6 +34,7 @@ fonti:
 
   - id: min-capienze-istituto-2026-10
     ente: Ministero della Giustizia, DAP
+    ambito: [A]
     url: https://www.giustizia.it/giustizia/it/mg_1_14_1.page?contentId=SST1527243
     tipo: html
     metodo: scrape
@@ -43,6 +47,7 @@ fonti:
 
   - id: dap-schede-trasparenza
     ente: Ministero della Giustizia, DAP
+    ambito: [A]
     url: https://www.giustizia.it/giustizia/page/it/istituti_penitenziari
     tipo: html
     metodo: scrape
@@ -62,6 +67,7 @@ fonti:
 
   - id: min-regione-residenza
     ente: Ministero della Giustizia, DAP
+    ambito: [A]
     url: https://www.giustizia.it/giustizia/page/it/statistiche?selectedNode=0_2
     tipo: html
     metodo: scrape
@@ -75,6 +81,7 @@ fonti:
   # --- Antigone -------------------------------------------------------------
   - id: antigone-xxii-rapporto
     ente: Associazione Antigone
+    ambito: [A]
     url: https://www.rapportoantigone.it/ventiduesimo-rapporto-sulle-condizioni-di-detenzione/i-numeri-della-detenzione/
     tipo: html
     metodo: download
@@ -86,6 +93,7 @@ fonti:
 
   - id: antigone-xxii-rapporto-pdf
     ente: Associazione Antigone
+    ambito: [A]
     url: https://www.antigone.it/upload/AntigoneXXIIRapporto_TuttoChiuso.pdf
     tipo: pdf
     metodo: download
@@ -97,6 +105,7 @@ fonti:
 
   - id: antigone-looker-osservatorio
     ente: Associazione Antigone
+    ambito: [A]
     url: https://datastudio.google.com/u/0/reporting/67110e79-ceab-4a0c-8a53-b14ea9c98c0f/page/p_5n52diyy4d
     tipo: looker
     metodo: manuale
@@ -112,6 +121,7 @@ fonti:
 
   - id: antigone-looker-breve
     ente: Associazione Antigone
+    ambito: [A]
     url: https://datastudio.google.com/s/uZQebppc_pA
     tipo: looker
     metodo: manuale
@@ -123,6 +133,7 @@ fonti:
   # --- Garante nazionale ----------------------------------------------------
   - id: garante-report-aprile-2026
     ente: Garante nazionale dei diritti delle persone private della libertà personale
+    ambito: [A]
     url: https://www.garantenazionaleprivatiliberta.it/gnpl/resources/cms/documents/Report_aprile_2026.pdf
     tipo: pdf
     metodo: download
@@ -136,6 +147,7 @@ fonti:
   # --- ISTAT ----------------------------------------------------------------
   - id: istat-scheda-qualita-detenuti
     ente: ISTAT
+    ambito: [A, D]
     url: https://www.istat.it/scheda-qualita/detenuti-adulti-e-minori-nel-sistema-penitenziario/
     tipo: html
     metodo: download
@@ -148,6 +160,7 @@ fonti:
 
   - id: istat-storie-dati-2026
     ente: ISTAT
+    ambito: [A]
     url: https://www.istat.it/wp-content/uploads/2026/06/Criminalita-giustizia.pdf
     tipo: pdf
     metodo: download
@@ -159,6 +172,7 @@ fonti:
   # --- Europa ---------------------------------------------------------------
   - id: coe-space-i
     ente: Consiglio d'Europa / Università di Losanna
+    ambito: [A]
     url: https://wp.unil.ch/space/space-i/annual-reports/
     tipo: html
     metodo: download
@@ -173,6 +187,7 @@ fonti:
   # --- Dati del 2024 (progetto DV-24.01) -----------------------------------
   - id: dv-24-01
     ente: Luca Longa
+    ambito: [A]
     url: https://lucalonga.com/projects/dv-24-01
     tipo: html
     metodo: download
@@ -184,6 +199,7 @@ fonti:
   # --- Versione 2 -------------------------------------------------------------
   - id: antigone-osservatorio-schede
     ente: Associazione Antigone, Osservatorio sulle condizioni di detenzione
+    ambito: [A]
     url: https://www.antigone.it/osservatorio_detenzione/regioni
     tipo: html + fogli Google pubblicati (pubhtml, uno per visita)
     metodo: scrape (scripts/fetch_antigone.py, ogni tre mesi)
@@ -201,6 +217,7 @@ fonti:
 
   - id: min-presenti-1991-oggi
     ente: Ministero della Giustizia, DAP, Sezione statistica
+    ambito: [A]
     url: https://www.giustizia.it/giustizia/it/mg_1_14_1.page?contentId=SST165666
     tipo: html
     metodo: scrape (scripts/fetch_storico.py, a mano)
@@ -211,6 +228,7 @@ fonti:
 
   - id: min-presenti-regione-mensile
     ente: Ministero della Giustizia, DAP, Sezione statistica
+    ambito: [A]
     url: https://www.giustizia.it/giustizia/page/it/statistiche?selectedNode=0_2
     tipo: html
     metodo: scrape (scripts/fetch_storico.py, a mano)
@@ -224,6 +242,7 @@ fonti:
   # --- Fonti esterne indipendenti --------------------------------------------
   - id: dalla-stella-schede
     ente: Marco Dalla Stella, progetto "Sovraffollamento carcerario"
+    ambito: [A]
     url: https://github.com/marcodallastella/sovraffollamento_carcerario
     tipo: csv
     metodo: download (scripts/importa_dalla_stella.py, a mano; legge solo GitHub, nessuna richiesta al Ministero)
@@ -240,6 +259,7 @@ fonti:
 
   - id: saporiti-wired-2024
     ente: Riccardo Saporiti, inchiesta per Wired.it (ottobre 2024)
+    ambito: [A]
     url: https://github.com/sapomnia/Le-carceri-in-Italia
     tipo: csv
     metodo: download (scripts/importa_saporiti_wired.py, a mano; commit d83e820, l'ultimo)
@@ -255,6 +275,7 @@ fonti:
 
   - id: saporiti-monitor
     ente: Riccardo Saporiti, MonitorCarceriItalia
+    ambito: [A]
     url: https://github.com/sapomnia/MonitorCarceriItalia
     tipo: csv
     metodo: download (scripts/importa_saporiti_monitor.py, a mano; legge solo GitHub)
@@ -268,6 +289,7 @@ fonti:
 
   - id: saporiti-carceri-minorili
     ente: Riccardo Saporiti
+    ambito: [D]
     url: https://github.com/sapomnia/carceri-minorili
     tipo: csv
     metodo: nessuno (solo riferimento)
@@ -281,6 +303,7 @@ fonti:
 
   - id: un-mistico-giustizia-dashboard
     ente: progetto repo_italia (un-mistico)
+    ambito: [A]
     url: https://github.com/un-mistico/giustizia-dashboard
     tipo: csv
     metodo: nessuno

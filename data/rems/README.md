@@ -1,5 +1,7 @@
 # data/rems
 
+**Ambito**: C (REMS e misure di sicurezza detentive): solo archivio e serie, nessuna analisi.
+
 Residenze per l'esecuzione delle misure di sicurezza (REMS). Non esiste una statistica pubblica nazionale del
 Ministero della Salute [DA CERCARE]; i dati vengono dal **SMOP** (Sistema informativo per il monitoraggio del
 superamento degli OPG, gestito dalla Regione Campania, usato da tutte le regioni tranne la Valle d'Aosta),

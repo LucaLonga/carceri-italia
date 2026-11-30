@@ -1,5 +1,7 @@
 # data/esterni/saporiti-monitor
 
+**Ambito**: A (carceri per adulti).
+
 **Fonte di controllo.** Lettura settimanale delle schede trasparenza DAP (sezione "Capienza e presenze")
 fatta da **Riccardo Saporiti**: <https://github.com/sapomnia/MonitorCarceriItalia>. Ogni lunedì dal
 13.07.2026 legge posti regolamentari, posti non disponibili e detenuti presenti di 188 istituti.

@@ -1,5 +1,7 @@
 # Dati del progetto DV-24.01 (2024)
 
+**Ambito**: A (carceri per adulti).
+
 - `master_2024.csv`: foglio MASTER del dataset 2024 (`Carceri e condizioni detentive - dataset.xlsx`),
   tabella di raccordo tra nomi Antigone e nomi del Ministero, con coordinate geocodificate,
   capienza e presenti del 2024.

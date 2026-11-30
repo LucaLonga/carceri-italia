@@ -1,5 +1,7 @@
 # data/antigone
 
+**Ambito**: A (carceri per adulti).
+
 Visite dell'Osservatorio di Antigone sulle condizioni di detenzione, istituto per istituto.
 Fonte: https://www.antigone.it/osservatorio_detenzione/regioni (schede) e i fogli Google pubblicati
 collegati in fondo a ogni scheda, uno per visita. Raccolta: `scripts/fetch_antigone.py`; abbinamento:
