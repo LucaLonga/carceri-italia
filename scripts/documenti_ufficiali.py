@@ -33,7 +33,7 @@ from bs4 import BeautifulSoup
 
 from archive_sources import CAMPI as CAMPI_MANIFEST, MANIFEST, html_a_markdown, pdf_a_markdown, wayback
 from common import ARCHIVE, DATA, ROOT, get, pubblica_in_release, release_gia_caricata, scrivi_testo, session, sha256, today
-from ambito import conteggi, etichetta_documento
+from ambito import ambiti, conteggi, etichetta_documento
 from istituti_nel_testo import SOGLIA_DOCUMENTI, codici_dap, punteggio, riconosci
 
 ELENCHI = ARCHIVE / "elenchi_ufficiali.yml"
@@ -161,6 +161,7 @@ def conserva(doc: dict, el: dict, titolo: str, usa_wayback: bool) -> str:
             "archivebox": "", "file_privato": "", "codici_dap": ";".join(doc["codici_dap"]),
             "temi": DA_COMPILARE, "affermazioni": DA_COMPILARE, "verifica_dati": DA_COMPILARE, "stato_giudiziario": "",
             "nota": f"aggiunto da documenti_ufficiali.py ({el['id']}, {today()}); punteggio {doc['punteggio']}"
+                    + (f"; {doc['nota_testo']}" if doc.get("nota_testo") else "")
                     + (f"; nomi ambigui: {';'.join(doc['codici_dap_ambigui'])}" if doc["codici_dap_ambigui"] else "")})
     return rid
 
@@ -201,6 +202,18 @@ def main() -> int:
             except Exception as e:  # noqa: BLE001
                 errori.append(f"{u}: {e}")
                 continue
+            if el.get("tutti_pertinenti"):
+                # elenchi dedicati (rapporti di visita, FAMI): ogni documento è nel perimetro, anche se il PDF è
+                # una scansione senza testo; l'ambito dal testo, se c'è, altrimenti dal titolo, altrimenti dall'elenco
+                doc["pertinente"] = True
+                c = conteggi(doc["testo"])
+                if max(c.values()) < SOGLIA_DOCUMENTI:
+                    # dal titolo (in maiuscolo: "Cpr" → CPR); se nomina un ambito B-E, solo quello
+                    dal_titolo = ambiti(docs[u].upper())
+                    fuori_a = [x for x in dal_titolo if x != "A"]
+                    doc["ambito"] = ";".join(fuori_a or dal_titolo or el.get("ambito", ["A"]))
+                    if len(doc["testo"]) < 2000:
+                        doc["nota_testo"] = "PDF senza testo estraibile (scansione?)"
             riga = {"url": u, "elenco": el["id"], "primo_visto": today(), "titolo": docs[u],
                     "punteggio": doc["punteggio"], "codici_dap": ";".join(doc["codici_dap"])}
             if doc["pertinente"]:

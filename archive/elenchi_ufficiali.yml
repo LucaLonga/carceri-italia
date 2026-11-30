@@ -7,6 +7,7 @@
 #   id      lo stesso id della watchlist del repository privato
 #   link    espressione regolare: quali link dell'elenco sono documenti
 #   tipo    tipo della rassegna
+#   tutti_pertinenti  si = nessun filtro per parole chiave (elenchi dedicati)
 #   ambito  ambiti che l'elenco può contenere (A-E); quello di ogni documento si calcola dal testo (scripts/ambito.py)
 elenchi:
   - id: min-risposte-interrogazioni
@@ -64,6 +65,7 @@ elenchi:
     url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/rapporti_interventi.page
     link: 'contentId=RPT\d+'
     tipo: rapporto di visita
+    tutti_pertinenti: si   # elenco dedicato: ogni documento è nel perimetro (anche PDF scansionati)
 
   - id: garante-fami
     ente: Garante nazionale (FAMI, rimpatri forzati)
@@ -71,3 +73,4 @@ elenchi:
     url: https://www.garantenazionaleprivatiliberta.it/gnpl/it/fami.page
     link: 'contentId=FMR\d+'
     tipo: rapporto
+    tutti_pertinenti: si   # elenco dedicato: ogni documento è nel perimetro (anche PDF scansionati)

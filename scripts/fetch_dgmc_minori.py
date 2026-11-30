@@ -49,7 +49,7 @@ def numero(s: str) -> str:
 
 
 def data_titolo(t: str) -> str:
-    m = re.search(r"(\d{1,2})\s+(" + "|".join(MESI) + r")\s+(\d{4})", t, re.I)
+    m = re.search(r"(\d{1,2})\s*(" + "|".join(MESI) + r")\s+(\d{4})", t, re.I)
     if m:
         return f"{m.group(3)}-{MESI[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
     sem = re.search(r"(primo|secondo) semestre (\d{4})", t, re.I)
@@ -61,7 +61,7 @@ def data_titolo(t: str) -> str:
 
 def tipo(t: str) -> str:
     """quindicinale: edizione con data (giorno mese anno); semestrale; annuale (flussi dell'anno)."""
-    if QUINDICINALE.search(t) and re.search(r"\d{1,2}\s+(" + "|".join(MESI) + r")\s+\d{4}", t, re.I):
+    if QUINDICINALE.search(t) and re.search(r"\d{1,2}\s*(" + "|".join(MESI) + r")\s+\d{4}", t, re.I):
         return "quindicinale"
     return "semestrale" if re.search(r"semestre", t, re.I) else "annuale"
 
@@ -159,6 +159,9 @@ def main() -> int:
     manifest = {r["url"]: r for r in csv.DictReader(MANIFEST.open(encoding="utf-8"))} if MANIFEST.exists() else {}
     if a.solo_tabelle:
         voci = list(csv.DictReader(INVENTARIO.open(encoding="utf-8")))
+        for v in voci:  # data e tipo si ricalcolano dal titolo (regole corrette dopo la raccolta)
+            v["data"], v["tipo"] = data_titolo(v["titolo"]), tipo(v["titolo"])
+        scrivi(INVENTARIO, ["data", "tipo", "titolo", "url", "pdf"], voci)
     else:
         noti = {r["url"]: r["pdf"] for r in csv.DictReader(INVENTARIO.open(encoding="utf-8")) if r["pdf"]} if INVENTARIO.exists() else {}
         voci, nuovi = inventario(), 0

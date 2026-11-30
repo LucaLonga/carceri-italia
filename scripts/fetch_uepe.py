@@ -156,17 +156,22 @@ def scrivi_csv(p: Path, cols: list[str], righe: list[dict]) -> None:
 
 
 def main() -> int:
+    # pagine già viste: il PDF è lo stesso, non si riapre la pagina (meno richieste al Ministero)
+    noti = {r["url"]: r["pdf"] for r in csv.DictReader(INVENTARIO.open(encoding="utf-8")) if r.get("pdf")} if INVENTARIO.exists() else {}
     voci = inventario()
     INVENTARIO.parent.mkdir(parents=True, exist_ok=True)
     with INVENTARIO.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["data", "titolo", "url", "pdf"])
         w.writeheader()
         manifest = {r["url"]: r for r in csv.DictReader(MANIFEST.open(encoding="utf-8"))} if MANIFEST.exists() else {}
-        pdf_di = {}
+        pdf_di, nuovi_pdf = {}, 0
         for v in voci:
-            soup = BeautifulSoup(get(v["url"], pause=1.5).text, "lxml")
-            pdf = next((urljoin(v["url"], a["href"]) for a in soup.find_all("a", href=True)
-                        if a["href"].lower().endswith(".pdf")), "")
+            if v["url"] in noti:
+                pdf = noti[v["url"]]
+            else:
+                soup = BeautifulSoup(get(v["url"], pause=1.5).text, "lxml")
+                pdf = next((urljoin(v["url"], a["href"]) for a in soup.find_all("a", href=True)
+                            if a["href"].lower().endswith(".pdf")), "")
             v["pdf"] = pdf
             w.writerow(v)
             if not pdf:
@@ -174,6 +179,7 @@ def main() -> int:
             pdf_di[v["titolo"]] = pdf
             if pdf in manifest:
                 continue
+            nuovi_pdf += 1
             contenuto = get(pdf, pause=1.5).content
             fid = "dgmc-" + re.sub(r"[^a-z0-9]+", "-", Path(pdf).stem.lower()).strip("-")[:70]
             dest = ARCHIVE / "files" / fid / f"{today()}.pdf"
@@ -189,7 +195,10 @@ def main() -> int:
                 csv.DictWriter(fm, fieldnames=CAMPI_MANIFEST).writerow(riga)
             manifest[pdf] = riga
             print("salvato", fid)
-    print(f"voci: {len(voci)}; con PDF: {len(pdf_di)}")
+    print(f"voci: {len(voci)}; con PDF: {len(pdf_di)}; PDF nuovi: {nuovi_pdf}")
+    if not nuovi_pdf and (DATA / "serie" / "uepe_regione.csv").exists() and (DATA / "serie" / "uepe_ufficio.csv").exists():
+        print("nessun PDF nuovo: le serie territoriali non si rileggono")
+        return 0
 
     for livello, chiave, uscita in (("regione", "per regione", "uepe_regione.csv"), ("ufficio", "per ufficio", "uepe_ufficio.csv")):
         edizioni = sorted((t for t in pdf_di if "Dati territoriali " + chiave in t), key=lambda t: re.findall(r"\d{4}", t)[-1])
