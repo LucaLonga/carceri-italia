@@ -4,8 +4,9 @@ Schede trasparenza dei 190 istituti (Ministero della Giustizia, DAP). Raccolta: 
 ogni lunedì (workflow `raccolta`), poi `scripts/estrai_attivita.py`. Indirizzo di ogni scheda:
 `url_scheda` in `data/reference/istituti_dap.csv`.
 
-Il Ministero aggiorna le schede ogni giorno e sovrascrive il dato precedente: la serie esiste solo qui
-(cronologia dei commit e copie datate), sulla Wayback Machine e in ArchiveBox.
+Il Ministero aggiorna le schede ogni giorno e sovrascrive il dato precedente. Lo storico pubblico esiste dal
+5.10.2024 grazie al progetto di Marco Dalla Stella (`data/esterni/dalla-stella/`); le nostre copie partono dal
+24.11.2026: qui (cronologia dei commit e copie datate), sulla Wayback Machine e in ArchiveBox.
 
 | File | Contenuto | Quando cambia | Etichetta |
 |---|---|---|---|

@@ -87,7 +87,9 @@ Il controllo è in `scripts/checks.py` e nell'hook `.githooks/pre-commit`
 Le schede trasparenza hanno un indirizzo stabile (`dettaglio_scheda_istituto_penitenziario?s=<MII>`,
 in `data/reference/istituti_dap.csv`) e si archiviano anche sulla Wayback Machine. (Una versione
 precedente di questo README diceva che si aprivano solo con POST e non erano archiviabili: era sbagliato.)
-Il Ministero sovrascrive i dati ogni giorno: lo storico esiste solo nelle copie.
+Il Ministero sovrascrive i dati ogni giorno. Uno storico pubblico esiste dal 5.10.2024 grazie al progetto
+di Marco Dalla Stella ([sovraffollamentocarcerario.it](https://www.sovraffollamentocarcerario.it/)), importato in
+`data/esterni/dalla-stella/`; le nostre copie partono dal 24.11.2026.
 
 ## Scheda di provenienza
 

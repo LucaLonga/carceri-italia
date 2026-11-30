@@ -55,8 +55,9 @@ fonti:
       e dà posti regolamentari, POSTI NON DISPONIBILI, presenti, numero di stanze e stanze non
       disponibili, dotazioni delle stanze, personale, spazi comuni, corsi, lavoro, attività.
       È la fonte da cui Antigone ricava i "posti disponibili". Esistono dal 2014; il Ministero le
-      aggiorna ogni giorno sovrascrivendo il dato precedente: lo storico esiste solo nelle copie
-      (repository, Wayback per ogni scheda, ArchiveBox). robots.txt di giustizia.it non vieta nulla
+      aggiorna ogni giorno sovrascrivendo il dato precedente. Storico pubblico dal 5.10.2024: progetto di
+      Marco Dalla Stella (voce dalla-stella-schede); nostre copie dal 24.11.2026 (repository, Wayback per
+      ogni scheda, ArchiveBox). robots.txt di giustizia.it non vieta nulla
       (controllato il 2026-11-28).
 
   - id: min-regione-residenza
@@ -219,3 +220,20 @@ fonti:
     note: >
       "Detenuti presenti - aggiornamento al ...": per regione, istituti, capienza regolamentare,
       presenti, donne, stranieri. Prima del 2019 l'archivio online non ha queste tabelle [DA CERCARE].
+
+  # --- Fonti esterne indipendenti --------------------------------------------
+  - id: dalla-stella-schede
+    ente: Marco Dalla Stella, progetto "Sovraffollamento carcerario"
+    url: https://github.com/marcodallastella/sovraffollamento_carcerario
+    tipo: csv
+    metodo: download (scripts/importa_dalla_stella.py, a mano; legge solo GitHub, nessuna richiesta al Ministero)
+    frequenza: giornaliera alla fonte (commit automatici); importazione a mano
+    archivia: true
+    licenza: >
+      [DA CHIEDERE] nessun file di licenza nel repository; il sito sovraffollamentocarcerario.it dice
+      "liberamente riutilizzabili citando la fonte" (2026-11-30). Citazione obbligatoria: Marco Dalla Stella.
+    note: >
+      Storico giornaliero delle schede trasparenza DAP dal 5.10.2024 (outputs/clean/institutes.csv, 190
+      istituti, posti, presenti, personale, stanze), tabelle mensili del Ministero dal 2019 (bulletines.csv),
+      anagrafica degli istituti. Copia, normalizzazione, abbinamento ai codici DAP e confronto con le nostre
+      letture in data/esterni/dalla-stella/. Sorvegliato dal repository privato (watchlist dalla-stella-repo).
