@@ -492,3 +492,17 @@ fonti:
     licenza: "termini contraddittori (CC BY 4.0 nel piè di pagina, diritti riservati in 'Il progetto') [VERIFICARE]"
     note: "Nessun dato di SOS Patto in questo repository finché i termini non sono chiari."
 
+  - id: ondata-liberiamoli-tutti
+    ente: onData, campagna "Liberiamoli tutti!" (datiBeneComune)
+    ambito: [A]
+    url: https://github.com/ondata/liberiamoli-tutti/tree/main/istituti_penitenziari
+    tipo: csv
+    metodo: "download (scripts/importa_ondata.py, a mano; due commit della storia git)"
+    frequenza: nessuna (ultimo aggiornamento 2.7.2025)
+    archivia: true
+    licenza: "CC BY 4.0. Citare: Fonte: Liberiamoli tutti! (https://datibenecomune.substack.com/)"
+    note: >
+      Due fotografie delle schede DAP (dichiarate al 12.9.2024 e al 7.1.2025). Coincidono al 100% con lo storico di
+      Dalla Stella del 9.12.2024 e del 1.7.2025: la data dichiarata non è quella della sezione capienza
+      [DA CHIARIRE]. In data/esterni/ondata/.
+

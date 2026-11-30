@@ -1,0 +1,69 @@
+fotografia,criterio,data_dalla_stella,giorni_di_distanza,campo,confrontate,uguali,diverse
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,posti_reg,190,181,9
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,posti_non_disp,190,111,79
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,presenti,190,6,184
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,pp_eff,190,19,171
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,pp_prev,190,190,0
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,amm_eff,190,101,89
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,amm_prev,190,165,25
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,edu_eff,190,166,24
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,edu_prev,190,190,0
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,stanze,190,0,190
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,stanze_non_disp,190,0,190
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,st_doccia,190,0,190
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,st_bidet,190,0,190
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,st_handicap,190,0,190
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,st_wc_porta,190,0,190
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,st_luce,190,0,190
+2024-09-12,data più vicina a quella dichiarata,2024-10-05,23,st_prese,190,0,190
+2024-09-12,data con più coincidenze,2024-12-09,88,posti_reg,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,posti_non_disp,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,presenti,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,pp_eff,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,pp_prev,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,amm_eff,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,amm_prev,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,edu_eff,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,edu_prev,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,stanze,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,stanze_non_disp,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,st_doccia,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,st_bidet,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,st_handicap,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,st_wc_porta,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,st_luce,190,190,0
+2024-09-12,data con più coincidenze,2024-12-09,88,st_prese,190,190,0
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,posti_reg,190,172,18
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,posti_non_disp,190,94,96
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,presenti,190,18,172
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,pp_eff,190,18,172
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,pp_prev,190,190,0
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,amm_eff,190,37,153
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,amm_prev,190,187,3
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,edu_eff,190,103,87
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,edu_prev,190,189,1
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,stanze,190,176,14
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,stanze_non_disp,190,97,93
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,st_doccia,190,174,16
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,st_bidet,190,181,9
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,st_handicap,190,186,4
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,st_wc_porta,190,177,13
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,st_luce,190,174,16
+2025-01-07,data più vicina a quella dichiarata,2025-01-07,0,st_prese,190,177,13
+2025-01-07,data con più coincidenze,2025-07-01,175,posti_reg,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,posti_non_disp,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,presenti,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,pp_eff,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,pp_prev,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,amm_eff,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,amm_prev,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,edu_eff,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,edu_prev,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,stanze,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,stanze_non_disp,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,st_doccia,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,st_bidet,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,st_handicap,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,st_wc_porta,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,st_luce,190,190,0
+2025-01-07,data con più coincidenze,2025-07-01,175,st_prese,190,190,0
