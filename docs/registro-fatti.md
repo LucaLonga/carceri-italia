@@ -120,3 +120,73 @@ Che cosa smentirebbe i fatti o l'ipotesi:
 - perché compare solo in alcuni mesi;
 - perché le presenze sono vuote;
 - perché a settembre 2026 è fuori dal totale nazionale.
+
+---
+
+## F-002 · Il Ministero smette di aggiornare le schede
+
+**Stato**: aperta, 2026-11-30. Dati: `data/esterni/dalla-stella/schede_ferme.csv` (`scripts/schede_ferme.py`).
+
+### Affermazione e numero
+
+Le schede trasparenza del DAP dovrebbero aggiornarsi ogni giorno. In più periodi la data "dati aggiornati al" resta ferma, per **tutti i 190 istituti insieme**.
+
+1. **38 periodi** in cui la scheda resta ferma, per **142 giorni** in tutto, tra il 5.10.2024 e il 28.11.2026 (785 giorni). [calcolato]
+2. **I più lunghi** [verificata per i due più lunghi, calcolato per gli altri]:
+
+   | Data ferma ("dati aggiornati al") | Giorni senza aggiornamento | Periodo |
+   |---|---|---|
+   | 28.10.2025 | **26** | 29.10 - 23.11.2025 |
+   | 19.09.2026 | **25** | 20.09 - 14.10.2026 |
+   | 21.01.2026 | 11 | 22.01 - 1.02.2026 |
+   | 10.02.2025 | 9 | 11.02 - 19.02.2025 |
+   | 15.06.2026 | 8 | 16.06 - 23.06.2026 |
+
+   Gli altri 33 periodi durano da 1 a 6 giorni.
+3. **Istituti coinvolti**: tutti. In ogni periodo l'ultima data è la stessa per i 190 istituti, e anche la data successiva compare per tutti e 190. [calcolato]
+4. **Letture mancate**: altri 4 buchi dello storico di Dalla Stella (23 giorni) sono letture mancate, almeno in parte, non schede ferme. Il più lungo va dal 13 al 29.11.2024: 17 giorni, con commit in 14. [calcolato]
+
+### Fonti
+
+- **Storico di Marco Dalla Stella**: `outputs/clean/institutes.csv` al commit `57cc1ce`, importato in `data/esterni/dalla-stella/`. Ha una riga per istituto e per data "dati aggiornati al".
+- **Commit del suo repository**: <https://github.com/marcodallastella/sovraffollamento_carcerario/commits/main>, letti con l'API di GitHub il 2026-11-30.
+  - Lo scraper fa un commit ogni giorno.
+  - Nei giorni normali `institutes.csv` cresce di circa 190 righe, per esempio il commit `3962f2e` del 27.10.2025.
+  - Nei giorni di scheda ferma il file è riscritto uguale e il file dei totali non cambia: commit `d4e19df` (5.11.2025), `d8a31e3` (15.11.2025), `f9bcdcc` (25.9.2026), `1081c3a` (5.10.2026).
+- **Conferme indipendenti**:
+  - **29.10-23.11.2025**: snapshot Wayback della scheda di Genova Marassi (`MII152284`) dell'[8.11.2025](https://web.archive.org/web/20251108062939/https://www.giustizia.it/giustizia/it/dettaglio_scheda.page?s=MII152284) e del [22.11.2025](https://web.archive.org/web/20251122103749/https://www.giustizia.it/giustizia/it/dettaglio_scheda.page?s=MII152284). Tutti e due dicono "dati aggiornati al 28/10/2025", con 535 posti, 0 non disponibili e 683 presenti: gli stessi valori di Dalla Stella al 28.10.2025.
+  - **20.09-14.10.2026**: le letture settimanali di Riccardo Saporiti del 21.09, 28.09, 5.10 e 12.10.2026 (`data/esterni/saporiti-monitor/`) danno tutte la scheda "aggiornata al 19/09/2026", con gli stessi valori.
+
+### Metodo ed etichetta
+
+- **Periodi**: i giorni senza data nuova nello storico di Dalla Stella, incrociati con i giorni in cui il suo scraper ha fatto un commit. "Scheda ferma" vuol dire commit in tutti i giorni del buco. [calcolato]
+- **Due periodi più lunghi**: confermati da una seconda fonte indipendente (Wayback, Saporiti). [verificata]
+- **Gli altri**: dedotti solo dai commit. [calcolato]
+
+### Robustezza
+
+- **Alta** per i due periodi più lunghi: tre fonti concordano (storico, commit, conferma indipendente).
+- **Media** per gli altri. Un commit può esserci anche se lo scraper ha letto male. I campioni guardati (file riscritto uguale) vanno nella direzione della scheda ferma, ma non sono stati controllati tutti.
+- **Limite**: si vede solo la data della sezione "Capienza e presenze". Non sappiamo se nei periodi fermi le altre sezioni (personale, stanze) cambiassero.
+
+### Controprova
+
+- **Che cosa smentirebbe il fatto**: una copia della scheda, presa in un giorno dentro un periodo fermo, con una data "dati aggiornati al" più recente di quella ferma. Per esempio uno snapshot Wayback, ArchiveBox o una lettura di terzi.
+- **Per i periodi brevi**: un errore del suo scraper in quei giorni, risolvibile chiedendo i log a Dalla Stella.
+
+### Notiziabilità
+
+- **Nuovo**: non risulta che sia stato notato che il Ministero lascia ferme tutte le schede per settimane [VERIFICARE in rassegna].
+- **Sorprendente**:
+  - due fermi di quasi un mese, a un anno di distanza, sempre in autunno: 29.10-23.11.2025 e 20.09-14.10.2026;
+  - nei giorni fermi il sito mostra dati vecchi come se fossero quelli del giorno.
+- **Rilevante**:
+  - le schede sono la sola fonte pubblica dei posti non disponibili istituto per istituto;
+  - chi le legge in un giorno fermo usa dati vecchi fino a 26 giorni senza saperlo;
+  - incide anche sulle serie: un buco nello storico non è un dato mancante, è un dato fermo.
+
+**Domande per il DAP** (diritto di replica):
+
+- perché le schede non si aggiornano in quei periodi;
+- se i dati sottostanti continuano a essere raccolti;
+- se esiste uno storico interno.
