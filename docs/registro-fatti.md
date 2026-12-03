@@ -208,7 +208,7 @@ Le schede trasparenza dovrebbero aggiornarsi ogni giorno, e lo fanno in blocco, 
    |---|---:|---|---|
    | 28.10.2025 | **26** | 29.10 - 23.11.2025 | MII173259 e MII152284 l'8.11.2025; MII152284 il 22.11.2025 alle 10:37 UTC |
    | 19.09.2026 | **25** | 20.09 - 14.10.2026 | MII176743 il 14.10.2026 alle 20:10 UTC; inoltre Saporiti il 21.09, 28.09, 5.10 e 12.10.2026 |
-   | 12.11.2024 | **17** | 13.11 - 29.11.2024 | MII176743 il 30.11.2024 alle 10:14 UTC |
+   | 12.11.2024 | **17** | 13.11 - 29.11.2024 | 215 copie di 175 istituti tra il 13 e il 29.11, tutte al 12.11; MII176743 il 30.11.2024 alle 10:14 UTC |
    | 21.01.2026 | **11** | 22.01 - 1.02.2026 | MII179237 l'1.02.2026 alle 13:42 UTC; MII180458 il 3.02.2026 alle 04:26 UTC |
    | 10.02.2025 | **9** | 11.02 - 19.02.2025 | MII182919 il 12.02.2025; MII176743 il 19.02.2025 alle 10:06 UTC |
    | 15.06.2026 | **8** | 16.06 - 23.06.2026 | MII178124 il 18.06.2026; MII181079 il 23.06.2026 alle 02:10 UTC |
@@ -218,6 +218,8 @@ Le schede trasparenza dovrebbero aggiornarsi ogni giorno, e lo fanno in blocco, 
 2. **Tre fermi lunghi in tre autunni di fila**: novembre 2024 (17 giorni), ottobre-novembre 2025 (26), settembre-ottobre 2026 (25). [verificata]
    - Il fermo di novembre 2024 era stato letto il 30.11 come "letture mancate" di Dalla Stella, perché il suo scraper aveva commit solo in 14 giorni su 17.
    - La copia Wayback del 30.11.2024 mostra invece la scheda ancora al 12.11: anche lì la scheda era ferma.
+   - Conferma completa: tutte le **215 copie Wayback** lette (175 istituti), prese tra il 13 e il 29.11.2024, riportano "dati aggiornati al 12/11/2024".
+   - Su quelle copie i valori coincidono con Dalla Stella al 12.11 in 3.655 casi su 3.655 (`data/esterni/wayback-schede/`).
 3. **Doppio fermo a febbraio 2026**: dopo il blocco del 22.01-1.02, le schede passano alla data del 2.02 e si fermano di nuovo. Il 5.02.2026 tre copie Wayback (MII176743 alle 09:33 UTC, MII181820 alle 07:41, MII173101 alle 06:20) sono ancora al 2.02. [verificata]
 4. **Due buchi dello storico di Dalla Stella che non sono fermi del Ministero** [verificata]:
    - **21-24.10.2024**: il 23.10 alle 10:11 UTC la scheda di MII176743 è già al 22.10, quindi la scheda si aggiornava ma lo scraper non l'ha letta. Il 30.11 l'avevo classificato come "scheda ferma" in base ai commit: era sbagliato.
