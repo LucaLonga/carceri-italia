@@ -19,7 +19,7 @@ Campi di ogni voce:
 
 ## F-001 · Gjadër nelle statistiche del Ministero
 
-**Stato**: aperta, 2026-11-30. Scheda completa: [`docs/schede/gjader.md`](schede/gjader.md).
+**Stato**: aperta, aggiornata il 2026-12-03 (decreto istitutivo trovato). Scheda completa: [`docs/schede/gjader.md`](schede/gjader.md).
 
 ### Affermazione e numero
 
@@ -60,8 +60,34 @@ Ricerca nei documenti ufficiali già archiviati (`archive/text/`, 97 testi, 2026
   - spiega le righe nelle tabelle del DAP.
 
   Il capitolo del Garante sul CPR (Relazione 2025, cap. 3.2, pp. 245-247) parla solo del CPR.
-- **Esito: l'ipotesi resta [ipotesi].** I documenti confermano che a Gjadër opera personale dell'amministrazione
-  penitenziaria in una "struttura penitenziaria". Non confermano che i 12-24 posti siano quella struttura.
+- **Esito al 2026-11-30: l'ipotesi restava [ipotesi].** I documenti confermavano che a Gjadër opera personale
+  dell'amministrazione penitenziaria in una "struttura penitenziaria", non che i 12-24 posti fossero quella struttura.
+
+**Aggiornamento del 2026-12-03: la struttura penitenziaria esiste per decreto [verificata].**
+
+Il **Decreto ministeriale 4 luglio 2024** "Istituzione della struttura penitenziaria di Gjader – Albania" è nel Bollettino Ufficiale del Ministero della Giustizia n. 18 del 30.9.2024, p. 1:
+
+- [PDF](https://www.bv.ipzs.it/bv-pdf/003/MOD_BP_24_071_183_6762_1.pdf);
+- [Wayback del 24.3.2025](https://web.archive.org/web/20250324052953/https://www.bv.ipzs.it/bv-pdf/003/MOD_BP_24_071_183_6762_1.pdf), con la stessa sha256;
+- copia nella release `documenti-2026-12`, id `min-bollettino-2024-18`; rassegna `doc-0075`.
+
+Che cosa dice il testo:
+
+- **Art. 1**: nell'area del Protocollo Italia-Albania (art. 1, par. 1, lett. c) "è istituita una struttura penitenziaria capace di ospitare un numero massimo di **venti detenuti adulti di sesso maschile**".
+  - È destinata "esclusivamente" ai migranti a cui l'autorità giudiziaria italiana applica la **custodia cautelare in carcere** per reati commessi nelle aree del Protocollo.
+  - È quindi detenzione penale, non trattenimento amministrativo.
+- **Art. 2**: dipende dal DAP, rientra nel Provveditorato regionale per il **Lazio**, l'Abruzzo e il Molise ed è "collegata, sotto il profilo amministrativo e contabile, alla Direzione della **Casa Circondariale "Regina Coeli" di Roma**".
+- **Art. 3**: la dirige un dirigente penitenziario. Ha un nucleo di polizia penitenziaria (art. 3, c. 1, lett. g, legge 14/2024).
+
+Che cosa spiega e che cosa no:
+
+- **Spiegato**:
+  - la riga delle tabelle si chiama ROMA "GJADER" e sta sotto Lazio, provincia RM, tipo CC, perché la struttura è collegata a Regina Coeli;
+  - le tabelle contano una struttura penitenziaria distinta dal CPR e dal centro per la procedura di frontiera.
+- **Non spiegato [DA CHIARIRE]**:
+  - la capienza: il decreto dice al massimo 20; le tabelle dicono 12 (aprile e maggio 2025) e poi 24;
+  - perché la riga compare solo in 7 mesi su 93, sempre con le presenze vuote;
+  - perché a settembre 2026 è fuori dal totale nazionale.
 
 ### Fonti
 

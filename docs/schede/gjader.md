@@ -98,6 +98,28 @@ Che cosa non torna [DA CHIARIRE]:
 - **Capienza**: nelle tabelle del DAP 12 e poi 24 posti, tipo CC, in provincia di Roma. Nei documenti 144 posti di CPR e 880 per la procedura di frontiera; la relazione del Ministero dice 3.000 come massimo. Nessun documento della rassegna spiega a che cosa corrispondano i 12 e i 24 posti delle tabelle.
 - **Date**: nelle tabelle la riga compare ad aprile 2025, il mese in cui il CPR entra in funzione secondo il Garante. Dalla tabella regionale, però, il Lazio ha 15 istituti già da novembre 2024.
 
+## 4 bis. Il decreto istitutivo (aggiunto il 2026-12-03)
+
+**Decreto ministeriale 4 luglio 2024**, "Istituzione della struttura penitenziaria di Gjader – Albania". Bollettino Ufficiale del Ministero della Giustizia n. 18 del 30.9.2024, p. 1:
+
+- [PDF](https://www.bv.ipzs.it/bv-pdf/003/MOD_BP_24_071_183_6762_1.pdf);
+- [Wayback](https://web.archive.org/web/20250324052953/https://www.bv.ipzs.it/bv-pdf/003/MOD_BP_24_071_183_6762_1.pdf);
+- copia: release `documenti-2026-12`, id `min-bollettino-2024-18`.
+
+Che cosa stabilisce:
+
+- **Capienza**: struttura penitenziaria per "un numero massimo di venti detenuti adulti di sesso maschile".
+- **Chi ospita**: solo migranti in custodia cautelare in carcere per reati commessi nelle aree del Protocollo.
+- **Da chi dipende**: dal DAP, dal Provveditorato di Lazio, Abruzzo e Molise; è "collegata, sotto il profilo amministrativo e contabile, alla Direzione della Casa Circondariale "Regina Coeli" di Roma".
+
+Questo spiega nome, regione, provincia e tipo della riga nelle tabelle (ROMA "GJADER", Lazio, RM, CC).
+
+Resta da chiarire [DA CHIARIRE]:
+
+- la capienza: 20 nel decreto, 12 e poi 24 nelle tabelle;
+- l'intermittenza della riga;
+- le presenze vuote.
+
 ## 5. Altre fonti (non ufficiali)
 
 - **SOS Patto**, [mappa dei luoghi di privazione della libertà](https://www.sospatto.it/mappa-luoghi-detenzione): Gjadër è tra i luoghi della mappa. I suoi dati non si riportano qui finché i termini d'uso del sito sono contraddittori [VERIFICARE]; la mappa è sorvegliata dal repository privato.

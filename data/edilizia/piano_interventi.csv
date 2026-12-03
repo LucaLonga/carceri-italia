@@ -1,0 +1,52 @@
+linea,priorita,n,istituto_fonte,codice_dap,posti,gara,progettazione,inizio_lavori,fine_lavori
+1 · progetti DAP (poteri del Commissario),,1,SANTA MARIA CAPUA VETERE CC,FF04,150,concluded,concluded,Dec-25,II Quarter 2027
+1 · progetti DAP (poteri del Commissario),,2,CR CASTELFRANCO EMILIA,BB07,36,concluded,concluded,Oct-25,IV Quarter 2026
+1 · progetti DAP (poteri del Commissario),,3,TRANI CC,FF15,80,concluded,concluded,Apr-26,III Quarter 2027
+1 · progetti DAP (poteri del Commissario),,4,CR REBIBBIA,EE29,100,May 2026,July 26,Dec-26,IV Quarter 2027
+1 · progetti DAP (poteri del Commissario),,5,CC AGRIGENTO,KK19,200,May 2026,July 26,Dec-26,IV Quarter 2027
+1 · progetti DAP (poteri del Commissario),,,CC NUORO,LL08,0,suspended,-,,
+1 · progetti DAP (poteri del Commissario),,,GROSSETO,DD20,0,suspended,-,,
+2 · moduli,prioritario,1,REGGIO EMILIA CC-CR,BB29,48,concluded,ongoing,Sept. 2026,IV Quarter 2026
+2 · moduli,prioritario,2,FROSINONE,EE07,48,concluded,ongoing,Sept. 2026,IV Quarter 2026
+2 · moduli,prioritario,3,VOGHERA CC,BB37,48,concluded,ongoing,Sept. 2026,IV Quarter 2026
+2 · moduli,prioritario,4,BIELLA,AA12,24,concluded,ongoing,Sept. 2026,IV Quarter 2026
+2 · moduli,prioritario,5,PALMI,HH19,24,concluded,ongoing,Sept. 2026,IV Quarter 2026
+2 · moduli,non prioritario,6,L'AQUILA CC,EE11,48,concluded,See note,-,
+2 · moduli,non prioritario,7,MILANO – OPERA,BB39,48,concluded,See note,-,
+2 · moduli,non prioritario,8,ALBA CR,AA26,48,concluded,see note,-,
+2 · moduli,non prioritario,9,AGRIGENTO,KK19,48,concluded,see note,-,
+2 · padiglioni,prioritario,1,ARGHILLA' CC,HH44,120,Nov-25,June 26,Dec 26,IV Quarter 2027
+2 · padiglioni,prioritario,2,SANTA MARIA CAPUA VETERECC,FF04,120,Nov-25,June 26,Dec 26,IV Quarter 2027
+2 · padiglioni,prioritario,3,FERRARA CC,BB08,120,Nov-25,June 26,Dec 26,IV Quarter 2027
+2 · padiglioni,prioritario,4,PERUGIA CC,DD55,120,Nov-25,June 26,Dec 26,IV Quarter 2027
+2 · padiglioni,prioritario,5,ROVIGO CC,CC31,120,Nov-25,June 26,Dec 26,IV Quarter 2027
+2 · padiglioni,prioritario,6,TRAPANI CC,KK03,120,Nov-25,June 26,Dec 26,IV Quarter 2027
+2 · padiglioni,non prioritario,7,ARGHILLA' CC,HH44,120,Nov-25,See note,-,
+2 · padiglioni,non prioritario,8,SALUZZO CR,AA03,120,Nov-25,See note,-,
+2 · padiglioni,non prioritario,9,SECONDIGLIANO CC,FF58,120,Nov-25,See note,-,
+2 · padiglioni,non prioritario,10,TRANI CC,FF15,120,Nov-25,See note,-,
+2 · padiglioni,non prioritario,11,PAVIA CC,BB23,120,Nov-25,See note,-,
+2 · padiglioni,non prioritario,12,GELA CC,KK33,120,Nov-25,See note,-,
+2 · padiglioni,non prioritario,13,MONZA CC,BB22,120,Nov-25,See note,-,
+3 · manutenzione straordinaria (prima parte),,1,C.C. Messina,HH01,82,concluded,concluded,June-26,III Quarter 2026
+3 · manutenzione straordinaria (prima parte),,2,C.C. Barcellona PG,HH08,50,concluded,concluded,June-26,IV Quarter 2026
+3 · manutenzione straordinaria (prima parte),,3,C.C. Ariano Irpino,FF30,48,concluded,concluded,May-26,IV Quarter 2026
+3 · manutenzione straordinaria (prima parte),,4,C.C. Pescara,EE05,29,concluded,concluded,May-26,IV Quarter 2026
+3 · manutenzione straordinaria (prima parte),,5,C.C. Benevento,FF08,18,concluded,concluded,May-26,III Quarter 2026
+3 · manutenzione straordinaria (prima parte),,6,C.C. Napoli Secondigliano,FF58,12,concluded,concluded,May-26,IV Quarter 2026
+3 · manutenzione straordinaria (prima parte),,7,C.C. Vigevano,BB26,12,concluded,concluded,June-26,IV Quarter 2026
+3 · manutenzione straordinaria (prima parte),,8,C.C. Cremona,BB18,12,concluded,concluded,May 26,III Quarter 2026
+3 · manutenzione straordinaria (prima parte),,9,C.C. Torino (pad. Arcobaleno),AA42,10,concluded,concluded,June-26,IV Quarter 2026
+3 · manutenzione straordinaria (prima parte),,10,C.C. S. Pietro Reggio Calabria (rep. Scilla),HH03,9,concluded,concluded,May-26,III Quarter 2026
+3 · manutenzione straordinaria (prima parte),,11,C.C. Vibo Valentia,HH07,9,concluded,concluded,May-26,III Quarter 2026
+3 · manutenzione straordinaria (prima parte),,12,C.C. Arghillà Reggio Calabria,HH44,8,concluded,concluded,May-26,III Quarter 2026
+3 · manutenzione straordinaria (prima parte),,13,C.C. Viterbo,EE09,8,concluded,concluded,May-26,IV Quarter 2026
+3 · manutenzione straordinaria (prima parte),,14,C.C. Torino (pad. Sez. C),AA42,6,concluded,concluded,June-26,IV Quarter 2026
+5 · progetti MIT (poteri del Commissario),,1,MILANO OPERA CC,BB39,400,July 26,June 26,Sept. 26,IV Quarter 2027
+5 · progetti MIT (poteri del Commissario),,2,BRESCIA VERZIANO CC,BB43,348,July 26,June 26,Sept. 26,IV Quarter 2027
+5 · progetti MIT (poteri del Commissario),,3,MILANO BOLLATE CC,BB50,192,May 26,Concluded,July 26,IV Quarter 2027
+5 · progetti MIT (poteri del Commissario),,4,BOLOGNA CC,BB03,150,July 26,June 26,Sept 26,IV Quarter 2027
+5 · progetti MIT (poteri del Commissario),,5,ROMA REBIBBIA - Lotto 1,EE01,130,Being adjudicated,Concluded,June 26,III Quarter 2027
+5 · progetti MIT (poteri del Commissario),,6,FORLI' CC - Lotto 2,BB09,125,July 26,June 26,Sept. 26,IV Quarter 2027
+5 · progetti MIT (poteri del Commissario),,7,MILANO SAN VITTORE - Raggio IV,BB01,86,June 26,May 26,July 26,IV Quarter 2027
+5 · progetti MIT (poteri del Commissario),,8,MILANO SAN VITTORE - Raggio II,BB01,85,July 26,June 26,Sept. 26,IV Quarter 2027

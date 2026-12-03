@@ -1,0 +1,43 @@
+controllo,calcolato,fonte,esito
+"sintesi p. 58, consegnati_2022_10_2024_12: somma degli enti = totale",502,502,ok
+"sintesi p. 58, consegnati_2025: somma degli enti = totale",585,585,ok
+"sintesi p. 58, consegnati_2026_t1: somma degli enti = totale",780,780,ok
+"sintesi p. 58, consegnati_totale_2022_10_2026_03: somma degli enti = totale",1867,1867,ok
+"sintesi p. 58, piano_2025: somma degli enti = totale",585,585,ok
+"sintesi p. 58, piano_2026_aggiornato: somma degli enti = totale",3722,3722,ok
+"sintesi p. 58, piano_2027: somma degli enti = totale",6200,6200,ok
+"sintesi p. 58, piano_totale_2025_2027: somma degli enti = totale",10507,10507,ok
+"sintesi p. 58, DAP: consegnati 2022-2024 + 2025 + 2026 T1 = totale consegnati",819,819,ok
+"sintesi p. 58, DAP: piano 2025 + 2026 + 2027 = totale piano",2636,2636,ok
+"sintesi p. 58, DGMC: consegnati 2022-2024 + 2025 + 2026 T1 = totale consegnati",190,190,ok
+"sintesi p. 58, DGMC: piano 2025 + 2026 + 2027 = totale piano",53,53,ok
+"sintesi p. 58, MIT: consegnati 2022-2024 + 2025 + 2026 T1 = totale consegnati",858,858,ok
+"sintesi p. 58, MIT: piano 2025 + 2026 + 2027 = totale piano",3421,3421,ok
+"sintesi p. 58, CS: consegnati 2022-2024 + 2025 + 2026 T1 = totale consegnati",0,0,ok
+"sintesi p. 58, CS: piano 2025 + 2026 + 2027 = totale piano",4397,4397,ok
+linea 1 · progetti DAP (poteri del Commissario): somma degli interventi = Total,566,566,ok
+linea 1 · progetti DAP (poteri del Commissario): Total = posti nell'intestazione della tabella,566,566,ok
+linea 2 · moduli: somma degli interventi = Total,384,384,ok
+linea 2 · moduli: Sub-Total prioritari + non prioritari = Total,384,384,ok
+linea 2 · moduli: somma prioritario = Sub-Total,192,192,ok
+linea 2 · moduli: somma non prioritario = Sub-Total,192,192,ok
+linea 2 · moduli: Total = posti nell'intestazione della tabella,384,384,ok
+linea 2 · padiglioni: somma degli interventi = Total,1560,1560,ok
+linea 2 · padiglioni: Sub-Total prioritari + non prioritari = Total,1560,1560,ok
+linea 2 · padiglioni: somma prioritario = Sub-Total,720,720,ok
+linea 2 · padiglioni: somma non prioritario = Sub-Total,840,840,ok
+linea 2 · padiglioni: Total = posti nell'intestazione della tabella,1560,1560,ok
+linea 3 · manutenzione straordinaria (prima parte): somma degli interventi = Total,313,313,ok
+linea 3 · manutenzione straordinaria (prima parte): Total = posti nell'intestazione della tabella,313,1917,[VERIFICARE] la fonte non torna
+linea 5 · progetti MIT (poteri del Commissario): somma degli interventi = Total,1516,1516,ok
+linea 5 · progetti MIT (poteri del Commissario): Total = posti nell'intestazione della tabella,1516,1516,ok
+"allegato 2, azione 1 · DPA interventations: somma delle righe = Total",566,566,ok
+"allegato 2, azione 2 · Expansion of existing structures: somma delle righe = Sub total",720,720,ok
+"allegato 2, azione 2 · Expansion of existing structures: somma delle righe = Sub Total",840,840,ok
+"allegato 2, azione 2 · Expansion of existing structures: somma delle righe = Total",1560,1560,ok
+"allegato 2, azione 3 · Extraordinary Maintenance: somma delle righe = Total",313,313,ok
+"allegato 2, azione 5 · Planned/ongoing MIT interventations: somma delle righe = Total",1516,1516,ok
+"allegato 2, azione 1 · DPA interventations: posti in tutto",566,,informativo
+"allegato 2, azione 2 · Expansion of existing structures: posti in tutto",1560,,informativo
+"allegato 2, azione 3 · Extraordinary Maintenance: posti in tutto",313,,informativo
+"allegato 2, azione 5 · Planned/ongoing MIT interventations: posti in tutto",1516,,informativo
