@@ -14,6 +14,11 @@
    - data/reference/istituti_dap.csv                 anagrafica ufficiale (codice, MII, indirizzo della scheda, coordinate)
 
 La cronologia dei commit di latest.csv è la serie storica.
+Controlli (dal 3.12.2026): secondo tentativo sulle schede non lette; latest.csv non si sovrascrive se mancano
+istituti o se un campo chiave (posti, posti non disponibili, presenti, data di aggiornamento) è vuoto in più del 10%
+delle schede; a ogni raccolta una riga in data/raw/schede-trasparenza/osservazioni.csv (schede lette, date di
+aggiornamento minima e massima, impronta dei numeri) per documentare i blocchi delle schede.
+
 Uso:  python scripts/fetch_schede.py [--limite N]
 """
 from __future__ import annotations
@@ -24,6 +29,8 @@ import html as htmllib
 import json
 import re
 import sys
+import time
+from datetime import datetime, timezone
 
 from bs4 import BeautifulSoup
 
@@ -50,6 +57,8 @@ CAMPI = {
     "pp_prev": "Personale|polizia penitenziaria - previsti",
     "edu_eff": "Personale|educatori - effettivi",
     "edu_prev": "Personale|educatori - previsti",
+    "amm_eff": "Personale|amministrativi - effettivi",
+    "amm_prev": "Personale|amministrativi - previsti",
 }
 ANAG = ["code", "mii", "url_scheda", "titolo", "nome", "tipo", "lat", "lon", "indirizzo", "regione", "provveditorato"]
 
@@ -109,7 +118,12 @@ def leggi_scheda(ist: dict) -> tuple[dict, list[dict]]:
         r = get(SCHEDA, method="POST", data={
             "codiceIstituto": ist["code"], "imgUrl": "", "titolo": ist["titolo"],
             "nome": ist["nome"], "tipo": ist["tipo"]}, pause=0.7)
-    soup = BeautifulSoup(r.text, "lxml")
+    return scheda_da_html(r.text, ist["code"])
+
+
+def scheda_da_html(html: str, code: str) -> tuple[dict, list[dict]]:
+    """Legge una scheda già scaricata (anche una copia Wayback): contenuto e struttura."""
+    soup = BeautifulSoup(html, "lxml")
     tabelle, sottocampi, semplici, struttura = {}, [], {}, []
     gruppo = ""
     # gruppi (h1 di sezione), sezioni (campoComplesso) e campi semplici, nell'ordine della pagina
@@ -141,7 +155,7 @@ def leggi_scheda(ist: dict) -> tuple[dict, list[dict]]:
     testo = " ".join(soup.get_text(" ").split())
     m1 = re.search(r"Capienza e presenze.*?dati aggiornati al (\d\d/\d\d/\d{4})", testo)
     m2 = re.search(r"data di aggiornamento spazi detentivi (\d\d/\d\d/\d{4})", testo)
-    scheda = {"code": ist["code"], "tabelle": tabelle, "sottocampi": sottocampi, "semplici": semplici,
+    scheda = {"code": code, "tabelle": tabelle, "sottocampi": sottocampi, "semplici": semplici,
               "agg_capienza": m1.group(1) if m1 else "", "agg_spazi": m2.group(1) if m2 else ""}
     return scheda, struttura
 
@@ -157,6 +171,31 @@ def riga_numerica(ist: dict, sch: dict) -> dict:
     return out
 
 
+CAMPI_CHIAVE = ["posti_reg", "posti_non_disp", "presenti", "agg_capienza"]
+
+
+def osserva(istituti: list[dict], righe: list[dict]) -> None:
+    """Una riga per raccolta in osservazioni.csv: quante schede, date di aggiornamento minima e massima, impronta
+    dei numeri. Serve a documentare da soli i blocchi delle schede (stessa impronta e stessa data per giorni)."""
+    def iso(d: str) -> str:
+        p = (d or "").split("/")
+        return f"{p[2]}-{p[1]}-{p[0]}" if len(p) == 3 else ""
+    date = sorted({iso(r.get("agg_capienza", "")) for r in righe} - {""})
+    numeri = sorted(";".join(str(r.get(k, "")) for k in ["code", *CAMPI]) for r in righe)
+    riga = {"data": today(), "ora_utc": datetime.now(timezone.utc).strftime("%H:%M"), "istituti_attesi": len(istituti),
+            "schede_lette": len(righe), "agg_capienza_min": date[0] if date else "", "agg_capienza_max": date[-1] if date else "",
+            "date_distinte": len(date), "impronta_numeri": sha256("\n".join(numeri).encode("utf-8"))[:16]}
+    p = OUT / "osservazioni.csv"
+    nuovo = not p.exists()
+    with p.open("a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(riga), lineterminator="\n")
+        if nuovo:
+            w.writeheader()
+        w.writerow(riga)
+    print(f"osservazione: {riga['schede_lette']} schede, dati aggiornati dal {riga['agg_capienza_min']} al "
+          f"{riga['agg_capienza_max']}, impronta {riga['impronta_numeri']}")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limite", type=int, default=0, help="solo i primi N istituti (prove)")
@@ -167,16 +206,30 @@ def main() -> int:
     if a.limite:
         istituti = istituti[: a.limite]
     schede, righe, errori, strutture = [], [], [], {}
+    falliti = []
     for ist in istituti:
         try:
             s, strutture[ist["code"]] = leggi_scheda(ist)
             schede.append(s)
             righe.append(riga_numerica(ist, s))
         except Exception as e:  # noqa: BLE001
-            errori.append(f"{ist['code']}: {e}")
+            falliti.append((ist, e))
+    # secondo tentativo sugli istituti falliti, dopo una pausa (errori di rete o del sito, spesso passeggeri)
+    if falliti:
+        print(f"primo giro: {len(falliti)} schede non lette; secondo tentativo tra 30 secondi")
+        time.sleep(30)
+        for ist, e1 in falliti:
+            try:
+                s, strutture[ist["code"]] = leggi_scheda(ist)
+                schede.append(s)
+                righe.append(riga_numerica(ist, s))
+            except Exception as e:  # noqa: BLE001
+                errori.append(f"{ist['code']}: {e} (primo tentativo: {e1})")
     print(f"schede lette: {len(righe)}/{len(istituti)}; errori: {len(errori)}")
     for e in errori:
         print("  ", e)
+    if not a.limite:  # le prove non lasciano righe
+        osserva(istituti, righe)
     if len(righe) < 0.95 * len(istituti):
         print("ERRORE: troppe schede non lette", file=sys.stderr)
         return 1
@@ -196,16 +249,27 @@ def main() -> int:
             w.writerows(righe)
 
     latest = OUT / "latest.csv"
-    prima = latest.read_text(encoding="utf-8") if latest.exists() else ""
-    scrivi(latest)
-    # una copia datata solo se cambiano i numeri (le date di aggiornamento cambiano ogni giorno)
-    def senza_date(t):
-        return "\n".join(";".join(r.split(";")[:-2]) for r in t.splitlines())
-    if senza_date(prima) != senza_date(latest.read_text(encoding="utf-8")):
-        scrivi(OUT / f"{today()}_schede.csv")
-        print("numeri cambiati: salvata copia datata")
+    # latest.csv non si sovrascrive se mancano istituti o se un campo chiave è vuoto in più del 10% delle schede:
+    # la lettura incompleta va in scartate/ e lo script esce con errore (il workflow lo segnala)
+    vuoti = {k: sum(1 for r in righe if r.get(k) in (None, "")) for k in CAMPI_CHIAVE}
+    problemi = ([f"mancano {len(istituti) - len(righe)} istituti"] if len(righe) < len(istituti) else []) + \
+        [f"{k} vuoto in {n} schede su {len(righe)}" for k, n in vuoti.items() if n > 0.10 * len(righe)]
+    scartata = bool(problemi)
+    if scartata:
+        (OUT / "scartate").mkdir(exist_ok=True)
+        scrivi(OUT / "scartate" / f"{today()}_schede.csv")
+        print("ERRORE: latest.csv non sovrascritto (" + "; ".join(problemi) + "): copia in scartate/", file=sys.stderr)
     else:
-        print("nessun cambiamento nei numeri")
+        prima = latest.read_text(encoding="utf-8") if latest.exists() else ""
+        scrivi(latest)
+        # una copia datata solo se cambiano i numeri (le date di aggiornamento cambiano ogni giorno)
+        def senza_date(t):
+            return "\n".join(";".join(r.split(";")[:-2]) for r in t.splitlines())
+        if senza_date(prima) != senza_date(latest.read_text(encoding="utf-8")):
+            scrivi(OUT / f"{today()}_schede.csv")
+            print("numeri cambiati: salvata copia datata")
+        else:
+            print("nessun cambiamento nei numeri")
 
     # contenuto completo e struttura: una copia datata solo se cambiano rispetto all'ultima salvata
     # (non si confrontano i campi "aggiornato al", che cambiano ogni giorno)
@@ -251,7 +315,7 @@ def main() -> int:
         w = csv.DictWriter(f, fieldnames=ANAG)
         w.writeheader()
         w.writerows(sorted(istituti, key=lambda r: r["code"]))
-    return 0
+    return 1 if scartata else 0
 
 
 if __name__ == "__main__":

@@ -12,7 +12,9 @@ Il Ministero aggiorna le schede ogni giorno e sovrascrive il dato precedente. Lo
 
 | File | Contenuto | Quando cambia | Etichetta |
 |---|---|---|---|
-| `latest.csv` | campi numerici principali, una riga per istituto (`;`) | a ogni raccolta | [verificata] |
+| `latest.csv` | campi numerici principali, una riga per istituto (`;`); dal 3.12.2026 anche amministrativi effettivi e previsti (`amm_eff`, `amm_prev`). Non si sovrascrive se mancano istituti o se posti, posti non disponibili, presenti o data di aggiornamento sono vuoti in più del 10% delle schede | a ogni raccolta riuscita | [verificata] |
+| `scartate/AAAA-MM-GG_schede.csv` | lettura incompleta che non ha sovrascritto `latest.csv` | solo quando succede | [verificata] |
+| `osservazioni.csv` | una riga per raccolta: ora UTC, istituti attesi, schede lette, data "dati aggiornati al" minima e massima, date distinte, impronta dei numeri. Documenta da sola i blocchi delle schede: stessa data e stessa impronta per giorni (vedi registro dei fatti, F-002) | a ogni raccolta | [verificata] |
 | `AAAA-MM-GG_schede.csv` | copia datata di `latest.csv` | solo se cambiano i numeri | [verificata] |
 | `json/AAAA-MM-GG.json.gz` | tutto il contenuto di tutte le schede: tabelle, sottocampi (nome: valore), campi semplici ("dati aggiornati al"). **Fuori da git**: allegato alla release mensile `documenti-AAAA-MM`; in git `json/indice.csv` (data, impronta del contenuto, sha256, dimensione, `release_url`). Le copie già committate prima del 2026-11-28 sono state caricate nella release senza riscrivere la storia | solo se cambia il contenuto (le date di aggiornamento non contano) | [verificata] |
 | `struttura/AAAA-MM-GG.json.gz` | modello comune delle sezioni (gruppo, sezione, tipo, campi, quante schede le hanno), la sequenza tipica e per ogni scheda solo le differenze (sezioni assenti o in più); formato in `scripts/struttura_schede.py`. Circa 4 KB (il vecchio formato, una lista completa per scheda, pesava 956 KB) | solo se cambia la struttura di qualche scheda | [verificata] |
