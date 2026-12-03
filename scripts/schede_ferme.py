@@ -12,6 +12,7 @@ Uscita: data/esterni/dalla-stella/schede_ferme.csv, un periodo per riga:
   giorni_con_commit   in quanti di quei giorni lo scraper di Dalla Stella ha fatto un commit
   istituti_ultima_data, istituti_dopo   istituti con la riga all'ultima data e alla data successiva
   esito               "scheda ferma" se lo scraper ha girato ogni giorno; "in parte letture mancate" se no
+  verifica_wayback    esito delle copie Wayback controllate (verifica_f002.csv): confermato o smentito, con la copia
 Uso: python scripts/schede_ferme.py   (legge l'elenco dei commit dall'API di GitHub)
 """
 from __future__ import annotations
@@ -26,6 +27,21 @@ from common import DATA, get
 
 REPO = "marcodallastella/sovraffollamento_carcerario"
 DS = DATA / "esterni" / "dalla-stella"
+
+
+def verifica(buco: list, ultima: str, ver: dict) -> str:
+    """Esito delle copie Wayback prese dentro il buco o il giorno dopo la sua fine."""
+    giorni = [str(g) for g in buco] + [str(buco[-1] + timedelta(days=1))]
+    esiti = []
+    for g in giorni:
+        for r in ver.get(g, []):
+            if r["trovato"] == ultima:
+                esiti.append(f"confermato ({r['mii']} {r['timestamp']})")
+            elif r["trovato"] and r["trovato"] > ultima:
+                esiti.append(f"smentito: {r['trovato']} ({r['mii']} {r['timestamp']})")
+            elif r["trovato"]:  # data più vecchia: copia presa prima dell'aggiornamento che apre il periodo
+                esiti.append(f"copia precedente: {r['trovato']} ({r['mii']} {r['timestamp']})")
+    return "; ".join(esiti)
 
 
 def main() -> int:
@@ -54,6 +70,13 @@ def main() -> int:
         else:
             cur.append(g)
         g += timedelta(days=1)
+    # esito delle copie Wayback controllate (data/esterni/wayback-schede/verifica_f002.csv): "confermato" se una
+    # copia presa dentro il buco riporta ancora l'ultima data; "smentito" se riporta una data più recente
+    ver = defaultdict(list)
+    pv = DATA / "esterni" / "wayback-schede" / "verifica_f002.csv"
+    if pv.exists():
+        for r in csv.DictReader(pv.open(encoding="utf-8")):
+            ver[r["giorno"]].append(r)
     righe = []
     for b in buchi:
         prima, dopo = str(b[0] - timedelta(days=1)), str(b[-1] + timedelta(days=1))
@@ -61,7 +84,8 @@ def main() -> int:
         righe.append({"ultima_data": prima, "primo_giorno": str(b[0]), "ultimo_giorno": str(b[-1]), "giorni": len(b),
                       "giorni_con_commit": con, "istituti_ultima_data": len(per.get(prima, ())),
                       "istituti_dopo": len(per.get(dopo, ())),
-                      "esito": "scheda ferma" if con == len(b) else "in parte letture mancate"})
+                      "esito": "scheda ferma" if con == len(b) else "in parte letture mancate",
+                      "verifica_wayback": verifica(b, prima, ver)})
     with (DS / "schede_ferme.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(righe[0]), lineterminator="\n")
         w.writeheader()

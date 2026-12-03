@@ -5,8 +5,11 @@ resto del progetto: [verificata] (letto in una fonte), [calcolato] (ricavato con
 [ipotesi] (da verificare). Un fatto entra nel racconto solo se ha due fonti o un metodo dichiarato e
 riproducibile (§6, punto 3).
 
-Campi di ogni voce:
+Campi di ogni voce (§6 del piano, aggiornato il 3.12.2026):
 
+- **Categoria**: *mondo reale* (cambia spazio, salute, diritti, sicurezza o soldi pubblici: titolo e capitoli), *trasparenza* (vuoti, dati sovrascritti, portali fermi, criteri elastici: controcanto), *artefatto* (disallineamenti contabili, righe intermittenti, refusi: nota tecnica)
+- **Stato dell'arte**: chi ne ha già scritto, quale norma lo regola (compilato prima della notiziabilità)
+- **Test "e quindi?"**: una frase sull'impatto umano, giuridico o economico
 - **Affermazione e numero**
 - **Fonti**: con link e data
 - **Metodo ed etichetta**
@@ -19,7 +22,25 @@ Campi di ogni voce:
 
 ## F-001 · Gjadër nelle statistiche del Ministero
 
-**Stato**: aperta, aggiornata il 2026-12-03 (decreto istitutivo trovato). Scheda completa: [`docs/schede/gjader.md`](schede/gjader.md).
+**Stato**: aperta (in attesa del diritto di replica al DAP), aggiornata il 2026-12-03 (decreto istitutivo trovato). Scheda completa: [`docs/schede/gjader.md`](schede/gjader.md).
+
+### Categoria
+
+**Artefatto / trasparenza.** La riga intermittente e i totali che non tornano sono un problema contabile delle tabelle (artefatto). La struttura esiste per decreto, ma nelle statistiche compare e scompare senza spiegazione (trasparenza).
+
+### Stato dell'arte
+
+- **Norme**:
+  - Protocollo Italia-Albania del 6.11.2023, ratificato con la legge 21 febbraio 2024, n. 14 (art. 4, c. 11: "idonea struttura penitenziaria");
+  - DM 4 luglio 2024 (Bollettino Ufficiale del Ministero della Giustizia n. 18/2024): struttura penitenziaria per al massimo 20 detenuti, collegata a Regina Coeli.
+- **Chi ne ha scritto**:
+  - il Garante (Relazioni 2024 e 2025) e la Relazione sull'amministrazione della giustizia 2025 parlano della "struttura penitenziaria/detentiva" e del personale;
+  - la mappa di SOS Patto elenca Gjadër tra i luoghi di detenzione dei migranti.
+  - Nessun articolo trovato sulla riga nelle tabelle mensili del DAP [VERIFICARE in rassegna stampa].
+
+### Test "e quindi?"
+
+Chi usa i totali nazionali di capienza (giornalisti, Parlamento, Garante) conta 12-24 posti in più o in meno a seconda della tabella e del mese, per una struttura fuori dal territorio nazionale di cui non si sa se abbia mai ospitato qualcuno. L'impatto sulle persone non è dimostrato: resta una questione di trasparenza.
 
 ### Affermazione e numero
 
@@ -149,70 +170,103 @@ Che cosa smentirebbe i fatti o l'ipotesi:
 
 ---
 
+
 ## F-002 · Il Ministero smette di aggiornare le schede
 
-**Stato**: aperta, 2026-11-30. Dati: `data/esterni/dalla-stella/schede_ferme.csv` (`scripts/schede_ferme.py`).
+**Stato**: aperta (in attesa del diritto di replica al DAP), aggiornata il 2026-12-03.
+
+Dati:
+
+- `data/esterni/dalla-stella/schede_ferme.csv`, prodotto da `scripts/schede_ferme.py`;
+- `data/esterni/wayback-schede/verifica_f002.csv`: 19 copie Wayback controllate;
+- `data/esterni/wayback-schede/schede.csv`: copie del 2019-2024 e del novembre 2024.
+
+### Categoria
+
+**Trasparenza.** Il portale delle schede trasparenza del DAP smette di aggiornarsi per settimane e mostra dati vecchi come se fossero del giorno.
+
+### Stato dell'arte
+
+- **Norme**:
+  - le schede sono pubblicate dal DAP nella sezione "Istituti penitenziari" di giustizia.it;
+  - l'obbligo normativo e la frequenza di aggiornamento prevista non sono stati ancora verificati [VERIFICARE: d.lgs. 33/2013 e circolare DAP del 21.3.2014 sulla compilazione delle schede, rassegna `doc-0041`].
+- **Chi ne ha scritto**:
+  - la newsletter di onData (n. 11, 16.12.2024) nota che le schede si sovrascrivono e che non c'è una serie storica pubblica;
+  - nessuno risulta aver documentato i blocchi [VERIFICARE in rassegna stampa e con Dalla Stella, che legge le schede ogni giorno].
+
+### Test "e quindi?"
+
+Per settimane chi consulta le schede (familiari, avvocati, garanti, parlamentari, giornalisti) legge posti, posti non disponibili e presenti vecchi fino a 26 giorni, presentati come dati del giorno. Chi costruisce una serie scambia un fermo del Ministero per un buco di raccolta.
 
 ### Affermazione e numero
 
-Le schede trasparenza del DAP dovrebbero aggiornarsi ogni giorno. In più periodi la data "dati aggiornati al" resta ferma, per **tutti i 190 istituti insieme**.
+Le schede trasparenza dovrebbero aggiornarsi ogni giorno, e lo fanno in blocco, con la stessa data per tutti i 190 istituti [calcolato]. In più periodi l'aggiornamento si ferma per tutti.
 
-1. **38 periodi** in cui la scheda resta ferma, per **142 giorni** in tutto, tra il 5.10.2024 e il 28.11.2026 (785 giorni). [calcolato]
-2. **I più lunghi** [verificata per i due più lunghi, calcolato per gli altri]:
+1. **Otto blocchi lunghi**, di 5 giorni o più, per **107 giorni** in tutto. Ognuno è confermato da copie Wayback prese **dentro** il periodo, che riportano ancora la data ferma [verificata]:
 
-   | Data ferma ("dati aggiornati al") | Giorni senza aggiornamento | Periodo |
-   |---|---|---|
-   | 28.10.2025 | **26** | 29.10 - 23.11.2025 |
-   | 19.09.2026 | **25** | 20.09 - 14.10.2026 |
-   | 21.01.2026 | 11 | 22.01 - 1.02.2026 |
-   | 10.02.2025 | 9 | 11.02 - 19.02.2025 |
-   | 15.06.2026 | 8 | 16.06 - 23.06.2026 |
+   | Data ferma ("dati aggiornati al") | Giorni senza data nuova | Periodo | Copie Wayback controllate (istituto, momento della copia) |
+   |---|---:|---|---|
+   | 28.10.2025 | **26** | 29.10 - 23.11.2025 | MII173259 e MII152284 l'8.11.2025; MII152284 il 22.11.2025 alle 10:37 UTC |
+   | 19.09.2026 | **25** | 20.09 - 14.10.2026 | MII176743 il 14.10.2026 alle 20:10 UTC; inoltre Saporiti il 21.09, 28.09, 5.10 e 12.10.2026 |
+   | 12.11.2024 | **17** | 13.11 - 29.11.2024 | MII176743 il 30.11.2024 alle 10:14 UTC |
+   | 21.01.2026 | **11** | 22.01 - 1.02.2026 | MII179237 l'1.02.2026 alle 13:42 UTC; MII180458 il 3.02.2026 alle 04:26 UTC |
+   | 10.02.2025 | **9** | 11.02 - 19.02.2025 | MII182919 il 12.02.2025; MII176743 il 19.02.2025 alle 10:06 UTC |
+   | 15.06.2026 | **8** | 16.06 - 23.06.2026 | MII178124 il 18.06.2026; MII181079 il 23.06.2026 alle 02:10 UTC |
+   | 9.12.2024 | **6** | 10.12 - 15.12.2024 | MII180415 il 13.12.2024; MII157783 il 15.12.2024 alle 20:59 UTC |
+   | 9.04.2026 | **5** | 10.04 - 14.04.2026 | MII173114 il 12.04.2026 alle 02:24 UTC |
 
-   Gli altri 33 periodi durano da 1 a 6 giorni.
-3. **Istituti coinvolti**: tutti. In ogni periodo l'ultima data è la stessa per i 190 istituti, e anche la data successiva compare per tutti e 190. [calcolato]
-4. **Letture mancate**: altri 4 buchi dello storico di Dalla Stella (23 giorni) sono letture mancate, almeno in parte, non schede ferme. Il più lungo va dal 13 al 29.11.2024: 17 giorni, con commit in 14. [calcolato]
+2. **Tre fermi lunghi in tre autunni di fila**: novembre 2024 (17 giorni), ottobre-novembre 2025 (26), settembre-ottobre 2026 (25). [verificata]
+   - Il fermo di novembre 2024 era stato letto il 30.11 come "letture mancate" di Dalla Stella, perché il suo scraper aveva commit solo in 14 giorni su 17.
+   - La copia Wayback del 30.11.2024 mostra invece la scheda ancora al 12.11: anche lì la scheda era ferma.
+3. **Doppio fermo a febbraio 2026**: dopo il blocco del 22.01-1.02, le schede passano alla data del 2.02 e si fermano di nuovo. Il 5.02.2026 tre copie Wayback (MII176743 alle 09:33 UTC, MII181820 alle 07:41, MII173101 alle 06:20) sono ancora al 2.02. [verificata]
+4. **Due buchi dello storico di Dalla Stella che non sono fermi del Ministero** [verificata]:
+   - **21-24.10.2024**: il 23.10 alle 10:11 UTC la scheda di MII176743 è già al 22.10, quindi la scheda si aggiornava ma lo scraper non l'ha letta. Il 30.11 l'avevo classificato come "scheda ferma" in base ai commit: era sbagliato.
+   - **20-21.06.2025**: il 21.06 alle 11:27 UTC la scheda è al 20.06.
+5. **Gli altri periodi brevi** (da 1 a 4 giorni) sono dedotti solo dai commit di Dalla Stella, senza copia di controllo. [calcolato] La regola "commit ogni giorno = scheda ferma" ha già sbagliato una volta (21-24.10.2024).
 
 ### Fonti
 
-- **Storico di Marco Dalla Stella**: `outputs/clean/institutes.csv` al commit `57cc1ce`, importato in `data/esterni/dalla-stella/`. Ha una riga per istituto e per data "dati aggiornati al".
-- **Commit del suo repository**: <https://github.com/marcodallastella/sovraffollamento_carcerario/commits/main>, letti con l'API di GitHub il 2026-11-30.
-  - Lo scraper fa un commit ogni giorno.
+- **Storico di Marco Dalla Stella**: `outputs/clean/institutes.csv` al commit `57cc1ce`, in `data/esterni/dalla-stella/`.
+- **Commit del suo repository**: <https://github.com/marcodallastella/sovraffollamento_carcerario/commits/main>, letti il 2026-11-30.
   - Nei giorni normali `institutes.csv` cresce di circa 190 righe, per esempio il commit `3962f2e` del 27.10.2025.
-  - Nei giorni di scheda ferma il file è riscritto uguale e il file dei totali non cambia: commit `d4e19df` (5.11.2025), `d8a31e3` (15.11.2025), `f9bcdcc` (25.9.2026), `1081c3a` (5.10.2026).
-- **Conferme indipendenti**:
-  - **29.10-23.11.2025**: snapshot Wayback della scheda di Genova Marassi (`MII152284`) dell'[8.11.2025](https://web.archive.org/web/20251108062939/https://www.giustizia.it/giustizia/it/dettaglio_scheda.page?s=MII152284) e del [22.11.2025](https://web.archive.org/web/20251122103749/https://www.giustizia.it/giustizia/it/dettaglio_scheda.page?s=MII152284). Tutti e due dicono "dati aggiornati al 28/10/2025", con 535 posti, 0 non disponibili e 683 presenti: gli stessi valori di Dalla Stella al 28.10.2025.
-  - **20.09-14.10.2026**: le letture settimanali di Riccardo Saporiti del 21.09, 28.09, 5.10 e 12.10.2026 (`data/esterni/saporiti-monitor/`) danno tutte la scheda "aggiornata al 19/09/2026", con gli stessi valori.
+  - Nei giorni fermi è riscritto uguale: commit `d4e19df`, `d8a31e3`, `f9bcdcc`, `1081c3a`.
+- **Wayback Machine**, vecchio indirizzo `www.giustizia.it/giustizia/it/dettaglio_scheda.page?s=MII…`:
+  - indice CDX del 2026-12-03: 20.665 copie di 191 schede dal 2019;
+  - 19 copie lette una per una il 2026-12-03 con lo stesso parser di `fetch_schede.py` (`verifica_f002.csv`), tutte con l'esito atteso.
+- **MonitorCarceriItalia di Riccardo Saporiti**: letture del 21.09, 28.09, 5.10 e 12.10.2026, in `data/esterni/saporiti-monitor/`.
+- **Proposta di partenza**: una bozza di revisione del 1.12.2026, in `../_materiali-2026-12-03/`. È stata usata solo per le parti controllate sulle copie Wayback.
+  - Non ricontrollato [VERIFICARE]: l'orario dell'aggiornamento quotidiano ("tra le 04:30 e le 09:30 UTC").
+  - Non ricontrollato [VERIFICARE]: il conteggio "39 periodi su 41 confermati" della bozza.
 
 ### Metodo ed etichetta
 
-- **Periodi**: i giorni senza data nuova nello storico di Dalla Stella, incrociati con i giorni in cui il suo scraper ha fatto un commit. "Scheda ferma" vuol dire commit in tutti i giorni del buco. [calcolato]
-- **Due periodi più lunghi**: confermati da una seconda fonte indipendente (Wayback, Saporiti). [verificata]
-- **Gli altri**: dedotti solo dai commit. [calcolato]
+- **Periodi**: i giorni senza data nuova nello storico di Dalla Stella, incrociati con i suoi commit. [calcolato]
+- **Blocchi lunghi**: controprova su una o più copie Wayback prese dentro ogni blocco, lette con lo stesso parser delle nostre schede. [verificata]
+- **Periodi brevi**: solo commit. [calcolato]
 
 ### Robustezza
 
-- **Alta** per i due periodi più lunghi: tre fonti concordano (storico, commit, conferma indipendente).
-- **Media** per gli altri. Un commit può esserci anche se lo scraper ha letto male. I campioni guardati (file riscritto uguale) vanno nella direzione della scheda ferma, ma non sono stati controllati tutti.
-- **Limite**: si vede solo la data della sezione "Capienza e presenze". Non sappiamo se nei periodi fermi le altre sezioni (personale, stanze) cambiassero.
+- **Alta** per gli 8 blocchi lunghi (107 giorni), i tre autunni e il doppio fermo di febbraio 2026: lo storico e i commit di Dalla Stella concordano con copie Wayback indipendenti, e per il 2026 anche con Saporiti.
+- **Media** per il conteggio totale con i fermi brevi: dipende dall'ora in cui girano gli scraper, e la regola dei commit ha già sbagliato una volta.
+- **Limite**: si controlla solo la data della sezione "Capienza e presenze".
 
 ### Controprova
 
-- **Che cosa smentirebbe il fatto**: una copia della scheda, presa in un giorno dentro un periodo fermo, con una data "dati aggiornati al" più recente di quella ferma. Per esempio uno snapshot Wayback, ArchiveBox o una lettura di terzi.
-- **Per i periodi brevi**: un errore del suo scraper in quei giorni, risolvibile chiedendo i log a Dalla Stella.
+- **Che cosa smentirebbe un blocco**: una copia della scheda presa dentro il blocco con una data più recente di quella ferma. Fatta per gli 8 blocchi lunghi: nessuno smentito. Ha invece smentito il falso fermo del 21-24.10.2024.
+- **Prossima verifica** [DA FARE]: tutte le copie Wayback dei periodi brevi.
 
 ### Notiziabilità
 
-- **Nuovo**: non risulta che sia stato notato che il Ministero lascia ferme tutte le schede per settimane [VERIFICARE in rassegna].
+- **Nuovo**: nessuno risulta aver documentato che il portale delle schede si blocca per settimane [VERIFICARE].
 - **Sorprendente**:
-  - due fermi di quasi un mese, a un anno di distanza, sempre in autunno: 29.10-23.11.2025 e 20.09-14.10.2026;
-  - nei giorni fermi il sito mostra dati vecchi come se fossero quelli del giorno.
+  - tre fermi di 17, 26 e 25 giorni in tre autunni di fila;
+  - a febbraio 2026 il sistema si aggiorna per un giorno e si ferma di nuovo.
 - **Rilevante**:
-  - le schede sono la sola fonte pubblica dei posti non disponibili istituto per istituto;
-  - chi le legge in un giorno fermo usa dati vecchi fino a 26 giorni senza saperlo;
-  - incide anche sulle serie: un buco nello storico non è un dato mancante, è un dato fermo.
+  - le schede sono l'unica fonte pubblica dei posti non disponibili istituto per istituto;
+  - nei blocchi chi le consulta legge dati vecchi fino a 26 giorni.
 
 **Domande per il DAP** (diritto di replica):
 
-- perché le schede non si aggiornano in quei periodi;
-- se i dati sottostanti continuano a essere raccolti;
-- se esiste uno storico interno.
+- perché l'aggiornamento si è interrotto per settimane nel novembre 2024, nell'ottobre-novembre 2025, nel settembre-ottobre 2026 e nel gennaio-febbraio 2026;
+- se nei blocchi i dati sono stati comunque raccolti;
+- se il DAP pubblicherà una serie storica invece di sovrascrivere il dato ogni giorno.
