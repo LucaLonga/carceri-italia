@@ -4,7 +4,7 @@ title: Metodo
 
 ```js
 import {banda, CLASSI, classe, valutazione} from "./components/metrica.js";
-import {ARREDO_M2_PERSONA, SOGLIA_M2, VISITA_DATATA_MESI} from "./components/parametri.js";
+import {ARREDO_M2_PERSONA, CAPIENZA_CONFRONTO_MESI, SOGLIA_M2, VISITA_DATATA_MESI} from "./components/parametri.js";
 import {data as dataIt, m2, num, pct} from "./components/formato.js";
 import {legenda} from "./components/legenda.js";
 import {righeBande, graficoBande} from "./components/bande.js";
@@ -114,8 +114,11 @@ if (ant && domanda) {
 
 Il Ministero conta i posti e le persone, ma non vede le celle una per una e può contare spazi non agibili. L'Osservatorio di Antigone fa sopralluoghi. Per questo, per la classe di ogni istituto:
 
-- se c'è una visita di Antigone **non datata** con una risposta sì o no alla domanda sui 3 m² calpestabili, vale la visita: "no" porta l'istituto in "sotto 3 m²", "sì" in "sopra 3 m²";
-- altrimenti vale la banda stimata dalle schede del Ministero.
+- se c'è una visita di Antigone **non datata** con risposta **no** alla domanda sui 3 m² calpestabili, vale la visita: l'istituto va in "sotto 3 m²";
+- una risposta **sì** recente non cambia la classe: si annota nella scheda dell'istituto. La regola è **asimmetrica**, perché le celle visitate sono un campione. Un "no" basta a dire che almeno una cella sta sotto la soglia; un "sì" non dimostra che nessuna ci stia;
+- negli altri casi vale la banda stimata dalle schede del Ministero.
+
+La capienza della visita si confronta con quella della scheda solo se le due date distano al più **${num(CAPIENZA_CONFRONTO_MESI)} mesi** [DA DECIDERE: Luca]. La superficie non si stima quando i posti disponibili sono meno delle stanze disponibili: la formula darebbe meno di 9 m² per stanza.
 
 Una visita è **datata** se è più vecchia di **${num(VISITA_DATATA_MESI)} mesi** rispetto alla data della scheda del DAP. Il valore è provvisorio: [DA DECIDERE: Luca]. Sulla mappa una tacca nell'angolo del quadrato indica gli istituti in cui vale la visita; nella scheda di ogni istituto ci sono la fonte, la data e le divergenze tra le due fonti.
 

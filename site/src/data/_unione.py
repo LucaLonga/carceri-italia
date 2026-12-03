@@ -125,7 +125,9 @@ def metrica(s: dict) -> dict:
         casi.append("nessun_presente")
     if 0 < posti_disp < stanze_disp:
         casi.append("piu_stanze_che_posti")       # la formula darebbe meno di 9 m² per stanza
-    sup = 9 * stanze_disp + 5 * (posti_disp - stanze_disp) if posti_disp > 0 and stanze_disp > 0 else None
+    # superficie non calcolata se i posti disponibili sono meno delle stanze disponibili: la formula 9 + 5 m²
+    # darebbe meno di 9 m² per stanza, cioè una superficie inventata (regola del 3.12.2026)
+    sup = 9 * stanze_disp + 5 * (posti_disp - stanze_disp) if posti_disp > 0 and stanze_disp > 0 and posti_disp >= stanze_disp else None
     return {
         "posti_disp": posti_disp,
         "stanze_disp": stanze_disp,

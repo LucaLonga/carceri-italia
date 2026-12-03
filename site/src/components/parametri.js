@@ -18,3 +18,12 @@ export const M2_ALTRI_POSTI = 5;
 // delle schede trasparenza usate.
 // [DA DECIDERE: Luca] valore provvisorio
 export const VISITA_DATATA_MESI = 24;
+
+// Regola asimmetrica sui 3 m² (dal 3.12.2026): un NO recente di Antigone (almeno una cella visitata sotto 3 m²
+// calpestabili) prevale sulla stima; un SÌ recente è solo annotato, perché le celle visitate sono un campione e
+// non dimostrano che nessuna cella dell'istituto stia sotto la soglia.
+
+// Confronto delle capienze (visita di Antigone contro scheda del DAP) solo se le due date distano al più questi
+// mesi: una capienza di anni prima non dice niente sulla scheda di oggi.
+// [DA DECIDERE: Luca] valore provvisorio
+export const CAPIENZA_CONFRONTO_MESI = 6;

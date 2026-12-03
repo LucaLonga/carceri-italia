@@ -73,7 +73,7 @@ display(html`<p class="badge">${simbolo(val.classe)} <span><b>${classe(val.class
 if (!va) display(html`<p class="nota">Nessuna visita dell'Osservatorio di Antigone abbinata a questo istituto.</p>`);
 else {
   display(html`<p>Ultima visita dell'Osservatorio: <b>${dataIt(v?.data)}</b>${val.eta_mesi != null ? `, ${num(val.eta_mesi)} mesi prima della scheda del DAP` : ""}.
-    ${val.datata ? html`<b>Visita datata</b> (oltre ${num(VISITA_DATATA_MESI)} mesi): vale la stima dal Ministero.` : val.fonte === "antigone" ? "Vale la visita." : "La visita non risponde sui 3 m²: vale la stima."}
+    ${val.datata ? html`<b>Visita datata</b> (oltre ${num(VISITA_DATATA_MESI)} mesi): vale la stima dal Ministero.` : val.fonte === "antigone" ? "Vale la visita (risposta no sui 3 m²)." : val.annotazione ? html`Vale la stima: ${val.annotazione}.` : "La visita non risponde sui 3 m²: vale la stima."}
     <a href="${va.url_scheda}">Scheda di Antigone</a>.</p>`);
   if (val.divergenze.length) display(html`<p><b>Dove le fonti divergono</b></p><ul>${val.divergenze.map((d) => html`<li>${d.testo}</li>`)}</ul>`);
   display(html`<div class="tabella-scorrevole"><table><thead><tr><th scope="col">Visita</th><th scope="col">3 m² calpestabili in tutte le celle</th><th scope="col">Presenti / capienza</th><th scope="col">Riscaldamento</th><th scope="col">Acqua calda</th><th scope="col">Doccia in cella</th><th scope="col">Foglio</th></tr></thead>
