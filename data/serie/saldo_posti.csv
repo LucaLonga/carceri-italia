@@ -1,0 +1,2002 @@
+mese,livello,id,codice_dap,nome,capienza,d_capienza,capienza_aumenti,capienza_riduzioni,posti_reg_scheda,posti_non_disp,posti_disp,istituti_con_scheda,d_posti_reg_scheda,d_non_disp,d_disp,posti_chiusi,posti_riaperti,saldo_disponibili,scheda_del
+2019-01,nazionale,,,Italia,50323,,,,,,,,,,,,,,
+2019-02,nazionale,,,Italia,50295,-28,4,32,,,,,,,,,,,
+2019-02,istituto,037,FF11,"Salerno ""Antonio Caputo""",370,4,,,,,,,,,,,,,
+2019-02,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",797,-28,,,,,,,,,,,,,
+2019-02,istituto,187,CC16,Venezia Santa Maria Maggiore,159,-4,,,,,,,,,,,,,
+2019-03,nazionale,,,Italia,50287,-8,0,8,,,,,,,,,,,
+2019-03,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1633,-2,,,,,,,,,,,,,
+2019-03,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",234,-4,,,,,,,,,,,,,
+2019-03,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",796,-1,,,,,,,,,,,,,
+2019-03,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",337,-1,,,,,,,,,,,,,
+2019-04,nazionale,,,Italia,50284,-3,22,25,,,,,,,,,,,
+2019-04,istituto,003,EE12,Sulmona,323,19,,,,,,,,,,,,,
+2019-04,istituto,004,EE17,Chieti,78,-1,,,,,,,,,,,,,
+2019-04,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1161,-6,,,,,,,,,,,,,
+2019-04,istituto,073,AA07,La Spezia,151,1,,,,,,,,,,,,,
+2019-04,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",798,2,,,,,,,,,,,,,
+2019-04,istituto,137,KK09,Caltanissetta,178,-3,,,,,,,,,,,,,
+2019-04,istituto,157,KK03,"Trapani ""Pietro Cerulli""",554,-10,,,,,,,,,,,,,
+2019-04,istituto,177,DD23,Spoleto,449,-5,,,,,,,,,,,,,
+2019-05,nazionale,,,Italia,50301,17,39,22,,,,,,,,,,,
+2019-05,istituto,030,FF03,"Aversa ""Filippo Saporito""",273,-3,,,,,,,,,,,,,
+2019-05,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",557,-2,,,,,,,,,,,,,
+2019-05,istituto,042,BB07,Castelfranco Emilia,221,2,,,,,,,,,,,,,
+2019-05,istituto,045,BB30,Parma,455,-12,,,,,,,,,,,,,
+2019-05,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1164,3,,,,,,,,,,,,,
+2019-05,istituto,067,EE09,Viterbo,431,-1,,,,,,,,,,,,,
+2019-05,istituto,069,AA02,Genova Marassi,552,6,,,,,,,,,,,,,
+2019-05,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,-4,,,,,,,,,,,,,
+2019-05,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",571,4,,,,,,,,,,,,,
+2019-05,istituto,182,CC18,Padova,171,24,,,,,,,,,,,,,
+2019-06,nazionale,,,Italia,50269,-32,2,34,,,,,,,,,,,
+2019-06,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1635,2,,,,,,,,,,,,,
+2019-06,istituto,053,CC10,"Udine ""Antonio Santoro""",90,-3,,,,,,,,,,,,,
+2019-06,istituto,069,AA02,Genova Marassi,525,-27,,,,,,,,,,,,,
+2019-06,istituto,168,DD02,Pisa,205,-1,,,,,,,,,,,,,
+2019-06,istituto,170,DD43,Prato,589,-3,,,,,,,,,,,,,
+2019-07,nazionale,,,Italia,50294,25,26,1,,,,,,,,,,,
+2019-07,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,-1,,,,,,,,,,,,,
+2019-07,istituto,037,FF11,"Salerno ""Antonio Caputo""",394,24,,,,,,,,,,,,,
+2019-07,istituto,051,CC02,"Trieste ""Ernesto Mari""",145,2,,,,,,,,,,,,,
+2019-08,nazionale,,,Italia,50283,-11,1,12,,,,,,,,,,,
+2019-08,istituto,020,HH19,"Palmi ""Filippo Salsone""",139,1,,,,,,,,,,,,,
+2019-08,istituto,048,BB15,Rimini,118,-3,,,,,,,,,,,,,
+2019-08,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1061,-1,,,,,,,,,,,,,
+2019-08,istituto,136,KK13,Sciacca,72,-8,,,,,,,,,,,,,
+2019-09,nazionale,,,Italia,50472,3,10,7,,,,,,,,,,,
+2019-09,istituto,004,EE17,Chieti,79,1,,,,,,,,,,,,,
+2019-09,istituto,045,BB30,Parma,456,1,,,,,,,,,,,,,
+2019-09,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",269,-7,,,,,,,,,,,,,
+2019-09,istituto,129,LL08,Nuoro,385,8,,,,,,,,,,,,,
+2019-10,nazionale,,,Italia,50474,2,3,1,,,,,,,,,,,
+2019-10,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1636,1,,,,,,,,,,,,,
+2019-10,istituto,137,KK09,Caltanissetta,180,2,,,,,,,,,,,,,
+2019-10,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",336,-1,,,,,,,,,,,,,
+2019-11,nazionale,,,Italia,50476,2,11,9,,,,,,,,,,,
+2019-11,istituto,011,HH02,"Potenza ""Antonio Santoro""",156,-2,,,,,,,,,,,,,
+2019-11,istituto,030,FF03,"Aversa ""Filippo Saporito""",272,-1,,,,,,,,,,,,,
+2019-11,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",84,1,,,,,,,,,,,,,
+2019-11,istituto,157,KK03,"Trapani ""Pietro Cerulli""",564,10,,,,,,,,,,,,,
+2019-11,istituto,160,DD27,Firenze Sollicciano,494,-6,,,,,,,,,,,,,
+2019-12,nazionale,,,Italia,50688,212,218,6,,,,,,,,,,,
+2019-12,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",818,-1,,,,,,,,,,,,,
+2019-12,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1644,8,,,,,,,,,,,,,
+2019-12,istituto,076,BB43,Brescia Verziano,71,-1,,,,,,,,,,,,,
+2019-12,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",799,1,,,,,,,,,,,,,
+2019-12,istituto,094,EE27,Ascoli Piceno,105,1,,,,,,,,,,,,,
+2019-12,istituto,123,FF34,"Lecce ""Nuovo Complesso""",808,198,,,,,,,,,,,,,
+2019-12,istituto,129,LL08,Nuoro,381,-4,,,,,,,,,,,,,
+2019-12,istituto,140,KK14,Caltagirone,542,3,,,,,,,,,,,,,
+2019-12,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",89,5,,,,,,,,,,,,,
+2019-12,istituto,159,DD49,Firenze Mario Gozzini,92,2,,,,,,,,,,,,,
+2020-01,nazionale,,,Italia,50692,4,5,1,,,,,,,,,,,
+2020-01,istituto,007,EE05,Pescara,277,4,,,,,,,,,,,,,
+2020-01,istituto,020,HH19,"Palmi ""Filippo Salsone""",140,1,,,,,,,,,,,,,
+2020-01,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",268,-1,,,,,,,,,,,,,
+2020-02,nazionale,,,Italia,50931,239,249,10,,,,,,,,,,,
+2020-02,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",507,6,,,,,,,,,,,,,
+2020-02,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",553,-4,,,,,,,,,,,,,
+2020-02,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1065,45,,,,,,,,,,,,,
+2020-02,istituto,045,BB30,Parma,652,196,,,,,,,,,,,,,
+2020-02,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",512,2,,,,,,,,,,,,,
+2020-02,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1160,-4,,,,,,,,,,,,,
+2020-02,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",414,-2,,,,,,,,,,,,,
+2020-03,nazionale,,,Italia,50754,-177,64,241,,,,,,,,,,,
+2020-03,istituto,003,EE12,Sulmona,328,5,,,,,,,,,,,,,
+2020-03,istituto,011,HH02,"Potenza ""Antonio Santoro""",154,-2,,,,,,,,,,,,,
+2020-03,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",677,-5,,,,,,,,,,,,,
+2020-03,istituto,020,HH19,"Palmi ""Filippo Salsone""",141,1,,,,,,,,,,,,,
+2020-03,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,-7,,,,,,,,,,,,,
+2020-03,istituto,026,FF65,Lauro,27,-8,,,,,,,,,,,,,
+2020-03,istituto,027,FF68,"Sant'Angelo dei Lombardi ""Famiglietti, Forgetta, Bartolo""",120,-6,,,,,,,,,,,,,
+2020-03,istituto,030,FF03,"Aversa ""Filippo Saporito""",274,2,,,,,,,,,,,,,
+2020-03,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",549,-4,,,,,,,,,,,,,
+2020-03,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",809,-9,,,,,,,,,,,,,
+2020-03,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1066,1,,,,,,,,,,,,,
+2020-03,istituto,035,FF56,Pozzuoli,108,-1,,,,,,,,,,,,,
+2020-03,istituto,036,FF64,Eboli,51,-3,,,,,,,,,,,,,
+2020-03,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,-18,,,,,,,,,,,,,
+2020-03,istituto,041,BB09,Forlì,146,2,,,,,,,,,,,,,
+2020-03,istituto,042,BB07,Castelfranco Emilia,218,-3,,,,,,,,,,,,,
+2020-03,istituto,044,BB04,"Piacenza ""San Lazzaro""",415,20,,,,,,,,,,,,,
+2020-03,istituto,048,BB15,Rimini,112,-6,,,,,,,,,,,,,
+2020-03,istituto,056,EE22,Paliano,152,-3,,,,,,,,,,,,,
+2020-03,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1161,1,,,,,,,,,,,,,
+2020-03,istituto,063,EE39,Roma Rebibbia IIIª casa,139,-33,,,,,,,,,,,,,
+2020-03,istituto,071,AA06,Imperia,60,7,,,,,,,,,,,,,
+2020-03,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",240,6,,,,,,,,,,,,,
+2020-03,istituto,074,BB06,Bergamo,317,-4,,,,,,,,,,,,,
+2020-03,istituto,077,BB17,Como,233,2,,,,,,,,,,,,,
+2020-03,istituto,081,BB50,"Bollate ""IIª casa""",1251,-1,,,,,,,,,,,,,
+2020-03,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",806,7,,,,,,,,,,,,,
+2020-03,istituto,094,EE27,Ascoli Piceno,104,-1,,,,,,,,,,,,,
+2020-03,istituto,099,FF25,Larino,112,-2,,,,,,,,,,,,,
+2020-03,istituto,100,FF19,Isernia,48,-2,,,,,,,,,,,,,
+2020-03,istituto,101,AA48,"Alessandria Cantiello, Gaeta",218,-15,,,,,,,,,,,,,
+2020-03,istituto,106,AA20,Cuneo,418,-10,,,,,,,,,,,,,
+2020-03,istituto,109,AA19,Novara,159,1,,,,,,,,,,,,,
+2020-03,istituto,117,FF06,Brindisi,114,-6,,,,,,,,,,,,,
+2020-03,istituto,118,FF15,Trani,226,-1,,,,,,,,,,,,,
+2020-03,istituto,123,FF34,"Lecce ""Nuovo Complesso""",775,-33,,,,,,,,,,,,,
+2020-03,istituto,124,FF17,"Taranto ""Carmelo Magli""",307,1,,,,,,,,,,,,,
+2020-03,istituto,147,HH01,Messina,292,-2,,,,,,,,,,,,,
+2020-03,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",92,3,,,,,,,,,,,,,
+2020-03,istituto,152,KK05,Augusta,360,-12,,,,,,,,,,,,,
+2020-03,istituto,153,KK06,"Noto ""Attilio Bonincontro""",177,-5,,,,,,,,,,,,,
+2020-03,istituto,154,KK08,Siracusa,526,-13,,,,,,,,,,,,,
+2020-03,istituto,162,DD22,Massa Marittima,44,-4,,,,,,,,,,,,,
+2020-03,istituto,164,DD07,Livorno Gorgona,88,1,,,,,,,,,,,,,
+2020-03,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",325,-11,,,,,,,,,,,,,
+2020-03,istituto,169,DD13,Volterra,186,-1,,,,,,,,,,,,,
+2020-03,istituto,173,DD17,Siena,57,-1,,,,,,,,,,,,,
+2020-03,istituto,175,CC30,"Trento ""Spini di Gardolo""",410,-9,,,,,,,,,,,,,
+2020-03,istituto,184,CC31,Rovigo,211,4,,,,,,,,,,,,,
+2020-04,nazionale,,,Italia,50438,-316,38,354,,,,,,,,,,,
+2020-04,istituto,004,EE17,Chieti,82,3,,,,,,,,,,,,,
+2020-04,istituto,005,EE18,Lanciano,227,-4,,,,,,,,,,,,,
+2020-04,istituto,007,EE05,Pescara,278,1,,,,,,,,,,,,,
+2020-04,istituto,009,HH14,Matera,125,-7,,,,,,,,,,,,,
+2020-04,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",676,-1,,,,,,,,,,,,,
+2020-04,istituto,017,HH39,Crotone,97,-12,,,,,,,,,,,,,
+2020-04,istituto,019,HH06,Locri,84,-5,,,,,,,,,,,,,
+2020-04,istituto,020,HH19,"Palmi ""Filippo Salsone""",139,-2,,,,,,,,,,,,,
+2020-04,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,182,-4,,,,,,,,,,,,,
+2020-04,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,-1,,,,,,,,,,,,,
+2020-04,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",503,3,,,,,,,,,,,,,
+2020-04,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",794,-15,,,,,,,,,,,,,
+2020-04,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1619,-25,,,,,,,,,,,,,
+2020-04,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1033,-33,,,,,,,,,,,,,
+2020-04,istituto,035,FF56,Pozzuoli,106,-2,,,,,,,,,,,,,
+2020-04,istituto,038,FF24,Vallo della Lucania,41,1,,,,,,,,,,,,,
+2020-04,istituto,042,BB07,Castelfranco Emilia,206,-12,,,,,,,,,,,,,
+2020-04,istituto,043,BB10,Modena,366,-3,,,,,,,,,,,,,
+2020-04,istituto,045,BB30,Parma,654,2,,,,,,,,,,,,,
+2020-04,istituto,046,BB13,Ravenna,55,6,,,,,,,,,,,,,
+2020-04,istituto,049,CC14,"Gorizia ""Angiolo Bigazzi""",52,-5,,,,,,,,,,,,,
+2020-04,istituto,050,CC13,Pordenone,37,-1,,,,,,,,,,,,,
+2020-04,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",513,1,,,,,,,,,,,,,
+2020-04,istituto,059,EE03,Civitavecchia Giuseppe Passerini,143,-1,,,,,,,,,,,,,
+2020-04,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",264,-4,,,,,,,,,,,,,
+2020-04,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1145,-16,,,,,,,,,,,,,
+2020-04,istituto,064,EE29,Roma Rebibbia,445,2,,,,,,,,,,,,,
+2020-04,istituto,066,EE20,Velletri,412,1,,,,,,,,,,,,,
+2020-04,istituto,069,AA02,Genova Marassi,519,-6,,,,,,,,,,,,,
+2020-04,istituto,074,BB06,Bergamo,315,-2,,,,,,,,,,,,,
+2020-04,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",745,-61,,,,,,,,,,,,,
+2020-04,istituto,097,EE24,Pesaro,148,-5,,,,,,,,,,,,,
+2020-04,istituto,099,FF25,Larino,114,2,,,,,,,,,,,,,
+2020-04,istituto,104,AA12,Biella,393,-2,,,,,,,,,,,,,
+2020-04,istituto,107,AA05,Fossano,136,3,,,,,,,,,,,,,
+2020-04,istituto,110,AA27,Ivrea,194,-3,,,,,,,,,,,,,
+2020-04,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1058,-3,,,,,,,,,,,,,
+2020-04,istituto,113,AA13,Vercelli,227,-4,,,,,,,,,,,,,
+2020-04,istituto,114,FM04,Altamura,53,1,,,,,,,,,,,,,
+2020-04,istituto,115,FF05,"Bari ""Francesco Rucci""",288,-11,,,,,,,,,,,,,
+2020-04,istituto,116,FF16,Turi,100,1,,,,,,,,,,,,,
+2020-04,istituto,127,LL05,Isili,117,-13,,,,,,,,,,,,,
+2020-04,istituto,128,LL06,"Lanusei ""San Daniele""",32,-1,,,,,,,,,,,,,
+2020-04,istituto,130,LL07,"Onanì ""Onanì-Mamone""",384,-2,,,,,,,,,,,,,
+2020-04,istituto,131,LL09,"Oristano ""Salvatore Soro""",263,-2,,,,,,,,,,,,,
+2020-04,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",439,-15,,,,,,,,,,,,,
+2020-04,istituto,134,LL11,"Tempio Pausania ""Paolo Pittalis""",170,2,,,,,,,,,,,,,
+2020-04,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",545,-26,,,,,,,,,,,,,
+2020-04,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",95,3,,,,,,,,,,,,,
+2020-04,istituto,152,KK05,Augusta,354,-6,,,,,,,,,,,,,
+2020-04,istituto,154,KK08,Siracusa,532,6,,,,,,,,,,,,,
+2020-04,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",324,-1,,,,,,,,,,,,,
+2020-04,istituto,171,DD16,Pistoia,54,-3,,,,,,,,,,,,,
+2020-04,istituto,179,DD18,Terni,409,-2,,,,,,,,,,,,,
+2020-04,istituto,180,AA11,Brissogne - Aosta,177,-4,,,,,,,,,,,,,
+2020-04,istituto,181,CC05,Belluno,87,-3,,,,,,,,,,,,,
+2020-04,istituto,182,CC18,Padova,155,-16,,,,,,,,,,,,,
+2020-04,istituto,185,CC07,Treviso,137,-4,,,,,,,,,,,,,
+2020-04,istituto,186,CC19,Venezia Giudecca,111,-4,,,,,,,,,,,,,
+2020-04,istituto,189,CC17,"Verona ""Montorio""",333,-2,,,,,,,,,,,,,
+2020-05,nazionale,,,Italia,50472,34,201,167,,,,,,,,,,,
+2020-05,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1571,-48,,,,,,,,,,,,,
+2020-05,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1037,4,,,,,,,,,,,,,
+2020-05,istituto,051,CC02,"Trieste ""Ernesto Mari""",136,-9,,,,,,,,,,,,,
+2020-05,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",260,-4,,,,,,,,,,,,,
+2020-05,istituto,065,EE02,Roma Regina Coeli,606,-10,,,,,,,,,,,,,
+2020-05,istituto,075,BB02,"Brescia Canton Monbello ""Nerio Fischione""",186,-3,,,,,,,,,,,,,
+2020-05,istituto,097,EE24,Pesaro,143,-5,,,,,,,,,,,,,
+2020-05,istituto,118,FF15,Trani,422,196,,,,,,,,,,,,,
+2020-05,istituto,130,LL07,"Onanì ""Onanì-Mamone""",320,-64,,,,,,,,,,,,,
+2020-05,istituto,160,DD27,Firenze Sollicciano,490,-4,,,,,,,,,,,,,
+2020-05,istituto,167,AA08,Massa,171,-8,,,,,,,,,,,,,
+2020-05,istituto,168,DD02,Pisa,203,-2,,,,,,,,,,,,,
+2020-05,istituto,170,DD43,Prato,581,-8,,,,,,,,,,,,,
+2020-05,istituto,173,DD17,Siena,55,-2,,,,,,,,,,,,,
+2020-05,istituto,189,CC17,"Verona ""Montorio""",334,1,,,,,,,,,,,,,
+2020-06,nazionale,,,Italia,50501,29,42,13,,,,,,,,,,,
+2020-06,istituto,010,HH15,Melfi,128,5,,,,,,,,,,,,,
+2020-06,istituto,018,HH43,"Laureana di Borrello ""Luigi Daga""",36,1,,,,,,,,,,,,,
+2020-06,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,184,2,,,,,,,,,,,,,
+2020-06,istituto,030,FF03,"Aversa ""Filippo Saporito""",266,-8,,,,,,,,,,,,,
+2020-06,istituto,044,BB04,"Piacenza ""San Lazzaro""",416,1,,,,,,,,,,,,,
+2020-06,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",296,-1,,,,,,,,,,,,,
+2020-06,istituto,067,EE09,Viterbo,436,5,,,,,,,,,,,,,
+2020-06,istituto,077,BB17,Como,240,7,,,,,,,,,,,,,
+2020-06,istituto,078,BB18,Cremona,394,1,,,,,,,,,,,,,
+2020-06,istituto,123,FF34,"Lecce ""Nuovo Complesso""",791,16,,,,,,,,,,,,,
+2020-06,istituto,129,LL08,Nuoro,377,-4,,,,,,,,,,,,,
+2020-06,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",327,3,,,,,,,,,,,,,
+2020-06,istituto,184,CC31,Rovigo,212,1,,,,,,,,,,,,,
+2020-07,nazionale,,,Italia,50558,57,57,0,,,,,,,,,,,
+2020-07,istituto,018,HH43,"Laureana di Borrello ""Luigi Daga""",37,1,,,,,,,,,,,,,
+2020-07,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1150,5,,,,,,,,,,,,,
+2020-07,istituto,063,EE39,Roma Rebibbia IIIª casa,163,24,,,,,,,,,,,,,
+2020-07,istituto,068,AA21,Chiavari,52,7,,,,,,,,,,,,,
+2020-07,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",756,11,,,,,,,,,,,,,
+2020-07,istituto,117,FF06,Brindisi,116,2,,,,,,,,,,,,,
+2020-07,istituto,152,KK05,Augusta,357,3,,,,,,,,,,,,,
+2020-07,istituto,158,DD05,Arezzo,103,2,,,,,,,,,,,,,
+2020-07,istituto,171,DD16,Pistoia,56,2,,,,,,,,,,,,,
+2020-08,nazionale,,,Italia,50574,16,20,4,,,,,,,,,,,
+2020-08,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",809,15,,,,,,,,,,,,,
+2020-08,istituto,056,EE22,Paliano,153,1,,,,,,,,,,,,,
+2020-08,istituto,069,AA02,Genova Marassi,521,2,,,,,,,,,,,,,
+2020-08,istituto,169,DD13,Volterra,187,1,,,,,,,,,,,,,
+2020-08,istituto,177,DD23,Spoleto,450,1,,,,,,,,,,,,,
+2020-08,istituto,184,CC31,Rovigo,208,-4,,,,,,,,,,,,,
+2020-09,nazionale,,,Italia,50570,-4,30,34,,,,,,,,,,,
+2020-09,istituto,011,HH02,"Potenza ""Antonio Santoro""",148,-6,,,,,,,,,,,,,
+2020-09,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",678,2,,,,,,,,,,,,,
+2020-09,istituto,037,FF11,"Salerno ""Antonio Caputo""",388,12,,,,,,,,,,,,,
+2020-09,istituto,119,FF36,Trani femminile,32,-10,,,,,,,,,,,,,
+2020-09,istituto,123,FF34,"Lecce ""Nuovo Complesso""",806,15,,,,,,,,,,,,,
+2020-09,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",90,-5,,,,,,,,,,,,,
+2020-09,istituto,160,DD27,Firenze Sollicciano,491,1,,,,,,,,,,,,,
+2020-09,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",273,-13,,,,,,,,,,,,,
+2020-10,nazionale,,,Italia,50553,-17,19,36,,,,,,,,,,,
+2020-10,istituto,003,EE12,Sulmona,329,1,,,,,,,,,,,,,
+2020-10,istituto,005,EE18,Lanciano,229,2,,,,,,,,,,,,,
+2020-10,istituto,030,FF03,"Aversa ""Filippo Saporito""",256,-10,,,,,,,,,,,,,
+2020-10,istituto,067,EE09,Viterbo,440,4,,,,,,,,,,,,,
+2020-10,istituto,107,AA05,Fossano,137,1,,,,,,,,,,,,,
+2020-10,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",447,-21,,,,,,,,,,,,,
+2020-10,istituto,117,FF06,Brindisi,114,-2,,,,,,,,,,,,,
+2020-10,istituto,129,LL08,Nuoro,375,-2,,,,,,,,,,,,,
+2020-10,istituto,141,KK24,Catania Bicocca,137,-1,,,,,,,,,,,,,
+2020-10,istituto,147,HH01,Messina,300,8,,,,,,,,,,,,,
+2020-10,istituto,157,KK03,"Trapani ""Pietro Cerulli""",565,1,,,,,,,,,,,,,
+2020-10,istituto,174,CC03,Bolzano,88,1,,,,,,,,,,,,,
+2020-10,istituto,182,CC18,Padova,156,1,,,,,,,,,,,,,
+2020-11,nazionale,,,Italia,50568,15,24,9,,,,,,,,,,,
+2020-11,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",681,3,,,,,,,,,,,,,
+2020-11,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,182,-2,,,,,,,,,,,,,
+2020-11,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",294,-2,,,,,,,,,,,,,
+2020-11,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1163,13,,,,,,,,,,,,,
+2020-11,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",754,-2,,,,,,,,,,,,,
+2020-11,istituto,099,FF25,Larino,117,3,,,,,,,,,,,,,
+2020-11,istituto,168,DD02,Pisa,200,-3,,,,,,,,,,,,,
+2020-11,istituto,182,CC18,Padova,160,4,,,,,,,,,,,,,
+2020-11,istituto,189,CC17,"Verona ""Montorio""",335,1,,,,,,,,,,,,,
+2020-12,nazionale,,,Italia,50562,-6,5,11,,,,,,,,,,,
+2020-12,istituto,051,CC02,"Trieste ""Ernesto Mari""",138,2,,,,,,,,,,,,,
+2020-12,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",743,-11,,,,,,,,,,,,,
+2020-12,istituto,169,DD13,Volterra,189,2,,,,,,,,,,,,,
+2020-12,istituto,177,DD23,Spoleto,451,1,,,,,,,,,,,,,
+2021-01,nazionale,,,Italia,50551,-11,2,13,,,,,,,,,,,
+2021-01,istituto,017,HH39,Crotone,88,-9,,,,,,,,,,,,,
+2021-01,istituto,050,CC13,Pordenone,38,1,,,,,,,,,,,,,
+2021-01,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1059,1,,,,,,,,,,,,,
+2021-01,istituto,153,KK06,"Noto ""Attilio Bonincontro""",175,-2,,,,,,,,,,,,,
+2021-01,istituto,168,DD02,Pisa,198,-2,,,,,,,,,,,,,
+2021-02,nazionale,,,Italia,50551,0,3,3,,,,,,,,,,,
+2021-02,istituto,030,FF03,"Aversa ""Filippo Saporito""",258,2,,,,,,,,,,,,,
+2021-02,istituto,104,AA12,Biella,391,-2,,,,,,,,,,,,,
+2021-02,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1060,1,,,,,,,,,,,,,
+2021-02,istituto,187,CC16,Venezia Santa Maria Maggiore,158,-1,,,,,,,,,,,,,
+2021-03,nazionale,,,Italia,50779,228,232,4,,,,,,,,,,,
+2021-03,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",547,-2,,,,,,,,,,,,,
+2021-03,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1070,33,,,,,,,,,,,,,
+2021-03,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",293,-1,,,,,,,,,,,,,
+2021-03,istituto,075,BB02,"Brescia Canton Monbello ""Nerio Fischione""",189,3,,,,,,,,,,,,,
+2021-03,istituto,124,FF17,"Taranto ""Carmelo Magli""",503,196,,,,,,,,,,,,,
+2021-03,istituto,164,DD07,Livorno Gorgona,87,-1,,,,,,,,,,,,,
+2021-04,nazionale,,,Italia,50785,6,9,3,,,,,,,,,,,
+2021-04,istituto,037,FF11,"Salerno ""Antonio Caputo""",390,2,,,,,,,,,,,,,
+2021-04,istituto,045,BB30,Parma,655,1,,,,,,,,,,,,,
+2021-04,istituto,131,LL09,"Oristano ""Salvatore Soro""",260,-3,,,,,,,,,,,,,
+2021-04,istituto,179,DD18,Terni,415,6,,,,,,,,,,,,,
+2021-05,nazionale,,,Italia,50780,-5,12,17,,,,,,,,,,,
+2021-05,istituto,030,FF03,"Aversa ""Filippo Saporito""",255,-3,,,,,,,,,,,,,
+2021-05,istituto,043,BB10,Modena,369,3,,,,,,,,,,,,,
+2021-05,istituto,069,AA02,Genova Marassi,530,9,,,,,,,,,,,,,
+2021-05,istituto,071,AA06,Imperia,58,-2,,,,,,,,,,,,,
+2021-05,istituto,085,BB21,Mantova,97,-7,,,,,,,,,,,,,
+2021-05,istituto,109,AA19,Novara,158,-1,,,,,,,,,,,,,
+2021-05,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",89,-4,,,,,,,,,,,,,
+2021-06,nazionale,,,Italia,50779,-1,1,2,,,,,,,,,,,
+2021-06,istituto,069,AA02,Genova Marassi,528,-2,,,,,,,,,,,,,
+2021-06,istituto,158,DD05,Arezzo,104,1,,,,,,,,,,,,,
+2021-07,nazionale,,,Italia,50877,98,101,3,,,,,,,,,,,
+2021-07,istituto,004,EE17,Chieti,80,-2,,,,,,,,,,,,,
+2021-07,istituto,026,FF65,Lauro,50,23,,,,,,,,,,,,,
+2021-07,istituto,065,EE02,Roma Regina Coeli,615,9,,,,,,,,,,,,,
+2021-07,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1098,38,,,,,,,,,,,,,
+2021-07,istituto,116,FF16,Turi,108,8,,,,,,,,,,,,,
+2021-07,istituto,131,LL09,"Oristano ""Salvatore Soro""",259,-1,,,,,,,,,,,,,
+2021-07,istituto,171,DD16,Pistoia,75,19,,,,,,,,,,,,,
+2021-07,istituto,177,DD23,Spoleto,455,4,,,,,,,,,,,,,
+2021-08,nazionale,,,Italia,50867,-10,2,12,,,,,,,,,,,
+2021-08,istituto,011,HH02,"Potenza ""Antonio Santoro""",146,-2,,,,,,,,,,,,,
+2021-08,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1071,1,,,,,,,,,,,,,
+2021-08,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1155,-8,,,,,,,,,,,,,
+2021-08,istituto,122,FF23,San Severo,61,-1,,,,,,,,,,,,,
+2021-08,istituto,124,FF17,"Taranto ""Carmelo Magli""",502,-1,,,,,,,,,,,,,
+2021-08,istituto,179,DD18,Terni,416,1,,,,,,,,,,,,,
+2021-09,nazionale,,,Italia,50857,-10,2,12,,,,,,,,,,,
+2021-09,istituto,014,HH20,Paola,181,-1,,,,,,,,,,,,,
+2021-09,istituto,035,FF56,Pozzuoli,99,-7,,,,,,,,,,,,,
+2021-09,istituto,039,BB03,"Bologna ""Rocco D'Amato""",502,2,,,,,,,,,,,,,
+2021-09,istituto,053,CC10,"Udine ""Antonio Santoro""",86,-4,,,,,,,,,,,,,
+2021-10,nazionale,,,Italia,50851,-6,10,16,,,,,,,,,,,
+2021-10,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",552,5,,,,,,,,,,,,,
+2021-10,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",224,-16,,,,,,,,,,,,,
+2021-10,istituto,153,KK06,"Noto ""Attilio Bonincontro""",180,5,,,,,,,,,,,,,
+2021-11,nazionale,,,Italia,50809,-42,4,46,,,,,,,,,,,
+2021-11,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,1,,,,,,,,,,,,,
+2021-11,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1073,2,,,,,,,,,,,,,
+2021-11,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",742,-1,,,,,,,,,,,,,
+2021-11,istituto,083,BB22,Monza,394,-9,,,,,,,,,,,,,
+2021-11,istituto,115,FF05,"Bari ""Francesco Rucci""",284,-4,,,,,,,,,,,,,
+2021-11,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,-2,,,,,,,,,,,,,
+2021-11,istituto,130,LL07,"Onanì ""Onanì-Mamone""",290,-30,,,,,,,,,,,,,
+2021-11,istituto,136,KK13,Sciacca,73,1,,,,,,,,,,,,,
+2021-12,nazionale,,,Italia,50835,26,31,5,,,,,,,,,,,
+2021-12,istituto,035,FF56,Pozzuoli,105,6,,,,,,,,,,,,,
+2021-12,istituto,102,AA04,Alessandria San Michele,265,-2,,,,,,,,,,,,,
+2021-12,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1096,-2,,,,,,,,,,,,,
+2021-12,istituto,118,FF15,Trani,447,25,,,,,,,,,,,,,
+2021-12,istituto,141,KK24,Catania Bicocca,136,-1,,,,,,,,,,,,,
+2022-01,nazionale,,,Italia,50862,27,30,3,,,,,,,,,,,
+2022-01,istituto,010,HH15,Melfi,126,-2,,,,,,,,,,,,,
+2022-01,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",551,-1,,,,,,,,,,,,,
+2022-01,istituto,083,BB22,Monza,411,17,,,,,,,,,,,,,
+2022-01,istituto,182,CC18,Padova,173,13,,,,,,,,,,,,,
+2022-02,nazionale,,,Italia,50856,-6,21,27,,,,,,,,,,,
+2022-02,istituto,011,HH02,"Potenza ""Antonio Santoro""",161,15,,,,,,,,,,,,,
+2022-02,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",746,4,,,,,,,,,,,,,
+2022-02,istituto,096,EE14,Fossombrone,179,-23,,,,,,,,,,,,,
+2022-02,istituto,153,KK06,"Noto ""Attilio Bonincontro""",176,-4,,,,,,,,,,,,,
+2022-02,istituto,166,DD09,Lucca,63,1,,,,,,,,,,,,,
+2022-02,istituto,177,DD23,Spoleto,456,1,,,,,,,,,,,,,
+2022-03,nazionale,,,Italia,50853,-3,4,7,,,,,,,,,,,
+2022-03,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",441,-6,,,,,,,,,,,,,
+2022-03,istituto,115,FF05,"Bari ""Francesco Rucci""",283,-1,,,,,,,,,,,,,
+2022-03,istituto,153,KK06,"Noto ""Attilio Bonincontro""",180,4,,,,,,,,,,,,,
+2022-04,nazionale,,,Italia,50853,0,2,2,,,,,,,,,,,
+2022-04,istituto,094,EE27,Ascoli Piceno,105,1,,,,,,,,,,,,,
+2022-04,istituto,109,AA19,Novara,157,-1,,,,,,,,,,,,,
+2022-04,istituto,140,KK14,Caltagirone,541,-1,,,,,,,,,,,,,
+2022-04,istituto,181,CC05,Belluno,88,1,,,,,,,,,,,,,
+2022-05,nazionale,,,Italia,50859,6,6,0,,,,,,,,,,,
+2022-05,istituto,002,EE11,L'Aquila,237,2,,,,,,,,,,,,,
+2022-05,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1075,2,,,,,,,,,,,,,
+2022-05,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1098,2,,,,,,,,,,,,,
+2022-06,nazionale,,,Italia,50900,41,56,15,,,,,,,,,,,
+2022-06,istituto,002,EE11,L'Aquila,238,1,,,,,,,,,,,,,
+2022-06,istituto,011,HH02,"Potenza ""Antonio Santoro""",169,8,,,,,,,,,,,,,
+2022-06,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",818,9,,,,,,,,,,,,,
+2022-06,istituto,042,BB07,Castelfranco Emilia,218,12,,,,,,,,,,,,,
+2022-06,istituto,048,BB15,Rimini,109,-3,,,,,,,,,,,,,
+2022-06,istituto,069,AA02,Genova Marassi,552,24,,,,,,,,,,,,,
+2022-06,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1096,-2,,,,,,,,,,,,,
+2022-06,istituto,123,FF34,"Lecce ""Nuovo Complesso""",796,-10,,,,,,,,,,,,,
+2022-06,istituto,189,CC17,"Verona ""Montorio""",337,2,,,,,,,,,,,,,
+2022-07,nazionale,,,Italia,50909,9,10,1,,,,,,,,,,,
+2022-07,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1076,1,,,,,,,,,,,,,
+2022-07,istituto,048,BB15,Rimini,112,3,,,,,,,,,,,,,
+2022-07,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",263,3,,,,,,,,,,,,,
+2022-07,istituto,094,EE27,Ascoli Piceno,104,-1,,,,,,,,,,,,,
+2022-07,istituto,107,AA05,Fossano,139,2,,,,,,,,,,,,,
+2022-07,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1097,1,,,,,,,,,,,,,
+2022-08,nazionale,,,Italia,50922,13,21,8,,,,,,,,,,,
+2022-08,istituto,017,HH39,Crotone,85,-3,,,,,,,,,,,,,
+2022-08,istituto,037,FF11,"Salerno ""Antonio Caputo""",396,6,,,,,,,,,,,,,
+2022-08,istituto,094,EE27,Ascoli Piceno,103,-1,,,,,,,,,,,,,
+2022-08,istituto,105,AA26,"Alba ""Giuseppe Montalto""",138,-4,,,,,,,,,,,,,
+2022-08,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",454,15,,,,,,,,,,,,,
+2022-09,nazionale,,,Italia,50942,20,21,1,,,,,,,,,,,
+2022-09,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1077,1,,,,,,,,,,,,,
+2022-09,istituto,042,BB07,Castelfranco Emilia,221,3,,,,,,,,,,,,,
+2022-09,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",271,8,,,,,,,,,,,,,
+2022-09,istituto,152,KK05,Augusta,364,7,,,,,,,,,,,,,
+2022-09,istituto,177,DD23,Spoleto,458,2,,,,,,,,,,,,,
+2022-09,istituto,182,CC18,Padova,172,-1,,,,,,,,,,,,,
+2022-10,nazionale,,,Italia,51174,232,240,8,,,,,,,,,,,
+2022-10,istituto,009,HH14,Matera,132,7,,,,,,,,,,,,,
+2022-10,istituto,017,HH39,Crotone,99,14,,,,,,,,,,,,,
+2022-10,istituto,019,HH06,Locri,89,5,,,,,,,,,,,,,
+2022-10,istituto,020,HH19,"Palmi ""Filippo Salsone""",141,2,,,,,,,,,,,,,
+2022-10,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,186,4,,,,,,,,,,,,,
+2022-10,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",507,4,,,,,,,,,,,,,
+2022-10,istituto,027,FF68,"Sant'Angelo dei Lombardi ""Famiglietti, Forgetta, Bartolo""",126,6,,,,,,,,,,,,,
+2022-10,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1639,68,,,,,,,,,,,,,
+2022-10,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1082,5,,,,,,,,,,,,,
+2022-10,istituto,035,FF56,Pozzuoli,108,3,,,,,,,,,,,,,
+2022-10,istituto,036,FF64,Eboli,54,3,,,,,,,,,,,,,
+2022-10,istituto,038,FF24,Vallo della Lucania,40,-1,,,,,,,,,,,,,
+2022-10,istituto,069,AA02,Genova Marassi,550,-2,,,,,,,,,,,,,
+2022-10,istituto,074,BB06,Bergamo,319,4,,,,,,,,,,,,,
+2022-10,istituto,077,BB17,Como,242,2,,,,,,,,,,,,,
+2022-10,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",751,5,,,,,,,,,,,,,
+2022-10,istituto,096,EE14,Fossombrone,185,6,,,,,,,,,,,,,
+2022-10,istituto,110,AA27,Ivrea,195,1,,,,,,,,,,,,,
+2022-10,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1118,21,,,,,,,,,,,,,
+2022-10,istituto,114,FM04,Altamura,52,-1,,,,,,,,,,,,,
+2022-10,istituto,127,LL05,Isili,130,13,,,,,,,,,,,,,
+2022-10,istituto,128,LL06,"Lanusei ""San Daniele""",33,1,,,,,,,,,,,,,
+2022-10,istituto,130,LL07,"Onanì ""Onanì-Mamone""",292,2,,,,,,,,,,,,,
+2022-10,istituto,131,LL09,"Oristano ""Salvatore Soro""",267,8,,,,,,,,,,,,,
+2022-10,istituto,147,HH01,Messina,302,2,,,,,,,,,,,,,
+2022-10,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",571,26,,,,,,,,,,,,,
+2022-10,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",97,7,,,,,,,,,,,,,
+2022-10,istituto,153,KK06,"Noto ""Attilio Bonincontro""",176,-4,,,,,,,,,,,,,
+2022-10,istituto,154,KK08,Siracusa,545,13,,,,,,,,,,,,,
+2022-10,istituto,157,KK03,"Trapani ""Pietro Cerulli""",567,2,,,,,,,,,,,,,
+2022-10,istituto,158,DD05,Arezzo,108,4,,,,,,,,,,,,,
+2022-10,istituto,177,DD23,Spoleto,460,2,,,,,,,,,,,,,
+2022-11,nazionale,,,Italia,51333,159,179,20,,,,,,,,,,,
+2022-11,istituto,011,HH02,"Potenza ""Antonio Santoro""",179,10,,,,,,,,,,,,,
+2022-11,istituto,035,FF56,Pozzuoli,103,-5,,,,,,,,,,,,,
+2022-11,istituto,041,BB09,Forlì,144,-2,,,,,,,,,,,,,
+2022-11,istituto,049,CC14,"Gorizia ""Angiolo Bigazzi""",53,1,,,,,,,,,,,,,
+2022-11,istituto,051,CC02,"Trieste ""Ernesto Mari""",145,7,,,,,,,,,,,,,
+2022-11,istituto,071,AA06,Imperia,53,-5,,,,,,,,,,,,,
+2022-11,istituto,075,BB02,"Brescia Canton Monbello ""Nerio Fischione""",188,-1,,,,,,,,,,,,,
+2022-11,istituto,086,BB23,Pavia,532,14,,,,,,,,,,,,,
+2022-11,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,15,,,,,,,,,,,,,
+2022-11,istituto,104,AA12,Biella,393,2,,,,,,,,,,,,,
+2022-11,istituto,106,AA20,Cuneo,433,15,,,,,,,,,,,,,
+2022-11,istituto,107,AA05,Fossano,135,-4,,,,,,,,,,,,,
+2022-11,istituto,109,AA19,Novara,158,1,,,,,,,,,,,,,
+2022-11,istituto,113,AA13,Vercelli,231,4,,,,,,,,,,,,,
+2022-11,istituto,115,FF05,"Bari ""Francesco Rucci""",294,11,,,,,,,,,,,,,
+2022-11,istituto,116,FF16,Turi,107,-1,,,,,,,,,,,,,
+2022-11,istituto,117,FF06,Brindisi,120,6,,,,,,,,,,,,,
+2022-11,istituto,120,FF13,Foggia,364,-1,,,,,,,,,,,,,
+2022-11,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,2,,,,,,,,,,,,,
+2022-11,istituto,160,DD27,Firenze Sollicciano,502,11,,,,,,,,,,,,,
+2022-11,istituto,162,DD22,Massa Marittima,48,4,,,,,,,,,,,,,
+2022-11,istituto,164,DD07,Livorno Gorgona,89,2,,,,,,,,,,,,,
+2022-11,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",334,7,,,,,,,,,,,,,
+2022-11,istituto,167,AA08,Massa,183,12,,,,,,,,,,,,,
+2022-11,istituto,168,DD02,Pisa,197,-1,,,,,,,,,,,,,
+2022-11,istituto,170,DD43,Prato,589,8,,,,,,,,,,,,,
+2022-11,istituto,171,DD16,Pistoia,76,1,,,,,,,,,,,,,
+2022-11,istituto,173,DD17,Siena,58,3,,,,,,,,,,,,,
+2022-11,istituto,175,CC30,"Trento ""Spini di Gardolo""",419,9,,,,,,,,,,,,,
+2022-11,istituto,179,DD18,Terni,418,2,,,,,,,,,,,,,
+2022-11,istituto,180,AA11,Brissogne - Aosta,181,4,,,,,,,,,,,,,
+2022-11,istituto,181,CC05,Belluno,90,2,,,,,,,,,,,,,
+2022-11,istituto,182,CC18,Padova,188,16,,,,,,,,,,,,,
+2022-11,istituto,185,CC07,Treviso,141,4,,,,,,,,,,,,,
+2022-11,istituto,186,CC19,Venezia Giudecca,115,4,,,,,,,,,,,,,
+2022-11,istituto,187,CC16,Venezia Santa Maria Maggiore,159,1,,,,,,,,,,,,,
+2022-11,istituto,189,CC17,"Verona ""Montorio""",338,1,,,,,,,,,,,,,
+2022-12,nazionale,,,Italia,51328,-5,103,108,,,,,,,,,,,
+2022-12,istituto,003,EE12,Sulmona,334,5,,,,,,,,,,,,,
+2022-12,istituto,004,EE17,Chieti,86,6,,,,,,,,,,,,,
+2022-12,istituto,005,EE18,Lanciano,225,-4,,,,,,,,,,,,,
+2022-12,istituto,011,HH02,"Potenza ""Antonio Santoro""",98,-81,,,,,,,,,,,,,
+2022-12,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1085,3,,,,,,,,,,,,,
+2022-12,istituto,043,BB10,Modena,372,3,,,,,,,,,,,,,
+2022-12,istituto,048,BB15,Rimini,118,6,,,,,,,,,,,,,
+2022-12,istituto,056,EE22,Paliano,156,3,,,,,,,,,,,,,
+2022-12,istituto,059,EE03,Civitavecchia Giuseppe Passerini,144,1,,,,,,,,,,,,,
+2022-12,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",275,4,,,,,,,,,,,,,
+2022-12,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1173,18,,,,,,,,,,,,,
+2022-12,istituto,063,EE39,Roma Rebibbia IIIª casa,172,9,,,,,,,,,,,,,
+2022-12,istituto,065,EE02,Roma Regina Coeli,628,13,,,,,,,,,,,,,
+2022-12,istituto,075,BB02,"Brescia Canton Monbello ""Nerio Fischione""",185,-3,,,,,,,,,,,,,
+2022-12,istituto,077,BB17,Como,226,-16,,,,,,,,,,,,,
+2022-12,istituto,081,BB50,"Bollate ""IIª casa""",1267,16,,,,,,,,,,,,,
+2022-12,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",753,2,,,,,,,,,,,,,
+2022-12,istituto,097,EE24,Pesaro,153,10,,,,,,,,,,,,,
+2022-12,istituto,100,FF19,Isernia,50,2,,,,,,,,,,,,,
+2022-12,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1120,2,,,,,,,,,,,,,
+2022-12,istituto,178,DD14,Orvieto,97,-4,,,,,,,,,,,,,
+2023-01,nazionale,,,Italia,51403,75,126,51,,,,,,,,,,,
+2023-01,istituto,011,HH02,"Potenza ""Antonio Santoro""",120,22,,,,,,,,,,,,,
+2023-01,istituto,035,FF56,Pozzuoli,114,11,,,,,,,,,,,,,
+2023-01,istituto,042,BB07,Castelfranco Emilia,191,-30,,,,,,,,,,,,,
+2023-01,istituto,046,BB13,Ravenna,49,-6,,,,,,,,,,,,,
+2023-01,istituto,051,CC02,"Trieste ""Ernesto Mari""",151,6,,,,,,,,,,,,,
+2023-01,istituto,086,BB23,Pavia,520,-12,,,,,,,,,,,,,
+2023-01,istituto,179,DD18,Terni,422,4,,,,,,,,,,,,,
+2023-01,istituto,184,CC31,Rovigo,211,3,,,,,,,,,,,,,
+2023-01,istituto,186,CC19,Venezia Giudecca,112,-3,,,,,,,,,,,,,
+2023-01,istituto,189,CC17,"Verona ""Montorio""",418,80,,,,,,,,,,,,,
+2023-02,nazionale,,,Italia,51285,-118,11,129,,,,,,,,,,,
+2023-02,istituto,002,EE11,L'Aquila,232,-6,,,,,,,,,,,,,
+2023-02,istituto,004,EE17,Chieti,79,-7,,,,,,,,,,,,,
+2023-02,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",276,1,,,,,,,,,,,,,
+2023-02,istituto,027,FF68,"Sant'Angelo dei Lombardi ""Famiglietti, Forgetta, Bartolo""",124,-2,,,,,,,,,,,,,
+2023-02,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1077,-8,,,,,,,,,,,,,
+2023-02,istituto,035,FF56,Pozzuoli,98,-16,,,,,,,,,,,,,
+2023-02,istituto,037,FF11,"Salerno ""Antonio Caputo""",395,-1,,,,,,,,,,,,,
+2023-02,istituto,051,CC02,"Trieste ""Ernesto Mari""",150,-1,,,,,,,,,,,,,
+2023-02,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1178,5,,,,,,,,,,,,,
+2023-02,istituto,096,EE14,Fossombrone,182,-3,,,,,,,,,,,,,
+2023-02,istituto,099,FF25,Larino,119,2,,,,,,,,,,,,,
+2023-02,istituto,144,KK10,"Enna ""Luigi Bodenza""",169,-2,,,,,,,,,,,,,
+2023-02,istituto,185,CC07,Treviso,138,-3,,,,,,,,,,,,,
+2023-02,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,3,,,,,,,,,,,,,
+2023-02,istituto,189,CC17,"Verona ""Montorio""",338,-80,,,,,,,,,,,,,
+2023-03,nazionale,,,Italia,51261,-24,7,31,,,,,,,,,,,
+2023-03,istituto,005,EE18,Lanciano,226,1,,,,,,,,,,,,,
+2023-03,istituto,030,FF03,"Aversa ""Filippo Saporito""",248,-7,,,,,,,,,,,,,
+2023-03,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,-1,,,,,,,,,,,,,
+2023-03,istituto,069,AA02,Genova Marassi,530,-20,,,,,,,,,,,,,
+2023-03,istituto,096,EE14,Fossombrone,185,3,,,,,,,,,,,,,
+2023-03,istituto,104,AA12,Biella,395,2,,,,,,,,,,,,,
+2023-03,istituto,107,AA05,Fossano,136,1,,,,,,,,,,,,,
+2023-03,istituto,189,CC17,"Verona ""Montorio""",335,-3,,,,,,,,,,,,,
+2023-04,nazionale,,,Italia,51249,-12,3,15,,,,,,,,,,,
+2023-04,istituto,086,BB23,Pavia,516,-4,,,,,,,,,,,,,
+2023-04,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1118,-2,,,,,,,,,,,,,
+2023-04,istituto,129,LL08,Nuoro,378,3,,,,,,,,,,,,,
+2023-04,istituto,167,AA08,Massa,174,-9,,,,,,,,,,,,,
+2023-05,nazionale,,,Italia,51153,-96,48,144,,,,,,,,,,,
+2023-05,istituto,069,AA02,Genova Marassi,532,2,,,,,,,,,,,,,
+2023-05,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",223,-1,,,,,,,,,,,,,
+2023-05,istituto,104,AA12,Biella,270,-125,,,,,,,,,,,,,
+2023-05,istituto,113,AA13,Vercelli,268,37,,,,,,,,,,,,,
+2023-05,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1164,-18,,,,,,,,,,,,,
+2023-05,istituto,172,DD12,San Gimignano,243,8,,,,,,,,,,,,,
+2023-05,istituto,175,CC30,"Trento ""Spini di Gardolo""",420,1,,,,,,,,,,,,,
+2023-06,nazionale,,,Italia,51187,34,125,91,,,,,,,,,,,
+2023-06,istituto,007,EE05,Pescara,276,-2,,,,,,,,,,,,,
+2023-06,istituto,011,HH02,"Potenza ""Antonio Santoro""",110,-10,,,,,,,,,,,,,
+2023-06,istituto,039,BB03,"Bologna ""Rocco D'Amato""",498,-4,,,,,,,,,,,,,
+2023-06,istituto,096,EE14,Fossombrone,182,-3,,,,,,,,,,,,,
+2023-06,istituto,104,AA12,Biella,395,125,,,,,,,,,,,,,
+2023-06,istituto,109,AA19,Novara,156,-2,,,,,,,,,,,,,
+2023-06,istituto,113,AA13,Vercelli,231,-37,,,,,,,,,,,,,
+2023-06,istituto,157,KK03,"Trapani ""Pietro Cerulli""",563,-4,,,,,,,,,,,,,
+2023-06,istituto,160,DD27,Firenze Sollicciano,473,-29,,,,,,,,,,,,,
+2023-07,nazionale,,,Italia,51285,98,116,18,,,,,,,,,,,
+2023-07,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,2,,,,,,,,,,,,,
+2023-07,istituto,014,HH20,Paola,187,6,,,,,,,,,,,,,
+2023-07,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",705,23,,,,,,,,,,,,,
+2023-07,istituto,019,HH06,Locri,86,-3,,,,,,,,,,,,,
+2023-07,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1632,-7,,,,,,,,,,,,,
+2023-07,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1170,-8,,,,,,,,,,,,,
+2023-07,istituto,069,AA02,Genova Marassi,535,3,,,,,,,,,,,,,
+2023-07,istituto,096,EE14,Fossombrone,185,3,,,,,,,,,,,,,
+2023-07,istituto,160,DD27,Firenze Sollicciano,497,24,,,,,,,,,,,,,
+2023-07,istituto,173,DD17,Siena,113,55,,,,,,,,,,,,,
+2023-08,nazionale,,,Italia,51206,-79,13,92,,,,,,,,,,,
+2023-08,istituto,005,EE18,Lanciano,227,1,,,,,,,,,,,,,
+2023-08,istituto,014,HH20,Paola,181,-6,,,,,,,,,,,,,
+2023-08,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,-23,,,,,,,,,,,,,
+2023-08,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",749,-4,,,,,,,,,,,,,
+2023-08,istituto,096,EE14,Fossombrone,182,-3,,,,,,,,,,,,,
+2023-08,istituto,116,FF16,Turi,108,1,,,,,,,,,,,,,
+2023-08,istituto,117,FF06,Brindisi,119,-1,,,,,,,,,,,,,
+2023-08,istituto,123,FF34,"Lecce ""Nuovo Complesso""",809,11,,,,,,,,,,,,,
+2023-08,istituto,173,DD17,Siena,58,-55,,,,,,,,,,,,,
+2023-09,nazionale,,,Italia,51285,79,115,36,,,,,,,,,,,
+2023-09,istituto,005,EE18,Lanciano,238,11,,,,,,,,,,,,,
+2023-09,istituto,008,EE13,Teramo,305,50,,,,,,,,,,,,,
+2023-09,istituto,030,FF03,"Aversa ""Filippo Saporito""",247,-1,,,,,,,,,,,,,
+2023-09,istituto,037,FF11,"Salerno ""Antonio Caputo""",372,-23,,,,,,,,,,,,,
+2023-09,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",563,50,,,,,,,,,,,,,
+2023-09,istituto,095,EE16,Fermo,43,2,,,,,,,,,,,,,
+2023-09,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,-11,,,,,,,,,,,,,
+2023-09,istituto,131,LL09,"Oristano ""Salvatore Soro""",266,-1,,,,,,,,,,,,,
+2023-09,istituto,177,DD23,Spoleto,462,2,,,,,,,,,,,,,
+2023-10,nazionale,,,Italia,51275,-10,0,10,,,,,,,,,,,
+2023-10,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,-6,,,,,,,,,,,,,
+2023-10,istituto,050,CC13,Pordenone,37,-1,,,,,,,,,,,,,
+2023-10,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,-3,,,,,,,,,,,,,
+2023-11,nazionale,,,Italia,51272,-3,6,9,,,,,,,,,,,
+2023-11,istituto,021,HH44,Reggio Calabria Arghillà,294,-8,,,,,,,,,,,,,
+2023-11,istituto,030,FF03,"Aversa ""Filippo Saporito""",253,6,,,,,,,,,,,,,
+2023-11,istituto,086,BB23,Pavia,515,-1,,,,,,,,,,,,,
+2023-12,nazionale,,,Italia,51179,-93,27,120,,,,,,,,,,,
+2023-12,istituto,005,EE18,Lanciano,263,25,,,,,,,,,,,,,
+2023-12,istituto,008,EE13,Teramo,255,-50,,,,,,,,,,,,,
+2023-12,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",513,-50,,,,,,,,,,,,,
+2023-12,istituto,075,BB02,"Brescia Canton Monbello ""Nerio Fischione""",182,-3,,,,,,,,,,,,,
+2023-12,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",424,-17,,,,,,,,,,,,,
+2023-12,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,2,,,,,,,,,,,,,
+2024-01,nazionale,,,Italia,51347,168,178,10,,,,,,,,,,,
+2024-01,istituto,005,EE18,Lanciano,289,26,,,,,,,,,,,,,
+2024-01,istituto,009,HH14,Matera,157,25,,,,,,,,,,,,,
+2024-01,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",552,1,,,,,,,,,,,,,
+2024-01,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1624,-8,,,,,,,,,,,,,
+2024-01,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,4,,,,,,,,,,,,,
+2024-01,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",754,5,,,,,,,,,,,,,
+2024-01,istituto,116,FF16,Turi,140,32,,,,,,,,,,,,,
+2024-01,istituto,121,FF14,Lucera,135,-2,,,,,,,,,,,,,
+2024-01,istituto,122,FF23,San Severo,120,59,,,,,,,,,,,,,
+2024-01,istituto,178,DD14,Orvieto,98,1,,,,,,,,,,,,,
+2024-01,istituto,183,CC25,Padova Nuovo Complesso,463,25,,,,,,,,,,,,,
+2024-02,nazionale,,,Italia,51187,-160,1,161,,,,,,,,,,,
+2024-02,istituto,003,EE12,Sulmona,323,-11,,,,,,,,,,,,,
+2024-02,istituto,009,HH14,Matera,132,-25,,,,,,,,,,,,,
+2024-02,istituto,030,FF03,"Aversa ""Filippo Saporito""",254,1,,,,,,,,,,,,,
+2024-02,istituto,104,AA12,Biella,394,-1,,,,,,,,,,,,,
+2024-02,istituto,116,FF16,Turi,108,-32,,,,,,,,,,,,,
+2024-02,istituto,122,FF23,San Severo,61,-59,,,,,,,,,,,,,
+2024-02,istituto,157,KK03,"Trapani ""Pietro Cerulli""",555,-8,,,,,,,,,,,,,
+2024-02,istituto,183,CC25,Padova Nuovo Complesso,438,-25,,,,,,,,,,,,,
+2024-03,nazionale,,,Italia,51178,-9,0,9,,,,,,,,,,,
+2024-03,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",503,-4,,,,,,,,,,,,,
+2024-03,istituto,054,EE06,Cassino,200,-3,,,,,,,,,,,,,
+2024-03,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,-2,,,,,,,,,,,,,
+2024-04,nazionale,,,Italia,51167,-11,0,11,,,,,,,,,,,
+2024-04,istituto,113,AA13,Vercelli,230,-1,,,,,,,,,,,,,
+2024-04,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,-2,,,,,,,,,,,,,
+2024-04,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,-2,,,,,,,,,,,,,
+2024-04,istituto,177,DD23,Spoleto,456,-6,,,,,,,,,,,,,
+2024-05,nazionale,,,Italia,51241,74,74,0,,,,,,,,,,,
+2024-05,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1109,32,,,,,,,,,,,,,
+2024-05,istituto,053,CC10,"Udine ""Antonio Santoro""",95,9,,,,,,,,,,,,,
+2024-05,istituto,117,FF06,Brindisi,152,33,,,,,,,,,,,,,
+2024-06,nazionale,,,Italia,51234,-7,0,7,,,,,,,,,,,
+2024-06,istituto,002,EE11,L'Aquila,228,-4,,,,,,,,,,,,,
+2024-06,istituto,028,FF08,Benevento,259,-2,,,,,,,,,,,,,
+2024-06,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,-1,,,,,,,,,,,,,
+2024-07,nazionale,,,Italia,51207,-27,40,67,,,,,,,,,,,
+2024-07,istituto,005,EE18,Lanciano,227,-62,,,,,,,,,,,,,
+2024-07,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1142,33,,,,,,,,,,,,,
+2024-07,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",749,-5,,,,,,,,,,,,,
+2024-07,istituto,174,CC03,Bolzano,95,7,,,,,,,,,,,,,
+2024-08,nazionale,,,Italia,50911,-296,5,301,,,,,,,,,,,
+2024-08,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1323,-301,,,,,,,,,,,,,
+2024-08,istituto,039,BB03,"Bologna ""Rocco D'Amato""",503,5,,,,,,,,,,,,,
+2024-09,nazionale,,,Italia,51196,285,305,20,,,,,,,,,,,
+2024-09,istituto,005,EE18,Lanciano,223,-4,,,,,,,,,,,,,
+2024-09,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1624,301,,,,,,,,,,,,,
+2024-09,istituto,056,EE22,Paliano,153,-3,,,,,,,,,,,,,
+2024-09,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",746,-3,,,,,,,,,,,,,
+2024-09,istituto,137,KK09,Caltanissetta,183,3,,,,,,,,,,,,,
+2024-09,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1165,1,,,,,,,,,,,,,
+2024-09,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",95,-2,,,,,,,,,,,,,
+2024-09,istituto,174,CC03,Bolzano,88,-7,,,,,,,,,,,,,
+2024-09,istituto,181,CC05,Belluno,89,-1,,,,,,,,,,,,,
+2024-10,nazionale,,,Italia,51181,-15,16,31,50482,4190,46292,189,,,,,,,
+2024-10,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,-3,,,503,24,479,,,,,,,,2024-10-29
+2024-10,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",562,10,,,562,28,534,,,,,,,,2024-10-29
+2024-10,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,4,,,517,33,484,,,,,,,,2024-10-29
+2024-10,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,2,,,46,1,45,,,,,,,,2024-10-29
+2024-10,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,-27,,,387,78,309,,,,,,,,2024-10-29
+2024-10,istituto,159,DD49,Firenze Mario Gozzini,91,-1,,,91,14,77,,,,,,,,2024-10-29
+2024-11,nazionale,,,Italia,51165,-16,3,19,50463,4270,46193,189,-19,,,193,113,-99,
+2024-11,istituto,009,HH14,Matera,132,,,,132,7,125,,,1,-1,,,,2024-11-30
+2024-11,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,12,208,,,3,-3,,,,2024-11-30
+2024-11,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,58,624,,,2,-2,,,,2024-11-30
+2024-11,istituto,017,HH39,Crotone,99,,,,99,8,91,,,4,-4,,,,2024-11-30
+2024-11,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,0,294,,,-1,1,,,,2024-11-30
+2024-11,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,28,378,,,12,-12,,,,2024-11-30
+2024-11,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,-13,,,263,16,247,,-13,,-13,,,,2024-11-30
+2024-11,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,,,,500,24,476,,-3,,-3,,,,2024-11-30
+2024-11,istituto,028,FF08,Benevento,259,,,,259,8,251,,,1,-1,,,,2024-11-30
+2024-11,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1142,,,,1142,14,1128,,,1,-1,,,,2024-11-30
+2024-11,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,3,373,,,3,-3,,,,2024-11-30
+2024-11,istituto,039,BB03,"Bologna ""Rocco D'Amato""",503,,,,503,26,477,,,4,-4,,,,2024-11-30
+2024-11,istituto,042,BB07,Castelfranco Emilia,191,,,,191,42,149,,,-1,1,,,,2024-11-30
+2024-11,istituto,044,BB04,"Piacenza ""San Lazzaro""",416,,,,416,18,398,,,8,-8,,,,2024-11-30
+2024-11,istituto,045,BB30,Parma,655,,,,655,37,618,,,3,-3,,,,2024-11-30
+2024-11,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,,,,292,62,230,,,3,-3,,,,2024-11-30
+2024-11,istituto,052,CC26,Tolmezzo,149,,,,149,1,148,,,1,-1,,,,2024-11-30
+2024-11,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,4,91,,,4,-4,,,,2024-11-30
+2024-11,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,55,462,,,22,-22,,,,2024-11-30
+2024-11,istituto,058,EE48,"Rieti ""Nuovo Complesso""",295,,,,295,6,289,,,-18,18,,,,2024-11-30
+2024-11,istituto,065,EE02,Roma Regina Coeli,628,,,,628,62,566,,,4,-4,,,,2024-11-30
+2024-11,istituto,069,AA02,Genova Marassi,535,,,,535,0,535,,,-4,4,,,,2024-11-30
+2024-11,istituto,071,AA06,Imperia,53,,,,53,0,53,,,-1,1,,,,2024-11-30
+2024-11,istituto,077,BB17,Como,226,,,,226,3,223,,,1,-1,,,,2024-11-30
+2024-11,istituto,080,BB20,Lodi,45,,,,45,3,42,,,2,-2,,,,2024-11-30
+2024-11,istituto,081,BB50,"Bollate ""IIª casa""",1267,,,,1267,6,1261,,,1,-1,,,,2024-11-30
+2024-11,istituto,083,BB22,Monza,411,,,,411,3,408,,,2,-2,,,,2024-11-30
+2024-11,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,23,895,,,7,-7,,,,2024-11-30
+2024-11,istituto,086,BB23,Pavia,515,,,,515,6,509,,,5,-5,,,,2024-11-30
+2024-11,istituto,087,BB26,Vigevano,242,,,,242,20,222,,,-4,4,,,,2024-11-30
+2024-11,istituto,090,BB16,Busto Arsizio,240,,,,240,15,225,,,1,-1,,,,2024-11-30
+2024-11,istituto,097,EE24,Pesaro,156,3,,,156,1,155,,3,,3,,,,2024-11-30
+2024-11,istituto,098,FF12,Campobasso,106,,,,106,12,94,,,2,-2,,,,2024-11-30
+2024-11,istituto,099,FF25,Larino,119,,,,119,25,94,,,25,-25,,,,2024-11-30
+2024-11,istituto,100,FF19,Isernia,44,-6,,,44,0,44,,-6,,-6,,,,2024-11-30
+2024-11,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,22,211,,,-1,1,,,,2024-11-30
+2024-11,istituto,103,AA10,Asti,205,,,,205,1,204,,,-1,1,,,,2024-11-30
+2024-11,istituto,106,AA20,Cuneo,433,,,,433,53,380,,,-4,4,,,,2024-11-30
+2024-11,istituto,110,AA27,Ivrea,195,,,,195,6,189,,,-1,1,,,,2024-11-30
+2024-11,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,22,1095,,,-3,3,,,,2024-11-30
+2024-11,istituto,113,AA13,Vercelli,230,,,,230,42,188,,,4,-4,,,,2024-11-30
+2024-11,istituto,115,FF05,"Bari ""Francesco Rucci""",294,,,,294,42,252,,,-3,3,,,,2024-11-30
+2024-11,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,50,748,,,-7,7,,,,2024-11-30
+2024-11,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,16,484,,,-1,1,,,,2024-11-30
+2024-11,istituto,129,LL08,Nuoro,378,,,,378,105,273,,,-2,2,,,,2024-11-30
+2024-11,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,2,262,,,2,-2,,,,2024-11-30
+2024-11,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,25,258,,,6,-6,,,,2024-11-30
+2024-11,istituto,141,KK24,Catania Bicocca,136,,,,136,5,131,,,2,-2,,,,2024-11-30
+2024-11,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,0,279,,,-1,1,,,,2024-11-30
+2024-11,istituto,143,KK26,Giarre,58,,,,58,7,51,,,7,-7,,,,2024-11-30
+2024-11,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,12,155,,,7,-7,,,,2024-11-30
+2024-11,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,82,305,,,4,-4,,,,2024-11-30
+2024-11,istituto,147,HH01,Messina,302,,,,302,84,218,,,1,-1,,,,2024-11-30
+2024-11,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,34,535,,,-45,45,,,,2024-11-30
+2024-11,istituto,154,KK08,Siracusa,545,,,,545,1,544,,,1,-1,,,,2024-11-30
+2024-11,istituto,158,DD05,Arezzo,108,,,,108,85,23,,,1,-1,,,,2024-11-30
+2024-11,istituto,160,DD27,Firenze Sollicciano,497,,,,497,135,362,,,-1,1,,,,2024-11-30
+2024-11,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",334,,,,334,31,303,,,18,-18,,,,2024-11-30
+2024-11,istituto,167,AA08,Massa,174,,,,174,8,166,,,2,-2,,,,2024-11-30
+2024-11,istituto,174,CC03,Bolzano,88,,,,88,0,88,,,-3,3,,,,2024-11-30
+2024-11,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,4,418,,,-1,1,,,,2024-11-30
+2024-11,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,56,307,,,2,-2,,,,2024-11-30
+2024-11,istituto,177,DD23,Spoleto,456,,,,456,0,456,,,-6,6,,,,2024-11-30
+2024-11,istituto,180,AA11,Brissogne - Aosta,181,,,,181,13,168,,,7,-7,,,,2024-11-30
+2024-11,istituto,182,CC18,Padova,188,,,,188,8,180,,,4,-4,,,,2024-11-30
+2024-11,istituto,184,CC31,Rovigo,211,,,,211,2,209,,,-4,4,,,,2024-11-30
+2024-11,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,3,156,,,3,-3,,,,2024-11-30
+2024-12,nazionale,,,Italia,51312,147,201,54,50610,4256,46354,189,147,,,91,105,161,
+2024-12,istituto,003,EE12,Sulmona,519,196,,,519,8,511,,196,,196,,,,2024-12-31
+2024-12,istituto,012,HH12,"Castrovillari ""Rosa Sisca""",122,,,,122,0,122,,,-1,1,,,,2024-12-31
+2024-12,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,9,211,,,-3,3,,,,2024-12-31
+2024-12,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,51,631,,,-7,7,,,,2024-12-31
+2024-12,istituto,017,HH39,Crotone,99,,,,99,6,93,,,-2,2,,,,2024-12-31
+2024-12,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,8,286,,,8,-8,,,,2024-12-31
+2024-12,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,15,165,,,7,-7,,,,2024-12-31
+2024-12,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,33,373,,,5,-5,,,,2024-12-31
+2024-12,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,,,,263,13,250,,,-3,3,,,,2024-12-31
+2024-12,istituto,028,FF08,Benevento,259,,,,259,6,253,,,-2,2,,,,2024-12-31
+2024-12,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1096,-46,,,1096,14,1082,,-46,,-46,,,,2024-12-31
+2024-12,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,4,,,507,22,485,,4,-4,8,,,,2024-12-31
+2024-12,istituto,044,BB04,"Piacenza ""San Lazzaro""",416,,,,416,17,399,,,-1,1,,,,2024-12-31
+2024-12,istituto,045,BB30,Parma,655,,,,655,40,615,,,3,-3,,,,2024-12-31
+2024-12,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,,,,292,59,233,,,-3,3,,,,2024-12-31
+2024-12,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,3,92,,,-1,1,,,,2024-12-31
+2024-12,istituto,070,AA45,Genova Pontedecimo,96,,,,96,10,86,,,-1,1,,,,2024-12-31
+2024-12,istituto,077,BB17,Como,226,,,,226,1,225,,,-2,2,,,,2024-12-31
+2024-12,istituto,080,BB20,Lodi,45,,,,45,1,44,,,-2,2,,,,2024-12-31
+2024-12,istituto,081,BB50,"Bollate ""IIª casa""",1267,,,,1267,2,1265,,,-4,4,,,,2024-12-31
+2024-12,istituto,083,BB22,Monza,411,,,,411,1,410,,,-2,2,,,,2024-12-31
+2024-12,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,18,900,,,-5,5,,,,2024-12-31
+2024-12,istituto,086,BB23,Pavia,515,,,,515,10,505,,,4,-4,,,,2024-12-31
+2024-12,istituto,087,BB26,Vigevano,242,,,,242,14,228,,,-6,6,,,,2024-12-31
+2024-12,istituto,090,BB16,Busto Arsizio,240,,,,240,12,228,,,-3,3,,,,2024-12-31
+2024-12,istituto,094,EE27,Ascoli Piceno,103,,,,103,3,100,,,-1,1,,,,2024-12-31
+2024-12,istituto,098,FF12,Campobasso,107,1,,,107,11,96,,1,-1,2,,,,2024-12-31
+2024-12,istituto,099,FF25,Larino,119,,,,119,1,118,,,-24,24,,,,2024-12-31
+2024-12,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,23,210,,,1,-1,,,,2024-12-31
+2024-12,istituto,102,AA04,Alessandria San Michele,265,,,,265,2,263,,,1,-1,,,,2024-12-31
+2024-12,istituto,106,AA20,Cuneo,433,,,,433,55,378,,,2,-2,,,,2024-12-31
+2024-12,istituto,112,AA14,Verbania,53,,,,53,7,46,,,7,-7,,,,2024-12-31
+2024-12,istituto,113,AA13,Vercelli,230,,,,230,46,184,,,4,-4,,,,2024-12-31
+2024-12,istituto,118,FF15,Trani,447,,,,447,150,297,,,4,-4,,,,2024-12-31
+2024-12,istituto,120,FF13,Foggia,364,,,,364,53,311,,,34,-34,,,,2024-12-31
+2024-12,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,11,156,,,-1,1,,,,2024-12-31
+2024-12,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,83,304,,,1,-1,,,,2024-12-31
+2024-12,istituto,154,KK08,Siracusa,545,,,,545,0,545,,,-1,1,,,,2024-12-31
+2024-12,istituto,160,DD27,Firenze Sollicciano,497,,,,497,136,361,,,1,-1,,,,2024-12-31
+2024-12,istituto,166,DD09,Lucca,63,,,,63,25,38,,,3,-3,,,,2024-12-31
+2024-12,istituto,169,DD13,Volterra,189,,,,189,1,188,,,1,-1,,,,2024-12-31
+2024-12,istituto,170,DD43,Prato,589,,,,589,7,582,,,4,-4,,,,2024-12-31
+2024-12,istituto,171,DD16,Pistoia,76,,,,76,1,75,,,1,-1,,,,2024-12-31
+2024-12,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,55,308,,,-1,1,,,,2024-12-31
+2024-12,istituto,180,AA11,Brissogne - Aosta,181,,,,181,11,170,,,-2,2,,,,2024-12-31
+2024-12,istituto,182,CC18,Padova,188,,,,188,1,187,,,-7,7,,,,2024-12-31
+2024-12,istituto,184,CC31,Rovigo,209,-2,,,209,0,209,,-2,-2,,,,,2024-12-31
+2024-12,istituto,185,CC07,Treviso,132,-6,,,132,0,132,,-6,-12,6,,,,2024-12-31
+2024-12,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,2,157,,,-1,1,,,,2024-12-31
+2025-01,nazionale,,,Italia,51300,-12,0,12,50598,4213,46385,189,-12,,,101,144,31,
+2025-01,istituto,008,EE13,Teramo,255,,,,255,3,252,,,2,-2,,,,2025-01-31
+2025-01,istituto,011,HH02,"Potenza ""Antonio Santoro""",104,-6,,,104,43,61,,-6,-15,9,,,,2025-01-31
+2025-01,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,2,218,,,-7,7,,,,2025-01-31
+2025-01,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,49,633,,,-2,2,,,,2025-01-31
+2025-01,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,16,390,,,-17,17,,,,2025-01-31
+2025-01,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,,,,500,36,464,,,12,-12,,,,2025-01-31
+2025-01,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",818,,,,818,100,718,,,-25,25,,,,2025-01-31
+2025-01,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1093,-3,,,1093,13,1080,,-3,-1,-2,,,,2025-01-31
+2025-01,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,0,376,,,-3,3,,,,2025-01-31
+2025-01,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,24,483,,,2,-2,,,,2025-01-31
+2025-01,istituto,044,BB04,"Piacenza ""San Lazzaro""",415,-1,,,415,9,406,,-1,-8,7,,,,2025-01-31
+2025-01,istituto,051,CC02,"Trieste ""Ernesto Mari""",150,,,,150,15,135,,,11,-11,,,,2025-01-31
+2025-01,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,1,94,,,-2,2,,,,2025-01-31
+2025-01,istituto,054,EE06,Cassino,200,,,,200,69,131,,,-4,4,,,,2025-01-31
+2025-01,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,28,489,,,-27,27,,,,2025-01-31
+2025-01,istituto,065,EE02,Roma Regina Coeli,628,,,,628,58,570,,,-4,4,,,,2025-01-31
+2025-01,istituto,080,BB20,Lodi,45,,,,45,2,43,,,1,-1,,,,2025-01-31
+2025-01,istituto,083,BB22,Monza,411,,,,411,5,406,,,4,-4,,,,2025-01-31
+2025-01,istituto,086,BB23,Pavia,515,,,,515,25,490,,,15,-15,,,,2025-01-31
+2025-01,istituto,087,BB26,Vigevano,242,,,,242,16,226,,,2,-2,,,,2025-01-31
+2025-01,istituto,094,EE27,Ascoli Piceno,103,,,,103,1,102,,,-2,2,,,,2025-01-31
+2025-01,istituto,102,AA04,Alessandria San Michele,265,,,,265,3,262,,,1,-1,,,,2025-01-31
+2025-01,istituto,103,AA10,Asti,205,,,,205,6,199,,,5,-5,,,,2025-01-31
+2025-01,istituto,104,AA12,Biella,392,-2,,,392,1,391,,-2,-3,1,,,,2025-01-31
+2025-01,istituto,106,AA20,Cuneo,433,,,,433,54,379,,,-1,1,,,,2025-01-31
+2025-01,istituto,110,AA27,Ivrea,195,,,,195,8,187,,,2,-2,,,,2025-01-31
+2025-01,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,25,1092,,,3,-3,,,,2025-01-31
+2025-01,istituto,113,AA13,Vercelli,230,,,,230,47,183,,,1,-1,,,,2025-01-31
+2025-01,istituto,115,FF05,"Bari ""Francesco Rucci""",294,,,,294,43,251,,,1,-1,,,,2025-01-31
+2025-01,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,51,747,,,1,-1,,,,2025-01-31
+2025-01,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,18,482,,,2,-2,,,,2025-01-31
+2025-01,istituto,139,KK22,San Cataldo,135,,,,135,0,135,,,-1,1,,,,2025-01-31
+2025-01,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,97,290,,,14,-14,,,,2025-01-31
+2025-01,istituto,147,HH01,Messina,302,,,,302,89,213,,,5,-5,,,,2025-01-31
+2025-01,istituto,170,DD43,Prato,589,,,,589,1,588,,,-6,6,,,,2025-01-31
+2025-01,istituto,177,DD23,Spoleto,456,,,,456,11,445,,,11,-11,,,,2025-01-31
+2025-01,istituto,180,AA11,Brissogne - Aosta,181,,,,181,9,172,,,-2,2,,,,2025-01-31
+2025-01,istituto,182,CC18,Padova,188,,,,188,5,183,,,4,-4,,,,2025-01-31
+2025-01,istituto,184,CC31,Rovigo,209,,,,209,2,207,,,2,-2,,,,2025-01-31
+2025-01,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,1,158,,,-1,1,,,,2025-01-31
+2025-01,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,15,261,,,-13,13,,,,2025-01-31
+2025-02,nazionale,,,Italia,51323,23,25,2,50621,4255,46366,189,23,,,173,131,-19,
+2025-02,istituto,001,EE10,Avezzano,53,,,,53,4,49,,,2,-2,,,,2025-02-28
+2025-02,istituto,007,EE05,Pescara,276,,,,276,33,243,,,29,-29,,,,2025-02-28
+2025-02,istituto,008,EE13,Teramo,255,,,,255,5,250,,,2,-2,,,,2025-02-28
+2025-02,istituto,010,HH15,Melfi,126,,,,126,54,72,,,54,-54,,,,2025-02-28
+2025-02,istituto,011,HH02,"Potenza ""Antonio Santoro""",105,1,,,105,44,61,,1,1,,,,,2025-02-28
+2025-02,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,42,640,,,-7,7,,,,2025-02-28
+2025-02,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,20,160,,,5,-5,,,,2025-02-28
+2025-02,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,7,399,,,-9,9,,,,2025-02-28
+2025-02,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,,,,500,37,463,,,1,-1,,,,2025-02-28
+2025-02,istituto,027,FF68,"Sant'Angelo dei Lombardi ""Famiglietti, Forgetta, Bartolo""",124,,,,124,0,124,,,-7,7,,,,2025-02-28
+2025-02,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",826,8,,,826,100,726,,8,,8,,,,2025-02-28
+2025-02,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1109,16,,,1109,13,1096,,16,,16,,,,2025-02-28
+2025-02,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,21,486,,,-3,3,,,,2025-02-28
+2025-02,istituto,041,BB09,Forlì,144,,,,144,13,131,,,1,-1,,,,2025-02-28
+2025-02,istituto,044,BB04,"Piacenza ""San Lazzaro""",415,,,,415,0,415,,,-9,9,,,,2025-02-28
+2025-02,istituto,045,BB30,Parma,655,,,,655,36,619,,,-4,4,,,,2025-02-28
+2025-02,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,,,,292,58,234,,,-1,1,,,,2025-02-28
+2025-02,istituto,051,CC02,"Trieste ""Ernesto Mari""",150,,,,150,17,133,,,2,-2,,,,2025-02-28
+2025-02,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,2,93,,,1,-1,,,,2025-02-28
+2025-02,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,53,464,,,25,-25,,,,2025-02-28
+2025-02,istituto,069,AA02,Genova Marassi,535,,,,535,1,534,,,1,-1,,,,2025-02-28
+2025-02,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",223,,,,223,0,223,,,-2,2,,,,2025-02-28
+2025-02,istituto,078,BB18,Cremona,394,,,,394,11,383,,,1,-1,,,,2025-02-28
+2025-02,istituto,080,BB20,Lodi,45,,,,45,1,44,,,-1,1,,,,2025-02-28
+2025-02,istituto,081,BB50,"Bollate ""IIª casa""",1267,,,,1267,1,1266,,,-1,1,,,,2025-02-28
+2025-02,istituto,083,BB22,Monza,411,,,,411,1,410,,,-4,4,,,,2025-02-28
+2025-02,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,22,896,,,4,-4,,,,2025-02-28
+2025-02,istituto,085,BB21,Mantova,97,,,,97,1,96,,,-2,2,,,,2025-02-28
+2025-02,istituto,088,BB37,"Voghera ""Nuovo Complesso""",341,,,,341,1,340,,,1,-1,,,,2025-02-28
+2025-02,istituto,089,BB24,Sondrio,26,,,,26,2,24,,,2,-2,,,,2025-02-28
+2025-02,istituto,090,BB16,Busto Arsizio,240,,,,240,14,226,,,2,-2,,,,2025-02-28
+2025-02,istituto,098,FF12,Campobasso,107,,,,107,10,97,,,-1,1,,,,2025-02-28
+2025-02,istituto,099,FF25,Larino,119,,,,119,10,109,,,9,-9,,,,2025-02-28
+2025-02,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,0,233,,,-23,23,,,,2025-02-28
+2025-02,istituto,102,AA04,Alessandria San Michele,265,,,,265,4,261,,,1,-1,,,,2025-02-28
+2025-02,istituto,106,AA20,Cuneo,433,,,,433,55,378,,,1,-1,,,,2025-02-28
+2025-02,istituto,110,AA27,Ivrea,195,,,,195,9,186,,,1,-1,,,,2025-02-28
+2025-02,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,23,1094,,,-2,2,,,,2025-02-28
+2025-02,istituto,112,AA14,Verbania,53,,,,53,3,50,,,-4,4,,,,2025-02-28
+2025-02,istituto,113,AA13,Vercelli,230,,,,230,45,185,,,-2,2,,,,2025-02-28
+2025-02,istituto,114,FM04,Altamura,52,,,,52,4,48,,,3,-3,,,,2025-02-28
+2025-02,istituto,115,FF05,"Bari ""Francesco Rucci""",294,,,,294,34,260,,,-9,9,,,,2025-02-28
+2025-02,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,17,483,,,-1,1,,,,2025-02-28
+2025-02,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,23,260,,,-2,2,,,,2025-02-28
+2025-02,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,104,283,,,7,-7,,,,2025-02-28
+2025-02,istituto,147,HH01,Messina,302,,,,302,82,220,,,-7,7,,,,2025-02-28
+2025-02,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1165,,,,1165,22,1143,,,13,-13,,,,2025-02-28
+2025-02,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,32,537,,,-2,2,,,,2025-02-28
+2025-02,istituto,152,KK05,Augusta,364,,,,364,23,341,,,1,-1,,,,2025-02-28
+2025-02,istituto,163,DD08,Livorno,391,,,,391,212,179,,,1,-1,,,,2025-02-28
+2025-02,istituto,166,DD09,Lucca,63,,,,63,23,40,,,-2,2,,,,2025-02-28
+2025-02,istituto,167,AA08,Massa,174,,,,174,6,168,,,-2,2,,,,2025-02-28
+2025-02,istituto,168,DD02,Pisa,195,-2,,,195,5,190,,-2,-13,11,,,,2025-02-28
+2025-02,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,53,310,,,-2,2,,,,2025-02-28
+2025-02,istituto,181,CC05,Belluno,89,,,,89,9,80,,,2,-2,,,,2025-02-28
+2025-02,istituto,182,CC18,Padova,188,,,,188,0,188,,,-5,5,,,,2025-02-28
+2025-02,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,0,159,,,-1,1,,,,2025-02-28
+2025-02,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,12,264,,,-3,3,,,,2025-02-28
+2025-03,nazionale,,,Italia,51283,-40,10,50,50581,4250,46331,189,-40,,,143,148,-35,
+2025-03,istituto,001,EE10,Avezzano,53,,,,53,0,53,,,-4,4,,,,2025-03-31
+2025-03,istituto,008,EE13,Teramo,255,,,,255,2,253,,,-3,3,,,,2025-03-31
+2025-03,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,3,217,,,1,-1,,,,2025-03-31
+2025-03,istituto,015,HH41,"Rossano ""Nuovo Complesso""",263,,,,263,3,260,,,3,-3,,,,2025-03-31
+2025-03,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,53,629,,,11,-11,,,,2025-03-31
+2025-03,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,13,281,,,5,-5,,,,2025-03-31
+2025-03,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,9,397,,,2,-2,,,,2025-03-31
+2025-03,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,,,,263,48,215,,,35,-35,,,,2025-03-31
+2025-03,istituto,028,FF08,Benevento,259,,,,259,7,252,,,1,-1,,,,2025-03-31
+2025-03,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1109,,,,1109,14,1095,,,1,-1,,,,2025-03-31
+2025-03,istituto,039,BB03,"Bologna ""Rocco D'Amato""",457,-50,,,457,21,436,,-50,,-50,,,,2025-03-31
+2025-03,istituto,041,BB09,Forlì,144,,,,144,11,133,,,-2,2,,,,2025-03-31
+2025-03,istituto,045,BB30,Parma,655,,,,655,33,622,,,-3,3,,,,2025-03-31
+2025-03,istituto,049,CC14,"Gorizia ""Angiolo Bigazzi""",63,10,,,63,0,63,,10,,10,,,,2025-03-31
+2025-03,istituto,052,CC26,Tolmezzo,149,,,,149,2,147,,,1,-1,,,,2025-03-31
+2025-03,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,0,95,,,-2,2,,,,2025-03-31
+2025-03,istituto,054,EE06,Cassino,200,,,,200,73,127,,,4,-4,,,,2025-03-31
+2025-03,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,9,263,,,2,-2,,,,2025-03-31
+2025-03,istituto,065,EE02,Roma Regina Coeli,628,,,,628,56,572,,,-2,2,,,,2025-03-31
+2025-03,istituto,070,AA45,Genova Pontedecimo,96,,,,96,11,85,,,1,-1,,,,2025-03-31
+2025-03,istituto,071,AA06,Imperia,53,,,,53,2,51,,,2,-2,,,,2025-03-31
+2025-03,istituto,078,BB18,Cremona,394,,,,394,10,384,,,-1,1,,,,2025-03-31
+2025-03,istituto,083,BB22,Monza,411,,,,411,0,411,,,-1,1,,,,2025-03-31
+2025-03,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,23,895,,,1,-1,,,,2025-03-31
+2025-03,istituto,090,BB16,Busto Arsizio,240,,,,240,15,225,,,1,-1,,,,2025-03-31
+2025-03,istituto,094,EE27,Ascoli Piceno,103,,,,103,0,103,,,-1,1,,,,2025-03-31
+2025-03,istituto,097,EE24,Pesaro,156,,,,156,8,148,,,7,-7,,,,2025-03-31
+2025-03,istituto,098,FF12,Campobasso,107,,,,107,11,96,,,1,-1,,,,2025-03-31
+2025-03,istituto,104,AA12,Biella,392,,,,392,0,392,,,-1,1,,,,2025-03-31
+2025-03,istituto,110,AA27,Ivrea,195,,,,195,10,185,,,1,-1,,,,2025-03-31
+2025-03,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,20,1097,,,-3,3,,,,2025-03-31
+2025-03,istituto,112,AA14,Verbania,53,,,,53,0,53,,,-3,3,,,,2025-03-31
+2025-03,istituto,113,AA13,Vercelli,230,,,,230,19,211,,,-26,26,,,,2025-03-31
+2025-03,istituto,120,FF13,Foggia,364,,,,364,57,307,,,4,-4,,,,2025-03-31
+2025-03,istituto,130,LL07,"Onanì ""Onanì-Mamone""",292,,,,292,92,200,,,-30,30,,,,2025-03-31
+2025-03,istituto,141,KK24,Catania Bicocca,136,,,,136,6,130,,,1,-1,,,,2025-03-31
+2025-03,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,1,278,,,1,-1,,,,2025-03-31
+2025-03,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,100,287,,,-4,4,,,,2025-03-31
+2025-03,istituto,147,HH01,Messina,302,,,,302,86,216,,,4,-4,,,,2025-03-31
+2025-03,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1165,,,,1165,72,1093,,,50,-50,,,,2025-03-31
+2025-03,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,28,541,,,-4,4,,,,2025-03-31
+2025-03,istituto,160,DD27,Firenze Sollicciano,497,,,,497,119,378,,,-17,17,,,,2025-03-31
+2025-03,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",334,,,,334,13,321,,,-18,18,,,,2025-03-31
+2025-03,istituto,166,DD09,Lucca,63,,,,63,25,38,,,2,-2,,,,2025-03-31
+2025-03,istituto,167,AA08,Massa,174,,,,174,4,170,,,-2,2,,,,2025-03-31
+2025-03,istituto,170,DD43,Prato,589,,,,589,0,589,,,-1,1,,,,2025-03-31
+2025-03,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,0,422,,,-4,4,,,,2025-03-31
+2025-03,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,52,311,,,-1,1,,,,2025-03-31
+2025-03,istituto,177,DD23,Spoleto,456,,,,456,0,456,,,-11,11,,,,2025-03-31
+2025-03,istituto,180,AA11,Brissogne - Aosta,181,,,,181,10,171,,,1,-1,,,,2025-03-31
+2025-03,istituto,184,CC31,Rovigo,209,,,,209,0,209,,,-2,2,,,,2025-03-31
+2025-03,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,10,266,,,-2,2,,,,2025-03-31
+2025-04,nazionale,,,Italia,51280,-3,0,3,50578,4280,46298,189,-3,,,121,91,-33,
+2025-04,istituto,005,EE18,Lanciano,223,,,,223,1,222,,,1,-1,,,,2025-04-30
+2025-04,istituto,008,EE13,Teramo,255,,,,255,1,254,,,-1,1,,,,2025-04-30
+2025-04,istituto,010,HH15,Melfi,126,,,,126,59,67,,,5,-5,,,,2025-04-30
+2025-04,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,0,220,,,-3,3,,,,2025-04-30
+2025-04,istituto,014,HH20,Paola,181,,,,181,28,153,,,1,-1,,,,2025-04-30
+2025-04,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,51,631,,,-2,2,,,,2025-04-30
+2025-04,istituto,019,HH06,Locri,86,,,,86,6,80,,,6,-6,,,,2025-04-30
+2025-04,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,23,157,,,3,-3,,,,2025-04-30
+2025-04,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,8,398,,,-1,1,,,,2025-04-30
+2025-04,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,,,,500,36,464,,,-1,1,,,,2025-04-30
+2025-04,istituto,028,FF08,Benevento,259,,,,259,6,253,,,-1,1,,,,2025-04-30
+2025-04,istituto,039,BB03,"Bologna ""Rocco D'Amato""",457,,,,457,24,433,,,3,-3,,,,2025-04-30
+2025-04,istituto,044,BB04,"Piacenza ""San Lazzaro""",415,,,,415,1,414,,,1,-1,,,,2025-04-30
+2025-04,istituto,045,BB30,Parma,655,,,,655,35,620,,,2,-2,,,,2025-04-30
+2025-04,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,1,94,,,1,-1,,,,2025-04-30
+2025-04,istituto,054,EE06,Cassino,200,,,,200,105,95,,,32,-32,,,,2025-04-30
+2025-04,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,7,265,,,-2,2,,,,2025-04-30
+2025-04,istituto,077,BB17,Como,226,,,,226,0,226,,,-1,1,,,,2025-04-30
+2025-04,istituto,079,BB19,Lecco,53,,,,53,1,52,,,1,-1,,,,2025-04-30
+2025-04,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,0,46,,,-1,1,,,,2025-04-30
+2025-04,istituto,083,BB22,Monza,411,,,,411,1,410,,,1,-1,,,,2025-04-30
+2025-04,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,20,898,,,-3,3,,,,2025-04-30
+2025-04,istituto,085,BB21,Mantova,97,,,,97,2,95,,,1,-1,,,,2025-04-30
+2025-04,istituto,090,BB16,Busto Arsizio,240,,,,240,17,223,,,2,-2,,,,2025-04-30
+2025-04,istituto,097,EE24,Pesaro,156,,,,156,13,143,,,5,-5,,,,2025-04-30
+2025-04,istituto,098,FF12,Campobasso,107,,,,107,10,97,,,-1,1,,,,2025-04-30
+2025-04,istituto,102,AA04,Alessandria San Michele,265,,,,265,2,263,,,-2,2,,,,2025-04-30
+2025-04,istituto,106,AA20,Cuneo,433,,,,433,59,374,,,4,-4,,,,2025-04-30
+2025-04,istituto,110,AA27,Ivrea,195,,,,195,8,187,,,-2,2,,,,2025-04-30
+2025-04,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,27,1090,,,7,-7,,,,2025-04-30
+2025-04,istituto,113,AA13,Vercelli,228,-2,,,228,10,218,,-2,-9,7,,,,2025-04-30
+2025-04,istituto,115,FF05,"Bari ""Francesco Rucci""",294,,,,294,37,257,,,3,-3,,,,2025-04-30
+2025-04,istituto,120,FF13,Foggia,364,,,,364,53,311,,,-4,4,,,,2025-04-30
+2025-04,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,16,484,,,-1,1,,,,2025-04-30
+2025-04,istituto,129,LL08,Nuoro,378,,,,378,104,274,,,-1,1,,,,2025-04-30
+2025-04,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,24,259,,,1,-1,,,,2025-04-30
+2025-04,istituto,139,KK22,San Cataldo,135,,,,135,4,131,,,4,-4,,,,2025-04-30
+2025-04,istituto,141,KK24,Catania Bicocca,136,,,,136,3,133,,,-3,3,,,,2025-04-30
+2025-04,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,0,279,,,-1,1,,,,2025-04-30
+2025-04,istituto,143,KK26,Giarre,58,,,,58,6,52,,,-1,1,,,,2025-04-30
+2025-04,istituto,145,KK18,Piazza Armerina,48,-1,,,48,0,48,,-1,-1,,,,,2025-04-30
+2025-04,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,108,279,,,8,-8,,,,2025-04-30
+2025-04,istituto,147,HH01,Messina,302,,,,302,91,211,,,5,-5,,,,2025-04-30
+2025-04,istituto,152,KK05,Augusta,364,,,,364,24,340,,,1,-1,,,,2025-04-30
+2025-04,istituto,160,DD27,Firenze Sollicciano,497,,,,497,141,356,,,22,-22,,,,2025-04-30
+2025-04,istituto,163,DD08,Livorno,391,,,,391,211,180,,,-1,1,,,,2025-04-30
+2025-04,istituto,168,DD02,Pisa,195,,,,195,4,191,,,-1,1,,,,2025-04-30
+2025-04,istituto,171,DD16,Pistoia,76,,,,76,2,74,,,1,-1,,,,2025-04-30
+2025-04,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,51,312,,,-1,1,,,,2025-04-30
+2025-04,istituto,180,AA11,Brissogne - Aosta,181,,,,181,7,174,,,-3,3,,,,2025-04-30
+2025-04,istituto,181,CC05,Belluno,89,,,,89,8,81,,,-1,1,,,,2025-04-30
+2025-04,istituto,183,CC25,Padova Nuovo Complesso,438,,,,438,38,400,,,-25,25,,,,2025-04-30
+2025-04,istituto,189,CC17,"Verona ""Montorio""",335,,,,335,0,335,,,-17,17,,,,2025-04-30
+2025-05,nazionale,,,Italia,51284,4,7,3,50582,4355,46227,189,4,,,221,146,-71,
+2025-05,istituto,003,EE12,Sulmona,523,4,,,523,0,523,,4,-8,12,,,,2025-05-31
+2025-05,istituto,005,EE18,Lanciano,223,,,,223,0,223,,,-1,1,,,,2025-05-31
+2025-05,istituto,010,HH15,Melfi,126,,,,126,60,66,,,1,-1,,,,2025-05-31
+2025-05,istituto,011,HH02,"Potenza ""Antonio Santoro""",105,,,,105,0,105,,,-44,44,,,,2025-05-31
+2025-05,istituto,012,HH12,"Castrovillari ""Rosa Sisca""",122,,,,122,3,119,,,3,-3,,,,2025-05-31
+2025-05,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,50,632,,,-1,1,,,,2025-05-31
+2025-05,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,20,160,,,-3,3,,,,2025-05-31
+2025-05,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",562,,,,562,110,452,,,82,-82,,,,2025-05-31
+2025-05,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1109,,,,1109,13,1096,,,-1,1,,,,2025-05-31
+2025-05,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,3,373,,,3,-3,,,,2025-05-31
+2025-05,istituto,039,BB03,"Bologna ""Rocco D'Amato""",457,,,,457,21,436,,,-3,3,,,,2025-05-31
+2025-05,istituto,040,BB08,"Ferrara ""Costantino Satta""",243,-1,,,243,0,243,,-1,,-1,,,,2025-05-31
+2025-05,istituto,043,BB10,Modena,371,-1,,,371,3,368,,-1,,-1,,,,2025-05-31
+2025-05,istituto,052,CC26,Tolmezzo,148,-1,,,148,0,148,,-1,-2,1,,,,2025-05-31
+2025-05,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,2,93,,,1,-1,,,,2025-05-31
+2025-05,istituto,054,EE06,Cassino,200,,,,200,107,93,,,2,-2,,,,2025-05-31
+2025-05,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,63,454,,,10,-10,,,,2025-05-31
+2025-05,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,21,251,,,14,-14,,,,2025-05-31
+2025-05,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1171,1,,,1171,103,1068,,1,-10,11,,,,2025-05-31
+2025-05,istituto,064,EE29,Roma Rebibbia,445,,,,445,148,297,,,-1,1,,,,2025-05-31
+2025-05,istituto,069,AA02,Genova Marassi,535,,,,535,0,535,,,-1,1,,,,2025-05-31
+2025-05,istituto,070,AA45,Genova Pontedecimo,96,,,,96,0,96,,,-11,11,,,,2025-05-31
+2025-05,istituto,071,AA06,Imperia,53,,,,53,0,53,,,-2,2,,,,2025-05-31
+2025-05,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,19,899,,,-1,1,,,,2025-05-31
+2025-05,istituto,085,BB21,Mantova,97,,,,97,4,93,,,2,-2,,,,2025-05-31
+2025-05,istituto,086,BB23,Pavia,515,,,,515,18,497,,,-7,7,,,,2025-05-31
+2025-05,istituto,090,BB16,Busto Arsizio,240,,,,240,15,225,,,-2,2,,,,2025-05-31
+2025-05,istituto,094,EE27,Ascoli Piceno,103,,,,103,1,102,,,1,-1,,,,2025-05-31
+2025-05,istituto,103,AA10,Asti,205,,,,205,7,198,,,1,-1,,,,2025-05-31
+2025-05,istituto,106,AA20,Cuneo,433,,,,433,57,376,,,-2,2,,,,2025-05-31
+2025-05,istituto,110,AA27,Ivrea,195,,,,195,7,188,,,-1,1,,,,2025-05-31
+2025-05,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,26,1091,,,-1,1,,,,2025-05-31
+2025-05,istituto,113,AA13,Vercelli,228,,,,228,9,219,,,-1,1,,,,2025-05-31
+2025-05,istituto,115,FF05,"Bari ""Francesco Rucci""",296,2,,,296,41,255,,2,4,-2,,,,2025-05-31
+2025-05,istituto,120,FF13,Foggia,364,,,,364,54,310,,,1,-1,,,,2025-05-31
+2025-05,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,26,772,,,-25,25,,,,2025-05-31
+2025-05,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,79,421,,,63,-63,,,,2025-05-31
+2025-05,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,0,264,,,-2,2,,,,2025-05-31
+2025-05,istituto,141,KK24,Catania Bicocca,136,,,,136,1,135,,,-2,2,,,,2025-05-31
+2025-05,istituto,143,KK26,Giarre,58,,,,58,3,55,,,-3,3,,,,2025-05-31
+2025-05,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,104,283,,,-4,4,,,,2025-05-31
+2025-05,istituto,147,HH01,Messina,302,,,,302,89,213,,,-2,2,,,,2025-05-31
+2025-05,istituto,152,KK05,Augusta,364,,,,364,23,341,,,-1,1,,,,2025-05-31
+2025-05,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",89,,,,89,3,86,,,3,-3,,,,2025-05-31
+2025-05,istituto,160,DD27,Firenze Sollicciano,497,,,,497,144,353,,,3,-3,,,,2025-05-31
+2025-05,istituto,163,DD08,Livorno,391,,,,391,234,157,,,23,-23,,,,2025-05-31
+2025-05,istituto,167,AA08,Massa,174,,,,174,2,172,,,-2,2,,,,2025-05-31
+2025-05,istituto,171,DD16,Pistoia,76,,,,76,1,75,,,-1,1,,,,2025-05-31
+2025-05,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,52,311,,,1,-1,,,,2025-05-31
+2025-05,istituto,179,DD18,Terni,422,,,,422,1,421,,,1,-1,,,,2025-05-31
+2025-05,istituto,182,CC18,Padova,188,,,,188,1,187,,,1,-1,,,,2025-05-31
+2025-05,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,9,267,,,-1,1,,,,2025-05-31
+2025-05,istituto,189,CC17,"Verona ""Montorio""",335,,,,335,1,334,,,1,-1,,,,2025-05-31
+2025-06,nazionale,,,Italia,,,,,50574,4340,46234,189,-8,,,75,90,7,
+2025-06,istituto,010,HH15,Melfi,,,,,126,59,67,,,-1,1,,,,2025-06-30
+2025-06,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",,,,,682,53,629,,,3,-3,,,,2025-06-30
+2025-06,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,,,,,180,13,167,,,-7,7,,,,2025-06-30
+2025-06,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",,,,,406,7,399,,,-1,1,,,,2025-06-30
+2025-06,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",,,,,1624,292,1332,,,26,-26,,,,2025-06-30
+2025-06,istituto,037,FF11,"Salerno ""Antonio Caputo""",,,,,376,0,376,,,-3,3,,,,2025-06-30
+2025-06,istituto,039,BB03,"Bologna ""Rocco D'Amato""",,,,,457,22,435,,,1,-1,,,,2025-06-30
+2025-06,istituto,043,BB10,Modena,,,,,371,0,371,,,-3,3,,,,2025-06-30
+2025-06,istituto,044,BB04,"Piacenza ""San Lazzaro""",,,,,415,0,415,,,-1,1,,,,2025-06-30
+2025-06,istituto,045,BB30,Parma,,,,,655,31,624,,,-4,4,,,,2025-06-30
+2025-06,istituto,051,CC02,"Trieste ""Ernesto Mari""",,,,,150,15,135,,,-2,2,,,,2025-06-30
+2025-06,istituto,064,EE29,Roma Rebibbia,,,,,445,149,296,,,1,-1,,,,2025-06-30
+2025-06,istituto,069,AA02,Genova Marassi,,,,,535,5,530,,,5,-5,,,,2025-06-30
+2025-06,istituto,070,AA45,Genova Pontedecimo,,,,,96,1,95,,,1,-1,,,,2025-06-30
+2025-06,istituto,079,BB19,Lecco,,,,,53,0,53,,,-1,1,,,,2025-06-30
+2025-06,istituto,080,BB20,Lodi,,,,,45,2,43,,,1,-1,,,,2025-06-30
+2025-06,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",,,,,46,10,36,,,10,-10,,,,2025-06-30
+2025-06,istituto,083,BB22,Monza,,,,,411,2,409,,,1,-1,,,,2025-06-30
+2025-06,istituto,084,BB39,"Opera ""Iª casa""",,,,,918,18,900,,,-1,1,,,,2025-06-30
+2025-06,istituto,086,BB23,Pavia,,,,,515,0,515,,,-18,18,,,,2025-06-30
+2025-06,istituto,090,BB16,Busto Arsizio,,,,,240,14,226,,,-1,1,,,,2025-06-30
+2025-06,istituto,094,EE27,Ascoli Piceno,,,,,103,2,101,,,1,-1,,,,2025-06-30
+2025-06,istituto,097,EE24,Pesaro,,,,,156,12,144,,,-1,1,,,,2025-06-30
+2025-06,istituto,098,FF12,Campobasso,,,,,106,10,96,,-1,,-1,,,,2025-06-30
+2025-06,istituto,101,AA48,"Alessandria Cantiello, Gaeta",,,,,233,6,227,,,6,-6,,,,2025-06-30
+2025-06,istituto,106,AA20,Cuneo,,,,,433,56,377,,,-1,1,,,,2025-06-30
+2025-06,istituto,110,AA27,Ivrea,,,,,195,8,187,,,1,-1,,,,2025-06-30
+2025-06,istituto,111,AA42,"Torino ""Lorusso Cutugno""",,,,,1117,32,1085,,,6,-6,,,,2025-06-30
+2025-06,istituto,113,AA13,Vercelli,,,,,228,8,220,,,-1,1,,,,2025-06-30
+2025-06,istituto,115,FF05,"Bari ""Francesco Rucci""",,,,,296,40,256,,,-1,1,,,,2025-06-30
+2025-06,istituto,120,FF13,Foggia,,,,,364,53,311,,,-1,1,,,,2025-06-30
+2025-06,istituto,124,FF17,"Taranto ""Carmelo Magli""",,,,,500,78,422,,,-1,1,,,,2025-06-30
+2025-06,istituto,130,LL07,"Onanì ""Onanì-Mamone""",,,,,292,78,214,,,-14,14,,,,2025-06-30
+2025-06,istituto,134,LL11,"Tempio Pausania ""Paolo Pittalis""",,,,,163,0,163,,-7,,-7,,,,2025-06-30
+2025-06,istituto,139,KK22,San Cataldo,,,,,135,0,135,,,-4,4,,,,2025-06-30
+2025-06,istituto,142,KK02,Catania Piazza Lanza,,,,,279,1,278,,,1,-1,,,,2025-06-30
+2025-06,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",,,,,387,106,281,,,2,-2,,,,2025-06-30
+2025-06,istituto,147,HH01,Messina,,,,,302,87,215,,,-2,2,,,,2025-06-30
+2025-06,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",,,,,1165,68,1097,,,-4,4,,,,2025-06-30
+2025-06,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",,,,,89,0,89,,,-3,3,,,,2025-06-30
+2025-06,istituto,158,DD05,Arezzo,,,,,108,86,22,,,1,-1,,,,2025-06-30
+2025-06,istituto,160,DD27,Firenze Sollicciano,,,,,497,140,357,,,-4,4,,,,2025-06-30
+2025-06,istituto,166,DD09,Lucca,,,,,63,22,41,,,-3,3,,,,2025-06-30
+2025-06,istituto,168,DD02,Pisa,,,,,195,6,189,,,2,-2,,,,2025-06-30
+2025-06,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",,,,,363,54,309,,,2,-2,,,,2025-06-30
+2025-06,istituto,180,AA11,Brissogne - Aosta,,,,,181,3,178,,,-4,4,,,,2025-06-30
+2025-06,istituto,181,CC05,Belluno,,,,,89,7,82,,,-1,1,,,,2025-06-30
+2025-06,istituto,182,CC18,Padova,,,,,188,0,188,,,-1,1,,,,2025-06-30
+2025-06,istituto,184,CC31,Rovigo,,,,,209,2,207,,,2,-2,,,,2025-06-30
+2025-06,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",,,,,276,11,265,,,2,-2,,,,2025-06-30
+2025-06,istituto,189,CC17,"Verona ""Montorio""",,,,,335,0,335,,,-1,1,,,,2025-06-30
+2025-07,nazionale,,,Italia,51276,-8,2,10,50574,4290,46284,189,0,,,104,154,50,
+2025-07,istituto,008,EE13,Teramo,255,,,,255,2,253,,,1,-1,,,,2025-07-31
+2025-07,istituto,012,HH12,"Castrovillari ""Rosa Sisca""",122,,,,122,2,120,,,-1,1,,,,2025-07-31
+2025-07,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,59,623,,,6,-6,,,,2025-07-31
+2025-07,istituto,017,HH39,Crotone,99,,,,99,8,91,,,2,-2,,,,2025-07-31
+2025-07,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,18,276,,,5,-5,,,,2025-07-31
+2025-07,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,,,,500,24,476,,,-12,12,,,,2025-07-31
+2025-07,istituto,029,FF18,Arienzo,58,,,,58,1,57,,,1,-1,,,,2025-07-31
+2025-07,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1109,,,,1109,1,1108,,,-12,12,,,,2025-07-31
+2025-07,istituto,039,BB03,"Bologna ""Rocco D'Amato""",457,,,,457,8,449,,,-14,14,,,,2025-07-31
+2025-07,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,-1,,,414,0,414,,-1,,-1,,,,2025-07-31
+2025-07,istituto,045,BB30,Parma,655,,,,655,32,623,,,1,-1,,,,2025-07-31
+2025-07,istituto,052,CC26,Tolmezzo,148,,,,148,1,147,,,1,-1,,,,2025-07-31
+2025-07,istituto,054,EE06,Cassino,200,,,,200,108,92,,,1,-1,,,,2025-07-31
+2025-07,istituto,060,EE32,Civitavecchia Nuovo Complesso,358,1,,,358,47,311,,1,1,,,,,2025-07-31
+2025-07,istituto,064,EE29,Roma Rebibbia,445,,,,445,164,281,,,15,-15,,,,2025-07-31
+2025-07,istituto,069,AA02,Genova Marassi,535,,,,535,2,533,,,-3,3,,,,2025-07-31
+2025-07,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",223,,,,223,1,222,,,1,-1,,,,2025-07-31
+2025-07,istituto,073,AA07,La Spezia,151,,,,151,0,151,,,-48,48,,,,2025-07-31
+2025-07,istituto,074,BB06,Bergamo,319,,,,319,0,319,,,-1,1,,,,2025-07-31
+2025-07,istituto,077,BB17,Como,226,,,,226,2,224,,,2,-2,,,,2025-07-31
+2025-07,istituto,078,BB18,Cremona,394,,,,394,13,381,,,3,-3,,,,2025-07-31
+2025-07,istituto,080,BB20,Lodi,45,,,,45,1,44,,,-1,1,,,,2025-07-31
+2025-07,istituto,083,BB22,Monza,411,,,,411,9,402,,,7,-7,,,,2025-07-31
+2025-07,istituto,085,BB21,Mantova,97,,,,97,0,97,,,-4,4,,,,2025-07-31
+2025-07,istituto,086,BB23,Pavia,515,,,,515,1,514,,,1,-1,,,,2025-07-31
+2025-07,istituto,092,EE04,Ancona Montacuto,256,,,,256,1,255,,,1,-1,,,,2025-07-31
+2025-07,istituto,098,FF12,Campobasso,106,-1,,,106,12,94,,,2,-2,,,,2025-07-31
+2025-07,istituto,104,AA12,Biella,392,,,,392,1,391,,,1,-1,,,,2025-07-31
+2025-07,istituto,106,AA20,Cuneo,433,,,,433,55,378,,,-1,1,,,,2025-07-31
+2025-07,istituto,109,AA19,Novara,156,,,,156,1,155,,,1,-1,,,,2025-07-31
+2025-07,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,28,1089,,,-4,4,,,,2025-07-31
+2025-07,istituto,113,AA13,Vercelli,229,1,,,229,9,220,,1,1,,,,,2025-07-31
+2025-07,istituto,115,FF05,"Bari ""Francesco Rucci""",296,,,,296,37,259,,,-3,3,,,,2025-07-31
+2025-07,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,1,797,,,-25,25,,,,2025-07-31
+2025-07,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,76,424,,,-2,2,,,,2025-07-31
+2025-07,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",454,,,,454,0,454,,,-1,1,,,,2025-07-31
+2025-07,istituto,134,LL11,"Tempio Pausania ""Paolo Pittalis""",163,-7,,,163,0,163,,,,,,,,2025-07-31
+2025-07,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,0,279,,,-1,1,,,,2025-07-31
+2025-07,istituto,147,HH01,Messina,302,,,,302,84,218,,,-3,3,,,,2025-07-31
+2025-07,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",95,,,,95,1,94,,,1,-1,,,,2025-07-31
+2025-07,istituto,154,KK08,Siracusa,545,,,,545,3,542,,,3,-3,,,,2025-07-31
+2025-07,istituto,159,DD49,Firenze Mario Gozzini,91,,,,91,15,76,,,1,-1,,,,2025-07-31
+2025-07,istituto,160,DD27,Firenze Sollicciano,497,,,,497,146,351,,,6,-6,,,,2025-07-31
+2025-07,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",334,,,,334,0,334,,,-13,13,,,,2025-07-31
+2025-07,istituto,170,DD43,Prato,589,,,,589,29,560,,,29,-29,,,,2025-07-31
+2025-07,istituto,173,DD17,Siena,58,,,,58,4,54,,,4,-4,,,,2025-07-31
+2025-07,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,52,311,,,-2,2,,,,2025-07-31
+2025-07,istituto,180,AA11,Brissogne - Aosta,181,,,,181,0,181,,,-3,3,,,,2025-07-31
+2025-07,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,16,260,,,5,-5,,,,2025-07-31
+2025-07,istituto,189,CC17,"Verona ""Montorio""",334,-1,,,334,1,333,,-1,1,-2,,,,2025-07-31
+2025-08,nazionale,,,Italia,51250,-26,7,33,50548,4391,46157,189,-26,,,169,68,-127,
+2025-08,istituto,009,HH14,Matera,132,,,,132,10,122,,,3,-3,,,,2025-08-31
+2025-08,istituto,012,HH12,"Castrovillari ""Rosa Sisca""",122,,,,122,0,122,,,-2,2,,,,2025-08-31
+2025-08,istituto,015,HH41,"Rossano ""Nuovo Complesso""",263,,,,263,2,261,,,-1,1,,,,2025-08-31
+2025-08,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,60,622,,,1,-1,,,,2025-08-31
+2025-08,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,11,395,,,4,-4,,,,2025-08-31
+2025-08,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,,,,263,47,216,,,-1,1,,,,2025-08-31
+2025-08,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",500,,,,500,51,449,,,27,-27,,,,2025-08-31
+2025-08,istituto,029,FF18,Arienzo,58,,,,58,0,58,,,-1,1,,,,2025-08-31
+2025-08,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1624,,,,1624,295,1329,,,3,-3,,,,2025-08-31
+2025-08,istituto,045,BB30,Parma,655,,,,655,33,622,,,1,-1,,,,2025-08-31
+2025-08,istituto,051,CC02,"Trieste ""Ernesto Mari""",150,,,,150,17,133,,,2,-2,,,,2025-08-31
+2025-08,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,3,92,,,1,-1,,,,2025-08-31
+2025-08,istituto,064,EE29,Roma Rebibbia,445,,,,445,173,272,,,9,-9,,,,2025-08-31
+2025-08,istituto,069,AA02,Genova Marassi,535,,,,535,0,535,,,-2,2,,,,2025-08-31
+2025-08,istituto,070,AA45,Genova Pontedecimo,96,,,,96,0,96,,,-1,1,,,,2025-08-31
+2025-08,istituto,076,BB43,Brescia Verziano,71,,,,71,0,71,,,-1,1,,,,2025-08-31
+2025-08,istituto,077,BB17,Como,226,,,,226,1,225,,,-1,1,,,,2025-08-31
+2025-08,istituto,078,BB18,Cremona,394,,,,394,10,384,,,-3,3,,,,2025-08-31
+2025-08,istituto,079,BB19,Lecco,53,,,,53,1,52,,,1,-1,,,,2025-08-31
+2025-08,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,0,46,,,-10,10,,,,2025-08-31
+2025-08,istituto,083,BB22,Monza,411,,,,411,2,409,,,-7,7,,,,2025-08-31
+2025-08,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,15,903,,,-3,3,,,,2025-08-31
+2025-08,istituto,087,BB26,Vigevano,236,-6,,,236,16,220,,-6,,-6,,,,2025-08-31
+2025-08,istituto,088,BB37,"Voghera ""Nuovo Complesso""",341,,,,341,0,341,,,-1,1,,,,2025-08-31
+2025-08,istituto,090,BB16,Busto Arsizio,240,,,,240,29,211,,,15,-15,,,,2025-08-31
+2025-08,istituto,098,FF12,Campobasso,106,,,,106,13,93,,,1,-1,,,,2025-08-31
+2025-08,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,4,229,,,-2,2,,,,2025-08-31
+2025-08,istituto,104,AA12,Biella,392,,,,392,6,386,,,5,-5,,,,2025-08-31
+2025-08,istituto,110,AA27,Ivrea,195,,,,195,12,183,,,4,-4,,,,2025-08-31
+2025-08,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,25,1092,,,-3,3,,,,2025-08-31
+2025-08,istituto,113,AA13,Vercelli,229,,,,229,10,219,,,1,-1,,,,2025-08-31
+2025-08,istituto,121,FF14,Lucera,135,,,,135,12,123,,,12,-12,,,,2025-08-31
+2025-08,istituto,130,LL07,"Onanì ""Onanì-Mamone""",269,-23,,,269,55,214,,-23,-23,,,,,2025-08-31
+2025-08,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,113,274,,,7,-7,,,,2025-08-31
+2025-08,istituto,147,HH01,Messina,302,,,,302,87,215,,,3,-3,,,,2025-08-31
+2025-08,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,61,508,,,33,-33,,,,2025-08-31
+2025-08,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",95,,,,95,0,95,,,-1,1,,,,2025-08-31
+2025-08,istituto,153,KK06,"Noto ""Attilio Bonincontro""",176,,,,176,16,160,,,16,-16,,,,2025-08-31
+2025-08,istituto,160,DD27,Firenze Sollicciano,502,5,,,502,144,358,,5,-2,7,,,,2025-08-31
+2025-08,istituto,163,DD08,Livorno,391,,,,391,242,149,,,8,-8,,,,2025-08-31
+2025-08,istituto,166,DD09,Lucca,59,-4,,,59,22,37,,-4,,-4,,,,2025-08-31
+2025-08,istituto,167,AA08,Massa,176,2,,,176,2,174,,2,,2,,,,2025-08-31
+2025-08,istituto,168,DD02,Pisa,195,,,,195,4,191,,,-2,2,,,,2025-08-31
+2025-08,istituto,170,DD43,Prato,589,,,,589,32,557,,,3,-3,,,,2025-08-31
+2025-08,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,51,312,,,-1,1,,,,2025-08-31
+2025-08,istituto,180,AA11,Brissogne - Aosta,181,,,,181,1,180,,,1,-1,,,,2025-08-31
+2025-08,istituto,181,CC05,Belluno,89,,,,89,10,79,,,3,-3,,,,2025-08-31
+2025-08,istituto,182,CC18,Padova,188,,,,188,2,186,,,2,-2,,,,2025-08-31
+2025-08,istituto,184,CC31,Rovigo,209,,,,209,4,205,,,2,-2,,,,2025-08-31
+2025-08,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,17,259,,,1,-1,,,,2025-08-31
+2025-09,nazionale,,,Italia,51251,1,8,7,50549,4440,46109,189,1,,,132,83,-48,
+2025-09,istituto,014,HH20,Paola,181,,,,181,23,158,,,-5,5,,,,2025-09-30
+2025-09,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,56,626,,,-4,4,,,,2025-09-30
+2025-09,istituto,017,HH39,Crotone,99,,,,99,12,87,,,4,-4,,,,2025-09-30
+2025-09,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,13,281,,,-5,5,,,,2025-09-30
+2025-09,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,8,398,,,-3,3,,,,2025-09-30
+2025-09,istituto,028,FF08,Benevento,259,,,,259,8,251,,,2,-2,,,,2025-09-30
+2025-09,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1624,,,,1624,288,1336,,,-7,7,,,,2025-09-30
+2025-09,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1112,3,,,1112,1,1111,,3,,3,,,,2025-09-30
+2025-09,istituto,039,BB03,"Bologna ""Rocco D'Amato""",457,,,,457,6,451,,,-2,2,,,,2025-09-30
+2025-09,istituto,041,BB09,Forlì,144,,,,144,13,131,,,2,-2,,,,2025-09-30
+2025-09,istituto,045,BB30,Parma,655,,,,655,32,623,,,-1,1,,,,2025-09-30
+2025-09,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,6,89,,,3,-3,,,,2025-09-30
+2025-09,istituto,054,EE06,Cassino,200,,,,200,107,93,,,-1,1,,,,2025-09-30
+2025-09,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,53,464,,,-10,10,,,,2025-09-30
+2025-09,istituto,064,EE29,Roma Rebibbia,445,,,,445,172,273,,,-1,1,,,,2025-09-30
+2025-09,istituto,066,EE20,Velletri,412,,,,412,76,336,,,1,-1,,,,2025-09-30
+2025-09,istituto,073,AA07,La Spezia,152,1,,,152,0,152,,1,,1,,,,2025-09-30
+2025-09,istituto,083,BB22,Monza,411,,,,411,0,411,,,-2,2,,,,2025-09-30
+2025-09,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,14,904,,,-1,1,,,,2025-09-30
+2025-09,istituto,086,BB23,Pavia,515,,,,515,0,515,,,-1,1,,,,2025-09-30
+2025-09,istituto,087,BB26,Vigevano,236,,,,236,91,145,,,75,-75,,,,2025-09-30
+2025-09,istituto,090,BB16,Busto Arsizio,240,,,,240,26,214,,,-3,3,,,,2025-09-30
+2025-09,istituto,097,EE24,Pesaro,156,,,,156,13,143,,,1,-1,,,,2025-09-30
+2025-09,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,0,233,,,-4,4,,,,2025-09-30
+2025-09,istituto,102,AA04,Alessandria San Michele,269,4,,,269,2,267,,4,,4,,,,2025-09-30
+2025-09,istituto,104,AA12,Biella,392,,,,392,1,391,,,-5,5,,,,2025-09-30
+2025-09,istituto,105,AA26,"Alba ""Giuseppe Montalto""",138,,,,138,91,47,,,2,-2,,,,2025-09-30
+2025-09,istituto,106,AA20,Cuneo,433,,,,433,59,374,,,4,-4,,,,2025-09-30
+2025-09,istituto,109,AA19,Novara,156,,,,156,0,156,,,-1,1,,,,2025-09-30
+2025-09,istituto,110,AA27,Ivrea,195,,,,195,16,179,,,4,-4,,,,2025-09-30
+2025-09,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1117,,,,1117,24,1093,,,-1,1,,,,2025-09-30
+2025-09,istituto,112,AA14,Verbania,53,,,,53,1,52,,,1,-1,,,,2025-09-30
+2025-09,istituto,120,FF13,Foggia,364,,,,364,62,302,,,9,-9,,,,2025-09-30
+2025-09,istituto,121,FF14,Lucera,135,,,,135,6,129,,,-6,6,,,,2025-09-30
+2025-09,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,0,798,,,-1,1,,,,2025-09-30
+2025-09,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,74,426,,,-2,2,,,,2025-09-30
+2025-09,istituto,130,LL07,"Onanì ""Onanì-Mamone""",264,-5,,,264,54,210,,-5,-1,-4,,,,2025-09-30
+2025-09,istituto,137,KK09,Caltanissetta,183,,,,183,3,180,,,3,-3,,,,2025-09-30
+2025-09,istituto,138,KK33,Gela,48,,,,48,1,47,,,1,-1,,,,2025-09-30
+2025-09,istituto,140,KK14,Caltagirone,541,,,,541,170,371,,,6,-6,,,,2025-09-30
+2025-09,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,7,160,,,-4,4,,,,2025-09-30
+2025-09,istituto,145,KK18,Piazza Armerina,48,,,,48,1,47,,,1,-1,,,,2025-09-30
+2025-09,istituto,147,HH01,Messina,302,,,,302,86,216,,,-1,1,,,,2025-09-30
+2025-09,istituto,159,DD49,Firenze Mario Gozzini,89,-2,,,89,15,74,,-2,,-2,,,,2025-09-30
+2025-09,istituto,160,DD27,Firenze Sollicciano,502,,,,502,148,354,,,4,-4,,,,2025-09-30
+2025-09,istituto,161,DD20,Grosseto,15,,,,15,2,13,,,2,-2,,,,2025-09-30
+2025-09,istituto,170,DD43,Prato,589,,,,589,33,556,,,1,-1,,,,2025-09-30
+2025-09,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,53,310,,,2,-2,,,,2025-09-30
+2025-09,istituto,181,CC05,Belluno,89,,,,89,7,82,,,-3,3,,,,2025-09-30
+2025-09,istituto,182,CC18,Padova,188,,,,188,5,183,,,3,-3,,,,2025-09-30
+2025-09,istituto,184,CC31,Rovigo,209,,,,209,0,209,,,-4,4,,,,2025-09-30
+2025-09,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,13,263,,,-4,4,,,,2025-09-30
+2025-09,istituto,189,CC17,"Verona ""Montorio""",334,,,,334,2,332,,,1,-1,,,,2025-09-30
+2025-10,nazionale,,,Italia,51249,-2,61,63,50547,4726,45821,189,-2,,,483,197,-288,
+2025-10,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,54,628,,,-2,2,,,,2025-10-28
+2025-10,istituto,017,HH39,Crotone,99,,,,99,36,63,,,24,-24,,,,2025-10-28
+2025-10,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,8,286,,,-5,5,,,,2025-10-28
+2025-10,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,16,164,,,3,-3,,,,2025-10-28
+2025-10,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,109,297,,,101,-101,,,,2025-10-28
+2025-10,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,,,,263,81,182,,,34,-34,,,,2025-10-28
+2025-10,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",506,6,,,506,29,477,,6,-22,28,,,,2025-10-28
+2025-10,istituto,028,FF08,Benevento,259,,,,259,9,250,,,1,-1,,,,2025-10-28
+2025-10,istituto,030,FF03,"Aversa ""Filippo Saporito""",234,-20,,,234,0,234,,-20,-20,,,,,2025-10-28
+2025-10,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",562,,,,562,111,451,,,1,-1,,,,2025-10-28
+2025-10,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1611,-13,,,1611,301,1310,,-13,13,-26,,,,2025-10-28
+2025-10,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1112,,,,1112,0,1112,,,-1,1,,,,2025-10-28
+2025-10,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,50,,,507,6,501,,50,,50,,,,2025-10-28
+2025-10,istituto,041,BB09,Forlì,144,,,,144,15,129,,,2,-2,,,,2025-10-28
+2025-10,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,1,413,,,1,-1,,,,2025-10-28
+2025-10,istituto,051,CC02,"Trieste ""Ernesto Mari""",150,,,,150,27,123,,,10,-10,,,,2025-10-28
+2025-10,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,50,467,,,-3,3,,,,2025-10-28
+2025-10,istituto,060,EE32,Civitavecchia Nuovo Complesso,358,,,,358,21,337,,,-26,26,,,,2025-10-28
+2025-10,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,23,249,,,2,-2,,,,2025-10-28
+2025-10,istituto,064,EE29,Roma Rebibbia,445,,,,445,171,274,,,-1,1,,,,2025-10-28
+2025-10,istituto,065,EE02,Roma Regina Coeli,628,,,,628,184,444,,,128,-128,,,,2025-10-28
+2025-10,istituto,066,EE20,Velletri,412,,,,412,26,386,,,-50,50,,,,2025-10-28
+2025-10,istituto,077,BB17,Como,226,,,,226,2,224,,,1,-1,,,,2025-10-28
+2025-10,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,2,44,,,2,-2,,,,2025-10-28
+2025-10,istituto,083,BB22,Monza,411,,,,411,11,400,,,11,-11,,,,2025-10-28
+2025-10,istituto,087,BB26,Vigevano,236,,,,236,122,114,,,31,-31,,,,2025-10-28
+2025-10,istituto,090,BB16,Busto Arsizio,240,,,,240,23,217,,,-3,3,,,,2025-10-28
+2025-10,istituto,094,EE27,Ascoli Piceno,103,,,,103,1,102,,,-1,1,,,,2025-10-28
+2025-10,istituto,096,EE14,Fossombrone,156,-26,,,156,55,101,,-26,-26,,,,,2025-10-28
+2025-10,istituto,097,EE24,Pesaro,156,,,,156,12,144,,,-1,1,,,,2025-10-28
+2025-10,istituto,098,FF12,Campobasso,106,,,,106,1,105,,,-12,12,,,,2025-10-28
+2025-10,istituto,102,AA04,Alessandria San Michele,269,,,,269,77,192,,,75,-75,,,,2025-10-28
+2025-10,istituto,106,AA20,Cuneo,433,,,,433,58,375,,,-1,1,,,,2025-10-28
+2025-10,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",420,-4,,,420,13,407,,-4,13,-17,,,,2025-10-28
+2025-10,istituto,110,AA27,Ivrea,195,,,,195,17,178,,,1,-1,,,,2025-10-28
+2025-10,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1118,1,,,1118,24,1094,,1,,1,,,,2025-10-28
+2025-10,istituto,114,FM04,Altamura,52,,,,52,3,49,,,-1,1,,,,2025-10-28
+2025-10,istituto,115,FF05,"Bari ""Francesco Rucci""",296,,,,296,34,262,,,-3,3,,,,2025-10-28
+2025-10,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,71,429,,,-3,3,,,,2025-10-28
+2025-10,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",458,4,,,458,2,456,,4,2,2,,,,2025-10-28
+2025-10,istituto,137,KK09,Caltanissetta,183,,,,183,0,183,,,-3,3,,,,2025-10-28
+2025-10,istituto,138,KK33,Gela,48,,,,48,0,48,,,-1,1,,,,2025-10-28
+2025-10,istituto,141,KK24,Catania Bicocca,136,,,,136,5,131,,,4,-4,,,,2025-10-28
+2025-10,istituto,147,HH01,Messina,302,,,,302,89,213,,,3,-3,,,,2025-10-28
+2025-10,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",95,,,,95,1,94,,,1,-1,,,,2025-10-28
+2025-10,istituto,154,KK08,Siracusa,545,,,,545,0,545,,,-3,3,,,,2025-10-28
+2025-10,istituto,155,KK29,Castelvetrano,44,,,,44,1,43,,,1,-1,,,,2025-10-28
+2025-10,istituto,157,KK03,"Trapani ""Pietro Cerulli""",555,,,,555,67,488,,,9,-9,,,,2025-10-28
+2025-10,istituto,160,DD27,Firenze Sollicciano,502,,,,502,144,358,,,-4,4,,,,2025-10-28
+2025-10,istituto,166,DD09,Lucca,59,,,,59,23,36,,,1,-1,,,,2025-10-28
+2025-10,istituto,173,DD17,Siena,58,,,,58,3,55,,,-1,1,,,,2025-10-28
+2025-10,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,54,309,,,1,-1,,,,2025-10-28
+2025-10,istituto,180,AA11,Brissogne - Aosta,181,,,,181,3,178,,,2,-2,,,,2025-10-28
+2025-10,istituto,182,CC18,Padova,188,,,,188,2,186,,,-3,3,,,,2025-10-28
+2025-10,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,18,258,,,5,-5,,,,2025-10-28
+2025-10,istituto,189,CC17,"Verona ""Montorio""",334,,,,334,1,333,,,-1,1,,,,2025-10-28
+2025-11,nazionale,,,Italia,51275,26,33,7,50573,4961,45612,189,26,,,372,137,-209,
+2025-11,istituto,009,HH14,Matera,132,,,,132,12,120,,,2,-2,,,,2025-11-30
+2025-11,istituto,011,HH02,"Potenza ""Antonio Santoro""",107,2,,,107,0,107,,2,,2,,,,2025-11-30
+2025-11,istituto,014,HH20,Paola,181,,,,181,21,160,,,-2,2,,,,2025-11-30
+2025-11,istituto,015,HH41,"Rossano ""Nuovo Complesso""",263,,,,263,1,262,,,-1,1,,,,2025-11-30
+2025-11,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,51,631,,,-3,3,,,,2025-11-30
+2025-11,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,13,281,,,5,-5,,,,2025-11-30
+2025-11,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,18,162,,,2,-2,,,,2025-11-30
+2025-11,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,128,278,,,19,-19,,,,2025-11-30
+2025-11,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,,,,263,82,181,,,1,-1,,,,2025-11-30
+2025-11,istituto,028,FF08,Benevento,259,,,,259,11,248,,,2,-2,,,,2025-11-30
+2025-11,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",826,,,,826,150,676,,,50,-50,,,,2025-11-30
+2025-11,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1611,,,,1611,302,1309,,,1,-1,,,,2025-11-30
+2025-11,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,9,498,,,3,-3,,,,2025-11-30
+2025-11,istituto,043,BB10,Modena,371,,,,371,12,359,,,12,-12,,,,2025-11-30
+2025-11,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,2,412,,,1,-1,,,,2025-11-30
+2025-11,istituto,045,BB30,Parma,655,,,,655,27,628,,,-5,5,,,,2025-11-30
+2025-11,istituto,054,EE06,Cassino,200,,,,200,108,92,,,1,-1,,,,2025-11-30
+2025-11,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,35,482,,,-15,15,,,,2025-11-30
+2025-11,istituto,056,EE22,Paliano,153,,,,153,0,153,,,-1,1,,,,2025-11-30
+2025-11,istituto,059,EE03,Civitavecchia Giuseppe Passerini,172,28,,,172,80,92,,28,28,,,,,2025-11-30
+2025-11,istituto,060,EE32,Civitavecchia Nuovo Complesso,358,,,,358,11,347,,,-10,10,,,,2025-11-30
+2025-11,istituto,064,EE29,Roma Rebibbia,445,,,,445,176,269,,,5,-5,,,,2025-11-30
+2025-11,istituto,069,AA02,Genova Marassi,535,,,,535,3,532,,,3,-3,,,,2025-11-30
+2025-11,istituto,070,AA45,Genova Pontedecimo,96,,,,96,2,94,,,2,-2,,,,2025-11-30
+2025-11,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",223,,,,223,3,220,,,2,-2,,,,2025-11-30
+2025-11,istituto,077,BB17,Como,225,-1,,,225,4,221,,-1,2,-3,,,,2025-11-30
+2025-11,istituto,080,BB20,Lodi,45,,,,45,2,43,,,1,-1,,,,2025-11-30
+2025-11,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,0,46,,,-2,2,,,,2025-11-30
+2025-11,istituto,083,BB22,Monza,411,,,,411,6,405,,,-5,5,,,,2025-11-30
+2025-11,istituto,087,BB26,Vigevano,236,,,,236,222,14,,,100,-100,,,,2025-11-30
+2025-11,istituto,090,BB16,Busto Arsizio,240,,,,240,24,216,,,1,-1,,,,2025-11-30
+2025-11,istituto,096,EE14,Fossombrone,156,,,,156,0,156,,,-55,55,,,,2025-11-30
+2025-11,istituto,098,FF12,Campobasso,106,,,,106,3,103,,,2,-2,,,,2025-11-30
+2025-11,istituto,102,AA04,Alessandria San Michele,269,,,,269,152,117,,,75,-75,,,,2025-11-30
+2025-11,istituto,104,AA12,Biella,392,,,,392,0,392,,,-1,1,,,,2025-11-30
+2025-11,istituto,106,AA20,Cuneo,433,,,,433,56,377,,,-2,2,,,,2025-11-30
+2025-11,istituto,109,AA19,Novara,156,,,,156,3,153,,,3,-3,,,,2025-11-30
+2025-11,istituto,110,AA27,Ivrea,195,,,,195,16,179,,,-1,1,,,,2025-11-30
+2025-11,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,1,,,1119,25,1094,,1,1,,,,,2025-11-30
+2025-11,istituto,113,AA13,Vercelli,229,,,,229,14,215,,,4,-4,,,,2025-11-30
+2025-11,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,70,430,,,-1,1,,,,2025-11-30
+2025-11,istituto,130,LL07,"Onanì ""Onanì-Mamone""",264,,,,264,55,209,,,1,-1,,,,2025-11-30
+2025-11,istituto,139,KK22,San Cataldo,135,,,,135,18,117,,,18,-18,,,,2025-11-30
+2025-11,istituto,140,KK14,Caltagirone,541,,,,541,177,364,,,7,-7,,,,2025-11-30
+2025-11,istituto,143,KK26,Giarre,58,,,,58,4,54,,,1,-1,,,,2025-11-30
+2025-11,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,115,272,,,2,-2,,,,2025-11-30
+2025-11,istituto,147,HH01,Messina,302,,,,302,87,215,,,-2,2,,,,2025-11-30
+2025-11,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1166,1,,,1166,68,1098,,1,,1,,,,2025-11-30
+2025-11,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",95,,,,95,0,95,,,-1,1,,,,2025-11-30
+2025-11,istituto,155,KK29,Castelvetrano,44,,,,44,0,44,,,-1,1,,,,2025-11-30
+2025-11,istituto,161,DD20,Grosseto,15,,,,15,0,15,,,-2,2,,,,2025-11-30
+2025-11,istituto,167,AA08,Massa,177,1,,,177,2,175,,1,,1,,,,2025-11-30
+2025-11,istituto,170,DD43,Prato,589,,,,589,45,544,,,12,-12,,,,2025-11-30
+2025-11,istituto,171,DD16,Pistoia,76,,,,76,2,74,,,1,-1,,,,2025-11-30
+2025-11,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,1,421,,,1,-1,,,,2025-11-30
+2025-11,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,55,308,,,1,-1,,,,2025-11-30
+2025-11,istituto,180,AA11,Brissogne - Aosta,181,,,,181,2,179,,,-1,1,,,,2025-11-30
+2025-11,istituto,182,CC18,Padova,188,,,,188,1,187,,,-1,1,,,,2025-11-30
+2025-11,istituto,183,CC25,Padova Nuovo Complesso,432,-6,,,432,25,407,,-6,-13,7,,,,2025-11-30
+2025-11,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,6,270,,,-12,12,,,,2025-11-30
+2025-12,nazionale,,,Italia,51277,2,2,0,50575,4851,45724,189,2,,,94,204,112,
+2025-12,istituto,006,EE19,Vasto,197,,,,197,2,195,,,-48,48,,,,2025-12-31
+2025-12,istituto,008,EE13,Teramo,255,,,,255,4,251,,,2,-2,,,,2025-12-31
+2025-12,istituto,009,HH14,Matera,132,,,,132,10,122,,,-2,2,,,,2025-12-31
+2025-12,istituto,014,HH20,Paola,181,,,,181,20,161,,,-1,1,,,,2025-12-31
+2025-12,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,45,637,,,-6,6,,,,2025-12-31
+2025-12,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,17,163,,,-1,1,,,,2025-12-31
+2025-12,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,126,280,,,-2,2,,,,2025-12-31
+2025-12,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,,,,263,81,182,,,-1,1,,,,2025-12-31
+2025-12,istituto,028,FF08,Benevento,259,,,,259,10,249,,,-1,1,,,,2025-12-31
+2025-12,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1611,,,,1611,306,1305,,,4,-4,,,,2025-12-31
+2025-12,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1112,,,,1112,1,1111,,,1,-1,,,,2025-12-31
+2025-12,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,7,500,,,-2,2,,,,2025-12-31
+2025-12,istituto,041,BB09,Forlì,144,,,,144,14,130,,,-1,1,,,,2025-12-31
+2025-12,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,0,414,,,-2,2,,,,2025-12-31
+2025-12,istituto,051,CC02,"Trieste ""Ernesto Mari""",150,,,,150,25,125,,,-2,2,,,,2025-12-31
+2025-12,istituto,053,CC10,"Udine ""Antonio Santoro""",95,,,,95,2,93,,,-4,4,,,,2025-12-31
+2025-12,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,10,507,,,-25,25,,,,2025-12-31
+2025-12,istituto,058,EE48,"Rieti ""Nuovo Complesso""",295,,,,295,7,288,,,1,-1,,,,2025-12-31
+2025-12,istituto,059,EE03,Civitavecchia Giuseppe Passerini,172,,,,172,28,144,,,-52,52,,,,2025-12-31
+2025-12,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,33,239,,,10,-10,,,,2025-12-31
+2025-12,istituto,064,EE29,Roma Rebibbia,445,,,,445,175,270,,,-1,1,,,,2025-12-31
+2025-12,istituto,069,AA02,Genova Marassi,535,,,,535,0,535,,,-3,3,,,,2025-12-31
+2025-12,istituto,073,AA07,La Spezia,152,,,,152,1,151,,,1,-1,,,,2025-12-31
+2025-12,istituto,077,BB17,Como,225,,,,225,5,220,,,1,-1,,,,2025-12-31
+2025-12,istituto,080,BB20,Lodi,45,,,,45,1,44,,,-1,1,,,,2025-12-31
+2025-12,istituto,083,BB22,Monza,411,,,,411,27,384,,,21,-21,,,,2025-12-31
+2025-12,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,10,908,,,-4,4,,,,2025-12-31
+2025-12,istituto,086,BB23,Pavia,515,,,,515,3,512,,,3,-3,,,,2025-12-31
+2025-12,istituto,087,BB26,Vigevano,237,1,,,237,222,15,,1,,1,,,,2025-12-31
+2025-12,istituto,090,BB16,Busto Arsizio,240,,,,240,23,217,,,-1,1,,,,2025-12-31
+2025-12,istituto,098,FF12,Campobasso,106,,,,106,4,102,,,1,-1,,,,2025-12-31
+2025-12,istituto,104,AA12,Biella,392,,,,392,2,390,,,2,-2,,,,2025-12-31
+2025-12,istituto,106,AA20,Cuneo,433,,,,433,54,379,,,-2,2,,,,2025-12-31
+2025-12,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",420,,,,420,12,408,,,-1,1,,,,2025-12-31
+2025-12,istituto,110,AA27,Ivrea,195,,,,195,17,178,,,1,-1,,,,2025-12-31
+2025-12,istituto,112,AA14,Verbania,53,,,,53,0,53,,,-1,1,,,,2025-12-31
+2025-12,istituto,113,AA13,Vercelli,229,,,,229,16,213,,,2,-2,,,,2025-12-31
+2025-12,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,26,257,,,2,-2,,,,2025-12-31
+2025-12,istituto,140,KK14,Caltagirone,541,,,,541,171,370,,,-6,6,,,,2025-12-31
+2025-12,istituto,141,KK24,Catania Bicocca,136,,,,136,7,129,,,2,-2,,,,2025-12-31
+2025-12,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,131,256,,,16,-16,,,,2025-12-31
+2025-12,istituto,147,HH01,Messina,302,,,,302,82,220,,,-5,5,,,,2025-12-31
+2025-12,istituto,152,KK05,Augusta,364,,,,364,22,342,,,-1,1,,,,2025-12-31
+2025-12,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",334,,,,334,13,321,,,13,-13,,,,2025-12-31
+2025-12,istituto,168,DD02,Pisa,195,,,,195,8,187,,,4,-4,,,,2025-12-31
+2025-12,istituto,170,DD43,Prato,589,,,,589,47,542,,,2,-2,,,,2025-12-31
+2025-12,istituto,171,DD16,Pistoia,76,,,,76,1,75,,,-1,1,,,,2025-12-31
+2025-12,istituto,172,DD12,San Gimignano,243,,,,243,21,222,,,1,-1,,,,2025-12-31
+2025-12,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,0,422,,,-1,1,,,,2025-12-31
+2025-12,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,56,307,,,1,-1,,,,2025-12-31
+2025-12,istituto,180,AA11,Brissogne - Aosta,181,,,,181,3,178,,,1,-1,,,,2025-12-31
+2025-12,istituto,182,CC18,Padova,188,,,,188,0,188,,,-1,1,,,,2025-12-31
+2025-12,istituto,183,CC25,Padova Nuovo Complesso,432,,,,432,0,432,,,-25,25,,,,2025-12-31
+2025-12,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,8,268,,,2,-2,,,,2025-12-31
+2025-12,istituto,189,CC17,"Verona ""Montorio""",335,1,,,335,1,334,,1,,1,,,,2025-12-31
+2026-01,nazionale,,,Italia,51271,-6,3,9,50570,4864,45706,189,-5,,,91,78,-18,
+2026-01,istituto,006,EE19,Vasto,197,,,,197,6,191,,,4,-4,,,,2026-01-21
+2026-01,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,17,665,,,-28,28,,,,2026-01-21
+2026-01,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,22,158,,,5,-5,,,,2026-01-21
+2026-01,istituto,028,FF08,Benevento,259,,,,259,11,248,,,1,-1,,,,2026-01-21
+2026-01,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1611,,,,1611,300,1311,,,-6,6,,,,2026-01-21
+2026-01,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1112,,,,1112,2,1110,,,1,-1,,,,2026-01-21
+2026-01,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,9,498,,,2,-2,,,,2026-01-21
+2026-01,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,1,413,,,1,-1,,,,2026-01-21
+2026-01,istituto,045,BB30,Parma,655,,,,655,26,629,,,-1,1,,,,2026-01-21
+2026-01,istituto,053,CC10,"Udine ""Antonio Santoro""",89,-6,,,89,1,88,,-6,-1,-5,,,,2026-01-21
+2026-01,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,20,497,,,10,-10,,,,2026-01-21
+2026-01,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,36,236,,,3,-3,,,,2026-01-21
+2026-01,istituto,064,EE29,Roma Rebibbia,445,,,,445,179,266,,,4,-4,,,,2026-01-21
+2026-01,istituto,073,AA07,La Spezia,152,,,,152,5,147,,,4,-4,,,,2026-01-21
+2026-01,istituto,077,BB17,Como,225,,,,225,4,221,,,-1,1,,,,2026-01-21
+2026-01,istituto,081,BB50,"Bollate ""IIª casa""",1267,,,,1267,0,1267,,,-1,1,,,,2026-01-21
+2026-01,istituto,083,BB22,Monza,413,2,,,411,30,381,,,3,-3,,,,2026-01-21
+2026-01,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,7,911,,,-3,3,,,,2026-01-21
+2026-01,istituto,086,BB23,Pavia,515,,,,515,8,507,,,5,-5,,,,2026-01-21
+2026-01,istituto,088,BB37,"Voghera ""Nuovo Complesso""",341,,,,341,1,340,,,1,-1,,,,2026-01-21
+2026-01,istituto,090,BB16,Busto Arsizio,240,,,,240,24,216,,,1,-1,,,,2026-01-21
+2026-01,istituto,098,FF12,Campobasso,106,,,,106,6,100,,,2,-2,,,,2026-01-21
+2026-01,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,24,209,,,24,-24,,,,2026-01-21
+2026-01,istituto,102,AA04,Alessandria San Michele,269,,,,269,151,118,,,-1,1,,,,2026-01-21
+2026-01,istituto,106,AA20,Cuneo,433,,,,433,57,376,,,3,-3,,,,2026-01-21
+2026-01,istituto,109,AA19,Novara,156,,,,156,0,156,,,-3,3,,,,2026-01-21
+2026-01,istituto,110,AA27,Ivrea,195,,,,195,18,177,,,1,-1,,,,2026-01-21
+2026-01,istituto,113,AA13,Vercelli,229,,,,229,11,218,,,-5,5,,,,2026-01-21
+2026-01,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,71,429,,,1,-1,,,,2026-01-21
+2026-01,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,2,262,,,2,-2,,,,2026-01-21
+2026-01,istituto,140,KK14,Caltagirone,541,,,,541,167,374,,,-4,4,,,,2026-01-21
+2026-01,istituto,143,KK26,Giarre,58,,,,58,5,53,,,1,-1,,,,2026-01-21
+2026-01,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,14,153,,,7,-7,,,,2026-01-21
+2026-01,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,107,280,,,-24,24,,,,2026-01-21
+2026-01,istituto,152,KK05,Augusta,364,,,,364,23,341,,,1,-1,,,,2026-01-21
+2026-01,istituto,166,DD09,Lucca,59,,,,59,24,35,,,1,-1,,,,2026-01-21
+2026-01,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,57,306,,,1,-1,,,,2026-01-21
+2026-01,istituto,179,DD18,Terni,423,1,,,423,1,422,,1,,1,,,,2026-01-21
+2026-01,istituto,181,CC05,Belluno,86,-3,,,89,8,81,,,1,-1,,,,2026-01-21
+2026-01,istituto,182,CC18,Padova,188,,,,188,1,187,,,1,-1,,,,2026-01-21
+2026-02,nazionale,,,Italia,51268,-3,0,3,50566,4832,45734,189,-4,,,143,175,28,
+2026-02,istituto,008,EE13,Teramo,255,,,,255,3,252,,,-1,1,,,,2026-02-28
+2026-02,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,2,218,,,2,-2,,,,2026-02-28
+2026-02,istituto,014,HH20,Paola,181,,,,181,21,160,,,1,-1,,,,2026-02-28
+2026-02,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,37,645,,,20,-20,,,,2026-02-28
+2026-02,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,26,268,,,13,-13,,,,2026-02-28
+2026-02,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,19,161,,,-3,3,,,,2026-02-28
+2026-02,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",503,-3,,,503,29,474,,-3,,-3,,,,2026-02-28
+2026-02,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1611,,,,1611,299,1312,,,-1,1,,,,2026-02-28
+2026-02,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1112,,,,1112,1,1111,,,-1,1,,,,2026-02-28
+2026-02,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,1,375,,,1,-1,,,,2026-02-28
+2026-02,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,18,489,,,9,-9,,,,2026-02-28
+2026-02,istituto,045,BB30,Parma,655,,,,655,27,628,,,1,-1,,,,2026-02-28
+2026-02,istituto,052,CC26,Tolmezzo,148,,,,148,0,148,,,-1,1,,,,2026-02-28
+2026-02,istituto,053,CC10,"Udine ""Antonio Santoro""",89,,,,89,2,87,,,1,-1,,,,2026-02-28
+2026-02,istituto,054,EE06,Cassino,200,,,,200,104,96,,,-4,4,,,,2026-02-28
+2026-02,istituto,058,EE48,"Rieti ""Nuovo Complesso""",295,,,,295,6,289,,,-1,1,,,,2026-02-28
+2026-02,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,32,240,,,-4,4,,,,2026-02-28
+2026-02,istituto,064,EE29,Roma Rebibbia,445,,,,445,186,259,,,7,-7,,,,2026-02-28
+2026-02,istituto,065,EE02,Roma Regina Coeli,628,,,,628,126,502,,,-58,58,,,,2026-02-28
+2026-02,istituto,067,EE09,Viterbo,440,,,,440,36,404,,,1,-1,,,,2026-02-28
+2026-02,istituto,070,AA45,Genova Pontedecimo,96,,,,96,3,93,,,1,-1,,,,2026-02-28
+2026-02,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",223,,,,223,4,219,,,1,-1,,,,2026-02-28
+2026-02,istituto,073,AA07,La Spezia,152,,,,152,1,151,,,-4,4,,,,2026-02-28
+2026-02,istituto,077,BB17,Como,225,,,,225,0,225,,,-4,4,,,,2026-02-28
+2026-02,istituto,080,BB20,Lodi,45,,,,45,2,43,,,1,-1,,,,2026-02-28
+2026-02,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,10,36,,,10,-10,,,,2026-02-28
+2026-02,istituto,083,BB22,Monza,413,,,,413,29,384,,2,-1,3,,,,2026-02-28
+2026-02,istituto,086,BB23,Pavia,515,,,,515,5,510,,,-3,3,,,,2026-02-28
+2026-02,istituto,088,BB37,"Voghera ""Nuovo Complesso""",341,,,,341,2,339,,,1,-1,,,,2026-02-28
+2026-02,istituto,090,BB16,Busto Arsizio,240,,,,240,27,213,,,3,-3,,,,2026-02-28
+2026-02,istituto,094,EE27,Ascoli Piceno,103,,,,103,3,100,,,2,-2,,,,2026-02-28
+2026-02,istituto,098,FF12,Campobasso,106,,,,106,4,102,,,-2,2,,,,2026-02-28
+2026-02,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,0,233,,,-24,24,,,,2026-02-28
+2026-02,istituto,103,AA10,Asti,205,,,,205,3,202,,,-4,4,,,,2026-02-28
+2026-02,istituto,104,AA12,Biella,392,,,,392,0,392,,,-2,2,,,,2026-02-28
+2026-02,istituto,106,AA20,Cuneo,433,,,,433,53,380,,,-4,4,,,,2026-02-28
+2026-02,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",420,,,,420,8,412,,,-4,4,,,,2026-02-28
+2026-02,istituto,110,AA27,Ivrea,195,,,,195,20,175,,,2,-2,,,,2026-02-28
+2026-02,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,,,,1119,26,1093,,,1,-1,,,,2026-02-28
+2026-02,istituto,117,FF06,Brindisi,152,,,,152,2,150,,,-31,31,,,,2026-02-28
+2026-02,istituto,124,FF17,"Taranto ""Carmelo Magli""",500,,,,500,70,430,,,-1,1,,,,2026-02-28
+2026-02,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,29,254,,,3,-3,,,,2026-02-28
+2026-02,istituto,139,KK22,San Cataldo,135,,,,135,22,113,,,4,-4,,,,2026-02-28
+2026-02,istituto,140,KK14,Caltagirone,541,,,,541,171,370,,,4,-4,,,,2026-02-28
+2026-02,istituto,141,KK24,Catania Bicocca,136,,,,136,5,131,,,-2,2,,,,2026-02-28
+2026-02,istituto,143,KK26,Giarre,58,,,,58,13,45,,,8,-8,,,,2026-02-28
+2026-02,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,21,146,,,7,-7,,,,2026-02-28
+2026-02,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,117,270,,,10,-10,,,,2026-02-28
+2026-02,istituto,147,HH01,Messina,302,,,,302,84,218,,,2,-2,,,,2026-02-28
+2026-02,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1166,,,,1166,69,1097,,,1,-1,,,,2026-02-28
+2026-02,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,58,511,,,-3,3,,,,2026-02-28
+2026-02,istituto,157,KK03,"Trapani ""Pietro Cerulli""",555,,,,555,73,482,,,6,-6,,,,2026-02-28
+2026-02,istituto,160,DD27,Firenze Sollicciano,502,,,,502,141,361,,,-3,3,,,,2026-02-28
+2026-02,istituto,167,AA08,Massa,177,,,,177,4,173,,,2,-2,,,,2026-02-28
+2026-02,istituto,173,DD17,Siena,58,,,,58,0,58,,,-3,3,,,,2026-02-28
+2026-02,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,2,420,,,2,-2,,,,2026-02-28
+2026-02,istituto,180,AA11,Brissogne - Aosta,181,,,,181,2,179,,,-1,1,,,,2026-02-28
+2026-02,istituto,181,CC05,Belluno,86,,,,86,4,82,,-3,-4,1,,,,2026-02-28
+2026-02,istituto,182,CC18,Padova,188,,,,188,0,188,,,-1,1,,,,2026-02-28
+2026-02,istituto,186,CC19,Venezia Giudecca,112,,,,112,11,101,,,11,-11,,,,2026-02-28
+2026-02,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,13,263,,,5,-5,,,,2026-02-28
+2026-03,nazionale,,,Italia,51259,-9,5,14,50557,4688,45869,189,-9,,,72,216,135,
+2026-03,istituto,002,EE11,L'Aquila,214,-14,,,214,6,208,,-14,,-14,,,,2026-03-31
+2026-03,istituto,008,EE13,Teramo,255,,,,255,4,251,,,1,-1,,,,2026-03-31
+2026-03,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,0,220,,,-2,2,,,,2026-03-31
+2026-03,istituto,014,HH20,Paola,181,,,,181,22,159,,,1,-1,,,,2026-03-31
+2026-03,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,31,651,,,-6,6,,,,2026-03-31
+2026-03,istituto,020,HH19,"Palmi ""Filippo Salsone""",141,,,,141,2,139,,,2,-2,,,,2026-03-31
+2026-03,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,19,275,,,-7,7,,,,2026-03-31
+2026-03,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",263,,,,263,47,216,,,-34,34,,,,2026-03-31
+2026-03,istituto,028,FF08,Benevento,259,,,,259,8,251,,,-3,3,,,,2026-03-31
+2026-03,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1616,5,,,1616,301,1315,,5,2,3,,,,2026-03-31
+2026-03,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,0,376,,,-1,1,,,,2026-03-31
+2026-03,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,31,476,,,13,-13,,,,2026-03-31
+2026-03,istituto,041,BB09,Forlì,144,,,,144,12,132,,,-2,2,,,,2026-03-31
+2026-03,istituto,043,BB10,Modena,371,,,,371,24,347,,,12,-12,,,,2026-03-31
+2026-03,istituto,045,BB30,Parma,655,,,,655,30,625,,,3,-3,,,,2026-03-31
+2026-03,istituto,046,BB13,Ravenna,49,,,,49,1,48,,,1,-1,,,,2026-03-31
+2026-03,istituto,054,EE06,Cassino,200,,,,200,107,93,,,3,-3,,,,2026-03-31
+2026-03,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",517,,,,517,10,507,,,-10,10,,,,2026-03-31
+2026-03,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,37,235,,,5,-5,,,,2026-03-31
+2026-03,istituto,064,EE29,Roma Rebibbia,445,,,,445,180,265,,,-6,6,,,,2026-03-31
+2026-03,istituto,065,EE02,Roma Regina Coeli,628,,,,628,56,572,,,-70,70,,,,2026-03-31
+2026-03,istituto,067,EE09,Viterbo,440,,,,440,35,405,,,-1,1,,,,2026-03-31
+2026-03,istituto,070,AA45,Genova Pontedecimo,96,,,,96,5,91,,,2,-2,,,,2026-03-31
+2026-03,istituto,078,BB18,Cremona,394,,,,394,13,381,,,3,-3,,,,2026-03-31
+2026-03,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,0,46,,,-10,10,,,,2026-03-31
+2026-03,istituto,083,BB22,Monza,413,,,,413,30,383,,,1,-1,,,,2026-03-31
+2026-03,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,8,910,,,1,-1,,,,2026-03-31
+2026-03,istituto,086,BB23,Pavia,515,,,,515,4,511,,,-1,1,,,,2026-03-31
+2026-03,istituto,090,BB16,Busto Arsizio,240,,,,240,24,216,,,-3,3,,,,2026-03-31
+2026-03,istituto,094,EE27,Ascoli Piceno,103,,,,103,0,103,,,-3,3,,,,2026-03-31
+2026-03,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,1,232,,,1,-1,,,,2026-03-31
+2026-03,istituto,103,AA10,Asti,205,,,,205,5,200,,,2,-2,,,,2026-03-31
+2026-03,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,,,,1119,27,1092,,,1,-1,,,,2026-03-31
+2026-03,istituto,113,AA13,Vercelli,229,,,,229,9,220,,,-2,2,,,,2026-03-31
+2026-03,istituto,117,FF06,Brindisi,152,,,,152,0,152,,,-2,2,,,,2026-03-31
+2026-03,istituto,130,LL07,"Onanì ""Onanì-Mamone""",264,,,,264,54,210,,,-1,1,,,,2026-03-31
+2026-03,istituto,132,LL02,"Alghero ""Giuseppe Tomasiello""",156,,,,156,1,155,,,1,-1,,,,2026-03-31
+2026-03,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",458,,,,458,0,458,,,-2,2,,,,2026-03-31
+2026-03,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,14,269,,,-15,15,,,,2026-03-31
+2026-03,istituto,139,KK22,San Cataldo,135,,,,135,18,117,,,-4,4,,,,2026-03-31
+2026-03,istituto,141,KK24,Catania Bicocca,136,,,,136,4,132,,,-1,1,,,,2026-03-31
+2026-03,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,1,278,,,1,-1,,,,2026-03-31
+2026-03,istituto,147,HH01,Messina,302,,,,302,82,220,,,-2,2,,,,2026-03-31
+2026-03,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,49,520,,,-9,9,,,,2026-03-31
+2026-03,istituto,152,KK05,Augusta,364,,,,364,24,340,,,1,-1,,,,2026-03-31
+2026-03,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",89,,,,89,3,86,,,3,-3,,,,2026-03-31
+2026-03,istituto,160,DD27,Firenze Sollicciano,502,,,,502,136,366,,,-5,5,,,,2026-03-31
+2026-03,istituto,167,AA08,Massa,177,,,,177,2,175,,,-2,2,,,,2026-03-31
+2026-03,istituto,168,DD02,Pisa,195,,,,195,10,185,,,2,-2,,,,2026-03-31
+2026-03,istituto,171,DD16,Pistoia,76,,,,76,0,76,,,-1,1,,,,2026-03-31
+2026-03,istituto,172,DD12,San Gimignano,243,,,,243,20,223,,,-1,1,,,,2026-03-31
+2026-03,istituto,179,DD18,Terni,423,,,,423,9,414,,,8,-8,,,,2026-03-31
+2026-03,istituto,180,AA11,Brissogne - Aosta,181,,,,181,4,177,,,2,-2,,,,2026-03-31
+2026-03,istituto,186,CC19,Venezia Giudecca,112,,,,112,2,110,,,-9,9,,,,2026-03-31
+2026-03,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,12,264,,,-1,1,,,,2026-03-31
+2026-04,nazionale,,,Italia,51265,6,6,0,50563,4729,45834,189,6,,,142,101,-35,
+2026-04,istituto,003,EE12,Sulmona,523,,,,523,3,520,,,3,-3,,,,2026-04-30
+2026-04,istituto,006,EE19,Vasto,197,,,,197,2,195,,,-4,4,,,,2026-04-30
+2026-04,istituto,008,EE13,Teramo,255,,,,255,3,252,,,-1,1,,,,2026-04-30
+2026-04,istituto,012,HH12,"Castrovillari ""Rosa Sisca""",122,,,,122,20,102,,,20,-20,,,,2026-04-30
+2026-04,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,4,216,,,4,-4,,,,2026-04-30
+2026-04,istituto,015,HH41,"Rossano ""Nuovo Complesso""",263,,,,263,0,263,,,-1,1,,,,2026-04-30
+2026-04,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,32,650,,,1,-1,,,,2026-04-30
+2026-04,istituto,020,HH19,"Palmi ""Filippo Salsone""",141,,,,141,0,141,,,-2,2,,,,2026-04-30
+2026-04,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,21,273,,,2,-2,,,,2026-04-30
+2026-04,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,21,159,,,2,-2,,,,2026-04-30
+2026-04,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,131,275,,,5,-5,,,,2026-04-30
+2026-04,istituto,027,FF68,"Sant'Angelo dei Lombardi ""Famiglietti, Forgetta, Bartolo""",124,,,,124,9,115,,,9,-9,,,,2026-04-30
+2026-04,istituto,028,FF08,Benevento,259,,,,259,11,248,,,3,-3,,,,2026-04-30
+2026-04,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",563,1,,,563,111,452,,1,,1,,,,2026-04-30
+2026-04,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,34,473,,,3,-3,,,,2026-04-30
+2026-04,istituto,041,BB09,Forlì,144,,,,144,13,131,,,1,-1,,,,2026-04-30
+2026-04,istituto,043,BB10,Modena,371,,,,371,49,322,,,25,-25,,,,2026-04-30
+2026-04,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,6,408,,,5,-5,,,,2026-04-30
+2026-04,istituto,045,BB30,Parma,655,,,,655,13,642,,,-17,17,,,,2026-04-30
+2026-04,istituto,053,CC10,"Udine ""Antonio Santoro""",89,,,,89,3,86,,,1,-1,,,,2026-04-30
+2026-04,istituto,054,EE06,Cassino,200,,,,200,108,92,,,1,-1,,,,2026-04-30
+2026-04,istituto,056,EE22,Paliano,153,,,,153,7,146,,,7,-7,,,,2026-04-30
+2026-04,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,38,234,,,1,-1,,,,2026-04-30
+2026-04,istituto,064,EE29,Roma Rebibbia,445,,,,445,182,263,,,2,-2,,,,2026-04-30
+2026-04,istituto,070,AA45,Genova Pontedecimo,96,,,,96,0,96,,,-5,5,,,,2026-04-30
+2026-04,istituto,078,BB18,Cremona,394,,,,394,10,384,,,-3,3,,,,2026-04-30
+2026-04,istituto,079,BB19,Lecco,53,,,,53,2,51,,,1,-1,,,,2026-04-30
+2026-04,istituto,083,BB22,Monza,413,,,,413,1,412,,,-29,29,,,,2026-04-30
+2026-04,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,10,908,,,2,-2,,,,2026-04-30
+2026-04,istituto,085,BB21,Mantova,97,,,,97,4,93,,,4,-4,,,,2026-04-30
+2026-04,istituto,086,BB23,Pavia,515,,,,515,3,512,,,-1,1,,,,2026-04-30
+2026-04,istituto,088,BB37,"Voghera ""Nuovo Complesso""",346,5,,,346,2,344,,5,,5,,,,2026-04-30
+2026-04,istituto,090,BB16,Busto Arsizio,240,,,,240,20,220,,,-4,4,,,,2026-04-30
+2026-04,istituto,094,EE27,Ascoli Piceno,103,,,,103,1,102,,,1,-1,,,,2026-04-30
+2026-04,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,0,233,,,-1,1,,,,2026-04-30
+2026-04,istituto,103,AA10,Asti,205,,,,205,4,201,,,-1,1,,,,2026-04-30
+2026-04,istituto,106,AA20,Cuneo,433,,,,433,52,381,,,-1,1,,,,2026-04-30
+2026-04,istituto,110,AA27,Ivrea,195,,,,195,21,174,,,1,-1,,,,2026-04-30
+2026-04,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,,,,1119,30,1089,,,3,-3,,,,2026-04-30
+2026-04,istituto,112,AA14,Verbania,53,,,,53,5,48,,,5,-5,,,,2026-04-30
+2026-04,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,14,784,,,14,-14,,,,2026-04-30
+2026-04,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,1,263,,,-1,1,,,,2026-04-30
+2026-04,istituto,132,LL02,"Alghero ""Giuseppe Tomasiello""",156,,,,156,0,156,,,-1,1,,,,2026-04-30
+2026-04,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,17,266,,,3,-3,,,,2026-04-30
+2026-04,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,0,279,,,-1,1,,,,2026-04-30
+2026-04,istituto,143,KK26,Giarre,58,,,,58,15,43,,,2,-2,,,,2026-04-30
+2026-04,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,22,145,,,1,-1,,,,2026-04-30
+2026-04,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,113,274,,,-4,4,,,,2026-04-30
+2026-04,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,43,526,,,-6,6,,,,2026-04-30
+2026-04,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",95,,,,95,3,92,,,3,-3,,,,2026-04-30
+2026-04,istituto,152,KK05,Augusta,364,,,,364,23,341,,,-1,1,,,,2026-04-30
+2026-04,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",89,,,,89,0,89,,,-3,3,,,,2026-04-30
+2026-04,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,56,307,,,-1,1,,,,2026-04-30
+2026-04,istituto,179,DD18,Terni,423,,,,423,0,423,,,-9,9,,,,2026-04-30
+2026-04,istituto,180,AA11,Brissogne - Aosta,181,,,,181,3,178,,,-1,1,,,,2026-04-30
+2026-04,istituto,182,CC18,Padova,188,,,,188,6,182,,,6,-6,,,,2026-04-30
+2026-04,istituto,186,CC19,Venezia Giudecca,112,,,,112,0,112,,,-2,2,,,,2026-04-30
+2026-04,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,1,158,,,1,-1,,,,2026-04-30
+2026-04,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,11,265,,,-1,1,,,,2026-04-30
+2026-05,nazionale,,,Italia,51269,4,4,0,50567,4731,45836,189,4,,,119,117,2,
+2026-05,istituto,003,EE12,Sulmona,523,,,,523,0,523,,,-3,3,,,,2026-05-31
+2026-05,istituto,012,HH12,"Castrovillari ""Rosa Sisca""",122,,,,122,52,70,,,32,-32,,,,2026-05-31
+2026-05,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,3,217,,,-1,1,,,,2026-05-31
+2026-05,istituto,014,HH20,Paola,181,,,,181,21,160,,,-1,1,,,,2026-05-31
+2026-05,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,28,654,,,-4,4,,,,2026-05-31
+2026-05,istituto,020,HH19,"Palmi ""Filippo Salsone""",141,,,,141,21,120,,,21,-21,,,,2026-05-31
+2026-05,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,19,275,,,-2,2,,,,2026-05-31
+2026-05,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,132,274,,,1,-1,,,,2026-05-31
+2026-05,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",503,,,,503,32,471,,,3,-3,,,,2026-05-31
+2026-05,istituto,028,FF08,Benevento,259,,,,259,12,247,,,1,-1,,,,2026-05-31
+2026-05,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1616,,,,1616,260,1356,,,-41,41,,,,2026-05-31
+2026-05,istituto,039,BB03,"Bologna ""Rocco D'Amato""",507,,,,507,39,468,,,5,-5,,,,2026-05-31
+2026-05,istituto,043,BB10,Modena,371,,,,371,48,323,,,-1,1,,,,2026-05-31
+2026-05,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,2,412,,,-4,4,,,,2026-05-31
+2026-05,istituto,045,BB30,Parma,655,,,,655,4,651,,,-9,9,,,,2026-05-31
+2026-05,istituto,046,BB13,Ravenna,49,,,,49,0,49,,,-1,1,,,,2026-05-31
+2026-05,istituto,051,CC02,"Trieste ""Ernesto Mari""",150,,,,150,15,135,,,-10,10,,,,2026-05-31
+2026-05,istituto,054,EE06,Cassino,200,,,,200,111,89,,,3,-3,,,,2026-05-31
+2026-05,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",521,4,,,521,15,506,,4,5,-1,,,,2026-05-31
+2026-05,istituto,067,EE09,Viterbo,440,,,,440,44,396,,,9,-9,,,,2026-05-31
+2026-05,istituto,069,AA02,Genova Marassi,535,,,,535,1,534,,,1,-1,,,,2026-05-31
+2026-05,istituto,073,AA07,La Spezia,152,,,,152,0,152,,,-1,1,,,,2026-05-31
+2026-05,istituto,079,BB19,Lecco,53,,,,53,1,52,,,-1,1,,,,2026-05-31
+2026-05,istituto,080,BB20,Lodi,45,,,,45,4,41,,,2,-2,,,,2026-05-31
+2026-05,istituto,083,BB22,Monza,413,,,,413,4,409,,,3,-3,,,,2026-05-31
+2026-05,istituto,085,BB21,Mantova,97,,,,97,1,96,,,-3,3,,,,2026-05-31
+2026-05,istituto,088,BB37,"Voghera ""Nuovo Complesso""",346,,,,346,1,345,,,-1,1,,,,2026-05-31
+2026-05,istituto,090,BB16,Busto Arsizio,240,,,,240,23,217,,,3,-3,,,,2026-05-31
+2026-05,istituto,094,EE27,Ascoli Piceno,103,,,,103,0,103,,,-1,1,,,,2026-05-31
+2026-05,istituto,098,FF12,Campobasso,106,,,,106,3,103,,,-1,1,,,,2026-05-31
+2026-05,istituto,105,AA26,"Alba ""Giuseppe Montalto""",138,,,,138,89,49,,,-2,2,,,,2026-05-31
+2026-05,istituto,110,AA27,Ivrea,195,,,,195,20,175,,,-1,1,,,,2026-05-31
+2026-05,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,,,,1119,28,1091,,,-2,2,,,,2026-05-31
+2026-05,istituto,112,AA14,Verbania,53,,,,53,0,53,,,-5,5,,,,2026-05-31
+2026-05,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,13,785,,,-1,1,,,,2026-05-31
+2026-05,istituto,126,LL01,"Cagliari Uta ""Ettore Scalas""",561,,,,561,2,559,,,2,-2,,,,2026-05-31
+2026-05,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,3,261,,,2,-2,,,,2026-05-31
+2026-05,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",283,,,,283,19,264,,,2,-2,,,,2026-05-31
+2026-05,istituto,140,KK14,Caltagirone,541,,,,541,169,372,,,-2,2,,,,2026-05-31
+2026-05,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,3,276,,,3,-3,,,,2026-05-31
+2026-05,istituto,147,HH01,Messina,302,,,,302,90,212,,,8,-8,,,,2026-05-31
+2026-05,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1166,,,,1166,71,1095,,,2,-2,,,,2026-05-31
+2026-05,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,41,528,,,-2,2,,,,2026-05-31
+2026-05,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",89,,,,89,3,86,,,3,-3,,,,2026-05-31
+2026-05,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",334,,,,334,0,334,,,-13,13,,,,2026-05-31
+2026-05,istituto,166,DD09,Lucca,59,,,,59,22,37,,,-2,2,,,,2026-05-31
+2026-05,istituto,174,CC03,Bolzano,88,,,,88,1,87,,,1,-1,,,,2026-05-31
+2026-05,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,0,422,,,-2,2,,,,2026-05-31
+2026-05,istituto,180,AA11,Brissogne - Aosta,181,,,,181,5,176,,,2,-2,,,,2026-05-31
+2026-05,istituto,182,CC18,Padova,188,,,,188,10,178,,,4,-4,,,,2026-05-31
+2026-05,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,12,264,,,1,-1,,,,2026-05-31
+2026-06,nazionale,,,Italia,51180,-89,2,91,50478,4536,45942,189,-89,,,110,305,106,
+2026-06,istituto,008,EE13,Teramo,255,,,,255,4,251,,,1,-1,,,,2026-06-30
+2026-06,istituto,014,HH20,Paola,181,,,,181,20,161,,,-1,1,,,,2026-06-30
+2026-06,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,26,656,,,-2,2,,,,2026-06-30
+2026-06,istituto,020,HH19,"Palmi ""Filippo Salsone""",141,,,,141,22,119,,,1,-1,,,,2026-06-30
+2026-06,istituto,021,HH44,Reggio Calabria Arghillà,294,,,,294,9,285,,,-10,10,,,,2026-06-30
+2026-06,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,19,161,,,-2,2,,,,2026-06-30
+2026-06,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,130,276,,,-2,2,,,,2026-06-30
+2026-06,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",503,,,,503,29,474,,,-3,3,,,,2026-06-30
+2026-06,istituto,028,FF08,Benevento,259,,,,259,11,248,,,-1,1,,,,2026-06-30
+2026-06,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",564,1,,,564,110,454,,1,-1,2,,,,2026-06-30
+2026-06,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1616,,,,1616,259,1357,,,-1,1,,,,2026-06-30
+2026-06,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,9,367,,,9,-9,,,,2026-06-30
+2026-06,istituto,039,BB03,"Bologna ""Rocco D'Amato""",505,-2,,,505,35,470,,-2,-4,2,,,,2026-06-30
+2026-06,istituto,043,BB10,Modena,371,,,,371,0,371,,,-48,48,,,,2026-06-30
+2026-06,istituto,045,BB30,Parma,655,,,,655,6,649,,,2,-2,,,,2026-06-30
+2026-06,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,,,,292,59,233,,,1,-1,,,,2026-06-30
+2026-06,istituto,053,CC10,"Udine ""Antonio Santoro""",89,,,,89,5,84,,,2,-2,,,,2026-06-30
+2026-06,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,40,232,,,2,-2,,,,2026-06-30
+2026-06,istituto,065,EE02,Roma Regina Coeli,619,-9,,,619,56,563,,-9,,-9,,,,2026-06-30
+2026-06,istituto,077,BB17,Como,225,,,,225,2,223,,,2,-2,,,,2026-06-30
+2026-06,istituto,080,BB20,Lodi,45,,,,45,2,43,,,-2,2,,,,2026-06-30
+2026-06,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,10,36,,,10,-10,,,,2026-06-30
+2026-06,istituto,083,BB22,Monza,413,,,,413,27,386,,,23,-23,,,,2026-06-30
+2026-06,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,11,907,,,1,-1,,,,2026-06-30
+2026-06,istituto,086,BB23,Pavia,515,,,,515,0,515,,,-3,3,,,,2026-06-30
+2026-06,istituto,087,BB26,Vigevano,160,-77,,,160,11,149,,-77,-211,134,,,,2026-06-30
+2026-06,istituto,090,BB16,Busto Arsizio,240,,,,240,20,220,,,-3,3,,,,2026-06-30
+2026-06,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,4,229,,,4,-4,,,,2026-06-30
+2026-06,istituto,110,AA27,Ivrea,195,,,,195,22,173,,,2,-2,,,,2026-06-30
+2026-06,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,,,,1119,24,1095,,,-4,4,,,,2026-06-30
+2026-06,istituto,115,FF05,"Bari ""Francesco Rucci""",293,-3,,,293,35,258,,-3,1,-4,,,,2026-06-30
+2026-06,istituto,117,FF06,Brindisi,152,,,,152,1,151,,,1,-1,,,,2026-06-30
+2026-06,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,14,784,,,1,-1,,,,2026-06-30
+2026-06,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,5,259,,,2,-2,,,,2026-06-30
+2026-06,istituto,140,KK14,Caltagirone,541,,,,541,172,369,,,3,-3,,,,2026-06-30
+2026-06,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,121,266,,,8,-8,,,,2026-06-30
+2026-06,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,39,530,,,-2,2,,,,2026-06-30
+2026-06,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",96,1,,,96,3,93,,1,,1,,,,2026-06-30
+2026-06,istituto,157,KK03,"Trapani ""Pietro Cerulli""",555,,,,555,76,479,,,3,-3,,,,2026-06-30
+2026-06,istituto,160,DD27,Firenze Sollicciano,502,,,,502,161,341,,,25,-25,,,,2026-06-30
+2026-06,istituto,174,CC03,Bolzano,88,,,,88,0,88,,,-1,1,,,,2026-06-30
+2026-06,istituto,180,AA11,Brissogne - Aosta,181,,,,181,4,177,,,-1,1,,,,2026-06-30
+2026-06,istituto,182,CC18,Padova,188,,,,188,9,179,,,-1,1,,,,2026-06-30
+2026-06,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,10,266,,,-2,2,,,,2026-06-30
+2026-06,istituto,189,CC17,"Verona ""Montorio""",335,,,,335,7,328,,,6,-6,,,,2026-06-30
+2026-07,nazionale,,,Italia,51221,41,41,0,50519,4654,45865,189,41,,,283,165,-77,
+2026-07,istituto,005,EE18,Lanciano,224,1,,,224,0,224,,1,,1,,,,2026-07-31
+2026-07,istituto,013,HH04,"Cosenza ""Sergio Cosmai""",220,,,,220,0,220,,,-3,3,,,,2026-07-31
+2026-07,istituto,015,HH41,"Rossano ""Nuovo Complesso""",263,,,,263,1,262,,,1,-1,,,,2026-07-31
+2026-07,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,134,272,,,4,-4,,,,2026-07-31
+2026-07,istituto,028,FF08,Benevento,259,,,,259,12,247,,,1,-1,,,,2026-07-31
+2026-07,istituto,029,FF18,Arienzo,58,,,,58,1,57,,,1,-1,,,,2026-07-31
+2026-07,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",565,1,,,565,113,452,,1,3,-2,,,,2026-07-31
+2026-07,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1112,,,,1112,12,1100,,,11,-11,,,,2026-07-31
+2026-07,istituto,041,BB09,Forlì,144,,,,144,12,132,,,-1,1,,,,2026-07-31
+2026-07,istituto,045,BB30,Parma,655,,,,655,5,650,,,-1,1,,,,2026-07-31
+2026-07,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,,,,292,33,259,,,-26,26,,,,2026-07-31
+2026-07,istituto,054,EE06,Cassino,200,,,,200,113,87,,,2,-2,,,,2026-07-31
+2026-07,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,43,229,,,3,-3,,,,2026-07-31
+2026-07,istituto,067,EE09,Viterbo,440,,,,440,53,387,,,9,-9,,,,2026-07-31
+2026-07,istituto,069,AA02,Genova Marassi,535,,,,535,0,535,,,-1,1,,,,2026-07-31
+2026-07,istituto,076,BB43,Brescia Verziano,71,,,,71,1,70,,,1,-1,,,,2026-07-31
+2026-07,istituto,077,BB17,Como,225,,,,225,0,225,,,-2,2,,,,2026-07-31
+2026-07,istituto,079,BB19,Lecco,53,,,,53,0,53,,,-1,1,,,,2026-07-31
+2026-07,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",748,,,,46,0,46,,,-10,10,,,,2026-07-31
+2026-07,istituto,083,BB22,Monza,413,,,,413,30,383,,,3,-3,,,,2026-07-31
+2026-07,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,10,908,,,-1,1,,,,2026-07-31
+2026-07,istituto,085,BB21,Mantova,97,,,,97,3,94,,,2,-2,,,,2026-07-31
+2026-07,istituto,090,BB16,Busto Arsizio,240,,,,240,19,221,,,-1,1,,,,2026-07-31
+2026-07,istituto,092,EE04,Ancona Montacuto,256,,,,256,2,254,,,1,-1,,,,2026-07-31
+2026-07,istituto,096,EE14,Fossombrone,156,,,,156,3,153,,,3,-3,,,,2026-07-31
+2026-07,istituto,098,FF12,Campobasso,106,,,,106,1,105,,,-2,2,,,,2026-07-31
+2026-07,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,0,233,,,-4,4,,,,2026-07-31
+2026-07,istituto,102,AA04,Alessandria San Michele,269,,,,269,216,53,,,65,-65,,,,2026-07-31
+2026-07,istituto,105,AA26,"Alba ""Giuseppe Montalto""",138,,,,138,90,48,,,1,-1,,,,2026-07-31
+2026-07,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",420,,,,420,5,415,,,-3,3,,,,2026-07-31
+2026-07,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,,,,1119,21,1098,,,-3,3,,,,2026-07-31
+2026-07,istituto,113,AA13,Vercelli,229,,,,229,12,217,,,3,-3,,,,2026-07-31
+2026-07,istituto,117,FF06,Brindisi,152,,,,152,0,152,,,-1,1,,,,2026-07-31
+2026-07,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,13,785,,,-1,1,,,,2026-07-31
+2026-07,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,4,260,,,-1,1,,,,2026-07-31
+2026-07,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",458,,,,458,4,454,,,4,-4,,,,2026-07-31
+2026-07,istituto,140,KK14,Caltagirone,541,,,,541,187,354,,,15,-15,,,,2026-07-31
+2026-07,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,37,130,,,15,-15,,,,2026-07-31
+2026-07,istituto,145,KK18,Piazza Armerina,48,,,,48,0,48,,,-1,1,,,,2026-07-31
+2026-07,istituto,147,HH01,Messina,302,,,,302,87,215,,,-3,3,,,,2026-07-31
+2026-07,istituto,148,KK23,"Palermo Pagliarelli ""Antonio Lorusso""",1166,,,,1166,69,1097,,,-2,2,,,,2026-07-31
+2026-07,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,45,524,,,6,-6,,,,2026-07-31
+2026-07,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",98,2,,,98,4,94,,2,1,1,,,,2026-07-31
+2026-07,istituto,152,KK05,Augusta,364,,,,364,97,267,,,74,-74,,,,2026-07-31
+2026-07,istituto,157,KK03,"Trapani ""Pietro Cerulli""",555,,,,555,79,476,,,3,-3,,,,2026-07-31
+2026-07,istituto,160,DD27,Firenze Sollicciano,502,,,,502,204,298,,,43,-43,,,,2026-07-31
+2026-07,istituto,163,DD08,Livorno,428,37,,,428,151,277,,37,-91,128,,,,2026-07-31
+2026-07,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,1,421,,,1,-1,,,,2026-07-31
+2026-07,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,58,305,,,2,-2,,,,2026-07-31
+2026-07,istituto,177,DD23,Spoleto,456,,,,456,1,455,,,1,-1,,,,2026-07-31
+2026-07,istituto,182,CC18,Padova,188,,,,188,4,184,,,-5,5,,,,2026-07-31
+2026-07,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,0,159,,,-1,1,,,,2026-07-31
+2026-07,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,14,262,,,4,-4,,,,2026-07-31
+2026-08,nazionale,,,Italia,51220,-1,0,1,50518,4824,45694,189,-1,,,225,55,-171,
+2026-08,istituto,008,EE13,Teramo,255,,,,255,3,252,,,-1,1,,,,2026-08-31
+2026-08,istituto,011,HH02,"Potenza ""Antonio Santoro""",107,,,,107,1,106,,,1,-1,,,,2026-08-31
+2026-08,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,24,658,,,-2,2,,,,2026-08-31
+2026-08,istituto,020,HH19,"Palmi ""Filippo Salsone""",141,,,,141,25,116,,,3,-3,,,,2026-08-31
+2026-08,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,71,109,,,52,-52,,,,2026-08-31
+2026-08,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,133,273,,,-1,1,,,,2026-08-31
+2026-08,istituto,026,FF65,Lauro,50,,,,50,1,49,,,1,-1,,,,2026-08-31
+2026-08,istituto,028,FF08,Benevento,259,,,,259,27,232,,,15,-15,,,,2026-08-31
+2026-08,istituto,029,FF18,Arienzo,58,,,,58,0,58,,,-1,1,,,,2026-08-31
+2026-08,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",565,,,,565,110,455,,,-3,3,,,,2026-08-31
+2026-08,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",826,,,,826,161,665,,,11,-11,,,,2026-08-31
+2026-08,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",1112,,,,1112,16,1096,,,4,-4,,,,2026-08-31
+2026-08,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,7,369,,,-2,2,,,,2026-08-31
+2026-08,istituto,039,BB03,"Bologna ""Rocco D'Amato""",505,,,,505,50,455,,,15,-15,,,,2026-08-31
+2026-08,istituto,045,BB30,Parma,655,,,,655,11,644,,,6,-6,,,,2026-08-31
+2026-08,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,,,,292,58,234,,,25,-25,,,,2026-08-31
+2026-08,istituto,050,CC13,Pordenone,37,,,,37,2,35,,,2,-2,,,,2026-08-31
+2026-08,istituto,054,EE06,Cassino,200,,,,200,110,90,,,-3,3,,,,2026-08-31
+2026-08,istituto,055,EE07,"Frosinone ""Giuseppe Pagliei""",521,,,,521,13,508,,,-2,2,,,,2026-08-31
+2026-08,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,44,228,,,1,-1,,,,2026-08-31
+2026-08,istituto,064,EE29,Roma Rebibbia,445,,,,445,180,265,,,-2,2,,,,2026-08-31
+2026-08,istituto,076,BB43,Brescia Verziano,71,,,,71,0,71,,,-1,1,,,,2026-08-31
+2026-08,istituto,083,BB22,Monza,413,,,,413,25,388,,,-5,5,,,,2026-08-31
+2026-08,istituto,085,BB21,Mantova,97,,,,97,1,96,,,-2,2,,,,2026-08-31
+2026-08,istituto,086,BB23,Pavia,515,,,,515,1,514,,,1,-1,,,,2026-08-31
+2026-08,istituto,092,EE04,Ancona Montacuto,256,,,,256,1,255,,,-1,1,,,,2026-08-31
+2026-08,istituto,096,EE14,Fossombrone,156,,,,156,0,156,,,-3,3,,,,2026-08-31
+2026-08,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,4,229,,,4,-4,,,,2026-08-31
+2026-08,istituto,104,AA12,Biella,392,,,,392,1,391,,,1,-1,,,,2026-08-31
+2026-08,istituto,106,AA20,Cuneo,433,,,,433,54,379,,,2,-2,,,,2026-08-31
+2026-08,istituto,110,AA27,Ivrea,195,,,,195,23,172,,,1,-1,,,,2026-08-31
+2026-08,istituto,113,AA13,Vercelli,229,,,,229,11,218,,,-1,1,,,,2026-08-31
+2026-08,istituto,115,FF05,"Bari ""Francesco Rucci""",292,-1,,,292,34,258,,-1,-1,,,,,2026-08-31
+2026-08,istituto,117,FF06,Brindisi,152,,,,152,1,151,,,1,-1,,,,2026-08-31
+2026-08,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,25,773,,,12,-12,,,,2026-08-31
+2026-08,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,2,262,,,-2,2,,,,2026-08-31
+2026-08,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",458,,,,458,3,455,,,-1,1,,,,2026-08-31
+2026-08,istituto,142,KK02,Catania Piazza Lanza,279,,,,279,0,279,,,-3,3,,,,2026-08-31
+2026-08,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,40,529,,,-5,5,,,,2026-08-31
+2026-08,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",98,,,,98,0,98,,,-4,4,,,,2026-08-31
+2026-08,istituto,160,DD27,Firenze Sollicciano,502,,,,502,250,252,,,46,-46,,,,2026-08-31
+2026-08,istituto,173,DD17,Siena,58,,,,58,1,57,,,1,-1,,,,2026-08-31
+2026-08,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,0,422,,,-1,1,,,,2026-08-31
+2026-08,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,54,309,,,-4,4,,,,2026-08-31
+2026-08,istituto,179,DD18,Terni,423,,,,423,2,421,,,2,-2,,,,2026-08-31
+2026-08,istituto,180,AA11,Brissogne - Aosta,181,,,,181,10,171,,,6,-6,,,,2026-08-31
+2026-08,istituto,185,CC07,Treviso,132,,,,132,2,130,,,2,-2,,,,2026-08-31
+2026-08,istituto,186,CC19,Venezia Giudecca,112,,,,112,10,102,,,10,-10,,,,2026-08-31
+2026-08,istituto,188,CC09,"Vicenza ""Filippo Del Papa""",276,,,,276,12,264,,,-2,2,,,,2026-08-31
+2026-08,istituto,189,CC17,"Verona ""Montorio""",335,,,,335,5,330,,,-2,2,,,,2026-08-31
+2026-09,nazionale,,,Italia,51295,75,92,17,50643,4829,45814,189,125,,,93,88,120,
+2026-09,istituto,015,HH41,"Rossano ""Nuovo Complesso""",263,,,,263,0,263,,,-1,1,,,,2026-09-19
+2026-09,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,25,657,,,1,-1,,,,2026-09-19
+2026-09,istituto,021,HH44,Reggio Calabria Arghillà,290,-4,,,294,9,285,,,,,,,,2026-09-19
+2026-09,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,79,101,,,8,-8,,,,2026-09-19
+2026-09,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,141,265,,,8,-8,,,,2026-09-19
+2026-09,istituto,028,FF08,Benevento,259,,,,259,28,231,,,1,-1,,,,2026-09-19
+2026-09,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",826,,,,826,159,667,,,-2,2,,,,2026-09-19
+2026-09,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,6,370,,,-1,1,,,,2026-09-19
+2026-09,istituto,039,BB03,"Bologna ""Rocco D'Amato""",505,,,,505,53,452,,,3,-3,,,,2026-09-19
+2026-09,istituto,041,BB09,Forlì,144,,,,144,11,133,,,-1,1,,,,2026-09-19
+2026-09,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,9,405,,,7,-7,,,,2026-09-19
+2026-09,istituto,052,CC26,Tolmezzo,148,,,,148,1,147,,,1,-1,,,,2026-09-19
+2026-09,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,46,226,,,2,-2,,,,2026-09-19
+2026-09,istituto,069,AA02,Genova Marassi,535,,,,535,4,531,,,4,-4,,,,2026-09-19
+2026-09,istituto,073,AA07,La Spezia,153,1,,,152,0,152,,,,,,,,2026-09-19
+2026-09,istituto,077,BB17,Como,225,,,,225,1,224,,,1,-1,,,,2026-09-19
+2026-09,istituto,083,BB22,Monza,413,,,,413,0,413,,,-25,25,,,,2026-09-19
+2026-09,istituto,086,BB23,Pavia,515,,,,515,0,515,,,-1,1,,,,2026-09-19
+2026-09,istituto,088,BB37,"Voghera ""Nuovo Complesso""",343,-3,,,343,1,342,,-3,,-3,,,,2026-09-19
+2026-09,istituto,090,BB16,Busto Arsizio,240,,,,240,18,222,,,-1,1,,,,2026-09-19
+2026-09,istituto,092,EE04,Ancona Montacuto,256,,,,256,0,256,,,-1,1,,,,2026-09-19
+2026-09,istituto,098,FF12,Campobasso,106,,,,106,2,104,,,1,-1,,,,2026-09-19
+2026-09,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,,,,233,0,233,,,-4,4,,,,2026-09-19
+2026-09,istituto,106,AA20,Cuneo,431,-2,,,433,52,381,,,-2,2,,,,2026-09-19
+2026-09,istituto,110,AA27,Ivrea,195,,,,195,24,171,,,1,-1,,,,2026-09-19
+2026-09,istituto,113,AA13,Vercelli,229,,,,229,10,219,,,-1,1,,,,2026-09-19
+2026-09,istituto,120,FF13,Foggia,364,,,,364,57,307,,,-5,5,,,,2026-09-19
+2026-09,istituto,121,FF14,Lucera,135,,,,135,10,125,,,4,-4,,,,2026-09-19
+2026-09,istituto,123,FF34,"Lecce ""Nuovo Complesso""",798,,,,798,23,775,,,-2,2,,,,2026-09-19
+2026-09,istituto,126,LL01,"Cagliari Uta ""Ettore Scalas""",652,91,,,652,2,650,,91,,91,,,,2026-09-19
+2026-09,istituto,131,LL09,"Oristano ""Salvatore Soro""",264,,,,264,0,264,,,-2,2,,,,2026-09-19
+2026-09,istituto,139,KK22,San Cataldo,135,,,,135,34,101,,,16,-16,,,,2026-09-19
+2026-09,istituto,144,KK10,"Enna ""Luigi Bodenza""",167,,,,167,36,131,,,-1,1,,,,2026-09-19
+2026-09,istituto,146,HH08,"Barcellona Pozzo di Gotto ""Vittorio Madia""",387,,,,387,147,240,,,26,-26,,,,2026-09-19
+2026-09,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,614,38,576,,45,-2,47,,,,2026-09-19
+2026-09,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",98,,,,98,1,97,,,1,-1,,,,2026-09-19
+2026-09,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",89,,,,89,6,83,,,3,-3,,,,2026-09-19
+2026-09,istituto,157,KK03,"Trapani ""Pietro Cerulli""",555,,,,555,76,479,,,-3,3,,,,2026-09-19
+2026-09,istituto,160,DD27,Firenze Sollicciano,494,-8,,,494,225,269,,-8,-25,17,,,,2026-09-19
+2026-09,istituto,171,DD16,Pistoia,76,,,,76,1,75,,,1,-1,,,,2026-09-19
+2026-09,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,3,419,,,3,-3,,,,2026-09-19
+2026-09,istituto,182,CC18,Padova,188,,,,188,0,188,,,-4,4,,,,2026-09-19
+2026-09,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,1,158,,,1,-1,,,,2026-09-19
+2026-09,istituto,189,CC17,"Verona ""Montorio""",335,,,,335,1,334,,,-4,4,,,,2026-09-19
+2026-10,nazionale,,,Italia,51283,-12,0,12,50581,4608,45973,189,-62,,,109,330,159,
+2026-10,istituto,008,EE13,Teramo,255,,,,255,1,254,,,-2,2,,,,2026-10-31
+2026-10,istituto,011,HH02,"Potenza ""Antonio Santoro""",107,,,,107,0,107,,,-1,1,,,,2026-10-31
+2026-10,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,,,,682,23,659,,,-2,2,,,,2026-10-31
+2026-10,istituto,021,HH44,Reggio Calabria Arghillà,290,,,,290,1,289,,-4,-8,4,,,,2026-10-31
+2026-10,istituto,022,HH03,Reggio Calabria Giuseppe Panzera,180,,,,180,13,167,,,-66,66,,,,2026-10-31
+2026-10,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",406,,,,406,115,291,,,-26,26,,,,2026-10-31
+2026-10,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",503,,,,503,30,473,,,1,-1,,,,2026-10-31
+2026-10,istituto,028,FF08,Benevento,259,,,,259,26,233,,,-2,2,,,,2026-10-31
+2026-10,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",826,,,,826,179,647,,,20,-20,,,,2026-10-31
+2026-10,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1616,,,,1616,254,1362,,,-5,5,,,,2026-10-31
+2026-10,istituto,037,FF11,"Salerno ""Antonio Caputo""",376,,,,376,2,374,,,-4,4,,,,2026-10-31
+2026-10,istituto,039,BB03,"Bologna ""Rocco D'Amato""",505,,,,505,51,454,,,-2,2,,,,2026-10-31
+2026-10,istituto,040,BB08,"Ferrara ""Costantino Satta""",243,,,,243,7,236,,,7,-7,,,,2026-10-31
+2026-10,istituto,041,BB09,Forlì,144,,,,144,12,132,,,1,-1,,,,2026-10-31
+2026-10,istituto,044,BB04,"Piacenza ""San Lazzaro""",414,,,,414,10,404,,,1,-1,,,,2026-10-31
+2026-10,istituto,045,BB30,Parma,655,,,,655,10,645,,,-1,1,,,,2026-10-31
+2026-10,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",292,,,,292,60,232,,,2,-2,,,,2026-10-31
+2026-10,istituto,048,BB15,Rimini,118,,,,118,8,110,,,8,-8,,,,2026-10-31
+2026-10,istituto,050,CC13,Pordenone,37,,,,37,4,33,,,2,-2,,,,2026-10-31
+2026-10,istituto,053,CC10,"Udine ""Antonio Santoro""",89,,,,89,4,85,,,-1,1,,,,2026-10-31
+2026-10,istituto,054,EE06,Cassino,200,,,,200,113,87,,,3,-3,,,,2026-10-31
+2026-10,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",272,,,,272,42,230,,,-4,4,,,,2026-10-31
+2026-10,istituto,064,EE29,Roma Rebibbia,445,,,,445,178,267,,,-2,2,,,,2026-10-31
+2026-10,istituto,065,EE02,Roma Regina Coeli,619,,,,619,67,552,,,11,-11,,,,2026-10-31
+2026-10,istituto,067,EE09,Viterbo,440,,,,440,54,386,,,1,-1,,,,2026-10-31
+2026-10,istituto,069,AA02,Genova Marassi,535,,,,535,6,529,,,2,-2,,,,2026-10-31
+2026-10,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",223,,,,223,7,216,,,3,-3,,,,2026-10-31
+2026-10,istituto,073,AA07,La Spezia,153,,,,153,0,153,,1,,1,,,,2026-10-31
+2026-10,istituto,079,BB19,Lecco,53,,,,53,1,52,,,1,-1,,,,2026-10-31
+2026-10,istituto,083,BB22,Monza,413,,,,413,1,412,,,1,-1,,,,2026-10-31
+2026-10,istituto,084,BB39,"Opera ""Iª casa""",918,,,,918,12,906,,,2,-2,,,,2026-10-31
+2026-10,istituto,086,BB23,Pavia,515,,,,515,2,513,,,2,-2,,,,2026-10-31
+2026-10,istituto,090,BB16,Busto Arsizio,240,,,,240,17,223,,,-1,1,,,,2026-10-31
+2026-10,istituto,098,FF12,Campobasso,106,,,,106,4,102,,,2,-2,,,,2026-10-31
+2026-10,istituto,102,AA04,Alessandria San Michele,261,-8,,,261,66,195,,-8,-150,142,,,,2026-10-31
+2026-10,istituto,106,AA20,Cuneo,431,,,,431,53,378,,-2,1,-3,,,,2026-10-31
+2026-10,istituto,110,AA27,Ivrea,195,,,,195,25,170,,,1,-1,,,,2026-10-31
+2026-10,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1119,,,,1119,24,1095,,,3,-3,,,,2026-10-31
+2026-10,istituto,113,AA13,Vercelli,229,,,,229,11,218,,,1,-1,,,,2026-10-31
+2026-10,istituto,115,FF05,"Bari ""Francesco Rucci""",292,,,,292,36,256,,,2,-2,,,,2026-10-31
+2026-10,istituto,117,FF06,Brindisi,152,,,,152,0,152,,,-1,1,,,,2026-10-31
+2026-10,istituto,123,FF34,"Lecce ""Nuovo Complesso""",797,-1,,,797,23,774,,-1,,-1,,,,2026-10-31
+2026-10,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",458,,,,458,1,457,,,-2,2,,,,2026-10-31
+2026-10,istituto,140,KK14,Caltagirone,541,,,,541,184,357,,,-3,3,,,,2026-10-31
+2026-10,istituto,147,HH01,Messina,302,,,,302,82,220,,,-5,5,,,,2026-10-31
+2026-10,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",569,,,,569,24,545,,-45,-14,-31,,,,2026-10-31
+2026-10,istituto,150,KK04,"Termini Imerese ""Antonino Burrafato""",98,,,,98,0,98,,,-1,1,,,,2026-10-31
+2026-10,istituto,152,KK05,Augusta,364,,,,364,98,266,,,1,-1,,,,2026-10-31
+2026-10,istituto,156,KK12,"Favignana ""Giuseppe Barraco""",89,,,,89,3,86,,,-3,3,,,,2026-10-31
+2026-10,istituto,157,KK03,"Trapani ""Pietro Cerulli""",553,-2,,,553,73,480,,-2,-3,1,,,,2026-10-31
+2026-10,istituto,160,DD27,Firenze Sollicciano,493,-1,,,493,223,270,,-1,-2,1,,,,2026-10-31
+2026-10,istituto,168,DD02,Pisa,195,,,,195,30,165,,,20,-20,,,,2026-10-31
+2026-10,istituto,173,DD17,Siena,58,,,,58,0,58,,,-1,1,,,,2026-10-31
+2026-10,istituto,175,CC30,"Trento ""Spini di Gardolo""",422,,,,422,8,414,,,5,-5,,,,2026-10-31
+2026-10,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",363,,,,363,55,308,,,1,-1,,,,2026-10-31
+2026-10,istituto,179,DD18,Terni,423,,,,423,0,423,,,-2,2,,,,2026-10-31
+2026-10,istituto,180,AA11,Brissogne - Aosta,181,,,,181,7,174,,,-3,3,,,,2026-10-31
+2026-10,istituto,181,CC05,Belluno,86,,,,86,7,79,,,3,-3,,,,2026-10-31
+2026-10,istituto,185,CC07,Treviso,132,,,,132,0,132,,,-2,2,,,,2026-10-31
+2026-10,istituto,186,CC19,Venezia Giudecca,112,,,,112,0,112,,,-10,10,,,,2026-10-31
+2026-10,istituto,187,CC16,Venezia Santa Maria Maggiore,159,,,,159,0,159,,,-1,1,,,,2026-10-31
+2026-10,istituto,189,CC17,"Verona ""Montorio""",335,,,,335,2,333,,,1,-1,,,,2026-10-31
+2026-11,nazionale,,,Italia,,,,,50587,4591,45996,189,6,,,73,90,23,
+2026-11,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",,,,,406,102,304,,,-13,13,,,,2026-11-29
+2026-11,istituto,025,FF32,"Avellino ""Antimo Graziano Bellizzi""",,,,,503,29,474,,,-1,1,,,,2026-11-29
+2026-11,istituto,028,FF08,Benevento,,,,,259,24,235,,,-2,2,,,,2026-11-29
+2026-11,istituto,032,FF04,"Santa Maria Capua Vetere ""Francesco Uccella""",,,,,826,175,651,,,-4,4,,,,2026-11-29
+2026-11,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",,,,,1616,262,1354,,,8,-8,,,,2026-11-29
+2026-11,istituto,034,FF58,"Napoli Secondigliano ""Pasquale Mandato""",,,,,1112,19,1093,,,3,-3,,,,2026-11-29
+2026-11,istituto,037,FF11,"Salerno ""Antonio Caputo""",,,,,376,0,376,,,-2,2,,,,2026-11-29
+2026-11,istituto,039,BB03,"Bologna ""Rocco D'Amato""",,,,,505,26,479,,,-25,25,,,,2026-11-29
+2026-11,istituto,040,BB08,"Ferrara ""Costantino Satta""",,,,,243,0,243,,,-7,7,,,,2026-11-29
+2026-11,istituto,044,BB04,"Piacenza ""San Lazzaro""",,,,,414,9,405,,,-1,1,,,,2026-11-29
+2026-11,istituto,045,BB30,Parma,,,,,655,9,646,,,-1,1,,,,2026-11-29
+2026-11,istituto,046,BB13,Ravenna,,,,,55,1,54,,6,1,5,,,,2026-11-29
+2026-11,istituto,047,BB29,"Reggio Emilia ""casa circondariale e di reclusione""",,,,,292,59,233,,,-1,1,,,,2026-11-29
+2026-11,istituto,048,BB15,Rimini,,,,,118,23,95,,,15,-15,,,,2026-11-29
+2026-11,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",,,,,272,43,229,,,1,-1,,,,2026-11-29
+2026-11,istituto,070,AA45,Genova Pontedecimo,,,,,96,1,95,,,1,-1,,,,2026-11-29
+2026-11,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",,,,,223,0,223,,,-7,7,,,,2026-11-29
+2026-11,istituto,077,BB17,Como,,,,,225,0,225,,,-1,1,,,,2026-11-29
+2026-11,istituto,079,BB19,Lecco,,,,,53,0,53,,,-1,1,,,,2026-11-29
+2026-11,istituto,085,BB21,Mantova,,,,,97,6,91,,,5,-5,,,,2026-11-29
+2026-11,istituto,088,BB37,"Voghera ""Nuovo Complesso""",,,,,343,4,339,,,3,-3,,,,2026-11-29
+2026-11,istituto,090,BB16,Busto Arsizio,,,,,240,24,216,,,7,-7,,,,2026-11-29
+2026-11,istituto,104,AA12,Biella,,,,,392,0,392,,,-1,1,,,,2026-11-29
+2026-11,istituto,108,AA03,"Saluzzo ""Rodolfo Morandi""",,,,,420,4,416,,,-1,1,,,,2026-11-29
+2026-11,istituto,111,AA42,"Torino ""Lorusso Cutugno""",,,,,1119,26,1093,,,2,-2,,,,2026-11-29
+2026-11,istituto,113,AA13,Vercelli,,,,,229,9,220,,,-2,2,,,,2026-11-29
+2026-11,istituto,115,FF05,"Bari ""Francesco Rucci""",,,,,292,37,255,,,1,-1,,,,2026-11-29
+2026-11,istituto,131,LL09,"Oristano ""Salvatore Soro""",,,,,264,2,262,,,2,-2,,,,2026-11-29
+2026-11,istituto,132,LL02,"Alghero ""Giuseppe Tomasiello""",,,,,156,6,150,,,6,-6,,,,2026-11-29
+2026-11,istituto,133,LL10,"Sassari ""Giovanni Bacchiddu""",,,,,458,3,455,,,2,-2,,,,2026-11-29
+2026-11,istituto,135,KK19,"Agrigento ""Pasquale Di Lorenzo""",,,,,283,20,263,,,1,-1,,,,2026-11-29
+2026-11,istituto,144,KK10,"Enna ""Luigi Bodenza""",,,,,167,30,137,,,-6,6,,,,2026-11-29
+2026-11,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",,,,,569,20,549,,,-4,4,,,,2026-11-29
+2026-11,istituto,159,DD49,Firenze Mario Gozzini,,,,,89,19,70,,,4,-4,,,,2026-11-29
+2026-11,istituto,160,DD27,Firenze Sollicciano,,,,,493,215,278,,,-8,8,,,,2026-11-29
+2026-11,istituto,171,DD16,Pistoia,,,,,76,0,76,,,-1,1,,,,2026-11-29
+2026-11,istituto,173,DD17,Siena,,,,,58,4,54,,,4,-4,,,,2026-11-29
+2026-11,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",,,,,363,54,309,,,-1,1,,,,2026-11-29
+2026-11,istituto,189,CC17,"Verona ""Montorio""",,,,,335,9,326,,,7,-7,,,,2026-11-29
