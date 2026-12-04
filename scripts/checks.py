@@ -7,11 +7,16 @@
 - struttura delle schede: sezioni o campi nuovi o spariti tra le ultime due copie di struttura/ (avviso, non errore:
   è un segnale da guardare, non un guasto)
 - dimensioni: nessun file in git (né in arrivo nel prossimo commit) sopra 1 MB, salvo .dimensioni-ammesse (errore)
+- testi archiviati: parole chiave sui metodi di suicidio in archive/text/ (avviso, non errore). Regola del 4.12.2026:
+  i testi con dettagli sui metodi o nomi di persone morte vanno nel privato (archive/text/ di carceri-italia-redazione,
+  PDF nella release documenti-privati) e nella rassegna pubblica restano metadati, link alla fonte e file_privato.
+  I falsi positivi controllati a mano vanno in .metodi-ammessi (un file per riga, con il motivo dopo #).
 """
 from __future__ import annotations
 
 import csv
 import json
+import re
 import sys
 
 import subprocess
@@ -67,6 +72,26 @@ def file_troppo_grandi() -> list[str]:
     return out
 
 
+METODI = re.compile(r"impicca|impiccag|cappio|asfissia|inalazione di gas|bomboletta|butano|defenestra|"
+                    r"dissangua|strangola|autosoffoca|modalit[aà] (?:del suicidio|dei suicidi|di suicidio)|modalit[aà]:\s*\d",
+                    re.IGNORECASE)
+
+
+def metodi_in_archivio() -> list[str]:
+    """File di archive/text/ con parole chiave sui metodi di suicidio, esclusi quelli in .metodi-ammessi."""
+    ammessi_p = ROOT / ".metodi-ammessi"
+    ammessi = {l.split("#")[0].strip() for l in ammessi_p.read_text(encoding="utf-8").splitlines()
+               if l.split("#")[0].strip()} if ammessi_p.exists() else set()
+    out = []
+    for p in sorted((ROOT / "archive" / "text").glob("*.md")):
+        if p.name in ammessi:
+            continue
+        n = len(METODI.findall(p.read_text(encoding="utf-8", errors="ignore")))
+        if n:
+            out.append(f"{p.name} ({n})")
+    return out
+
+
 def main() -> int:
     ref = list(csv.DictReader(REF.open(encoding="utf-8")))
     chiavi = {}
@@ -118,6 +143,12 @@ def main() -> int:
     report.append(f"- file sopra 1 MB in git o in arrivo (esclusi .dimensioni-ammesse): {len(grandi) or 'nessuno'}")
     report += [f"  - ERRORE {g}" for g in grandi]
     errori += bool(grandi)
+
+    metodi = metodi_in_archivio()
+    report.append("\n## Testi archiviati\n")
+    report.append(f"- testi in archive/text/ con parole chiave sui metodi di suicidio: {len(metodi) or 'nessuno'}")
+    report += [f"  - AVVISO {m}: da controllare; se ci sono dettagli sui metodi o nomi, spostare nel privato"
+               for m in metodi]
 
     out = DATA / "checks"
     out.mkdir(parents=True, exist_ok=True)
