@@ -277,7 +277,7 @@ Le schede trasparenza dovrebbero aggiornarsi ogni giorno, e lo fanno in blocco, 
 
 ## F-003 · I posti "consegnati" e i posti nelle tabelle (candidato)
 
-**Stato**: candidato, non ancora un fatto. Aggiornato il 2026-12-04. Manca la verifica delle definizioni del DAP e una seconda fonte sui singoli istituti.
+**Stato**: candidato, non ancora un fatto. Aggiornato il 2026-12-04 (discrepanza 793/780 dettagliata; domande al DAP e bozza di accesso civico pronte, non inviate). Manca la verifica delle definizioni del DAP e una seconda fonte sui singoli istituti.
 
 Dati: `data/serie/saldo_posti.csv`, prodotto da `scripts/saldo_posti.py`.
 
@@ -312,7 +312,11 @@ Stesso periodo del Governo, 1.1.2025 - 31.3.2026:
 - Dal 1.1.2025 al 30.9.2026 il saldo dei posti disponibili è **−540**, la capienza regolamentare −17 (+308 / −325). I posti riaperti lordi sono 2.893: è l'unica grandezza vicina ai "oltre 2.000" della nota del 2.12.2026, ma nello stesso periodo se ne chiudono 3.466.
 - **Ritardo**: il MIT dichiara recuperati nel 1° trimestre 2026 230 posti per il DAP a Livorno (padiglione D) e Cagliari Uta (`doc-0073`, allegato). Nelle tabelle compaiono dopo: Livorno +37 di capienza e −91 posti non disponibili a luglio 2026; Cagliari Uta +91 di capienza a settembre 2026. In tutto circa 219 posti, con 4-6 mesi di ritardo.
 - **Vigevano**: capienza 242 fino a luglio 2025, 236 da agosto, 237 a dicembre, **160 a giugno 2026** (−77, il calo nazionale di giugno è quasi tutto qui). Nella stessa lettura i posti non disponibili passano da 222 a 11. I posti disponibili salgono da 15 a 149: per la scheda è un "recupero" di 134 posti, per la tabella è un taglio di 77 posti di capienza.
-- **Discrepanza interna del Governo**: totale del 1° trimestre 2026 793 nella tabella (MIT 273) e 780 nella sintesi dell'allegato (MIT 260) [DA CHIARIRE].
+- **Discrepanza interna del Governo** sul 1° trimestre 2026, nello stesso documento (`doc-0073`) [verificata]:
+  - **793 posti** nella tabella dei posti consegnati della risposta (pagina 8 del testo archiviato): DAP 508, DGMC 12, MIT 273, Commissario 0;
+  - **780 posti** nella sintesi dell'allegato *Prison Building Plan*, maggio 2026 (pagina 51): DAP 508, DGMC 12, MIT 260;
+  - la differenza (13 posti) è tutta nella riga del MIT. L'allegato spiega i 260: 230 per il DAP (Livorno padiglione D e Cagliari Uta) e 30 per l'istituto minorile di Rovigo. 273 è anche il dato MIT del 2025: forse un errore di copia nella tabella [ipotesi];
+  - è una delle domande al DAP [DA CHIARIRE].
 
 ### Fonti
 

@@ -97,7 +97,9 @@ della nota del 2.12 non sono stati presentati al convegno.
 - **Stato**: **verificata: il confronto della nota non è omogeneo**.
 - **Testo della nota** (Arenula70, 2.12.2026, doc-0076): "in calo rispetto ai 74 dell'anno precedente". Non dice "stesso periodo".
 - **74** è il totale dell'**intero 2025** nella serie del DAP (`data/serie/eventi_critici.csv`). Il Garante, sugli stessi applicativi del DAP, ne conta 76.
-- **Stesso periodo del 2025**: nel report del Garante sui decessi del 2025 (tabella 2, suicidi per mese, archivio `garante-report-decessi-2025`, doc-0079) i suicidi tra gennaio e novembre 2025 sono **70** [calcolato: 76 meno i 6 di dicembre].
+- **Stesso periodo del 2025**: nel report del Garante sui decessi del 2025 i suicidi tra gennaio e novembre 2025 sono **70** [calcolato: 76 meno i 6 di dicembre].
+  - Fonte: Garante nazionale, *Report sui decessi in carcere, anno 2025* (situazione al 31.12.2025), tabella 2, suicidi per mese; [PDF sul sito del Garante](https://www.garantenazionaleprivatiliberta.it/gnpl/resources/cms/documents/20253112_Report_decessi_in_Carcere_2025.pdf), letto il 4.12.2026; rassegna doc-0079.
+  - La nostra copia non è pubblica: il report descrive i metodi, quindi sta nel repository privato.
   - Il confronto omogeneo è quindi **68 contro circa 70** (−2, circa −3%), non 68 contro 74 (−6, −8%) [calcolato].
   - Il confronto mescola due fonti: 68 è un conteggio provvisorio del Ministero, 70 viene dal Garante. Tra DAP e Garante, sul 2025, ci sono 2 casi di differenza.
 - **Prossimo passo**: a gennaio 2027 il totale del 2026 (DAP e Garante). Il report del Garante a fine novembre 2026, se esce, darà lo stesso periodo con la stessa fonte.
@@ -116,11 +118,12 @@ della nota del 2.12 non sono stati presentati al convegno.
 - **Stato**: **attribuzione da correggere** (verificata sul resoconto stenografico del Senato, seduta 294 del 10.4.2025).
 - **Che cosa dice il resoconto**: "entro due anni" e "la ridurrà notevolmente" stanno nel periodo sul piano del Commissario straordinario per l'edilizia penitenziaria. Riguardano "una situazione che si è radicata nell'ambito dei decenni", cioè il sovraffollamento. Nel paragrafo successivo, sui suicidi, il ministro dice che il fenomeno "non può essere risolto né con una legge, né con l'aumento dell'edilizia carceraria".
 - Il titolo del Sole 24 Ore NT+ Diritto ("numero suicidi si ridurrà notevolmente in due anni") non corrisponde al testo del resoconto [verificata].
-- **Resta una previsione con scadenza** (circa aprile 2027), ma **sul sovraffollamento**. Da confrontare con i posti consegnati dal Commissario e con il saldo dei posti (candidato F-003). La nota del 2.12.2026 dice "oltre 2.000 posti" consegnati nella legislatura a settembre 2026 [VERIFICARE la definizione].
+- **Resta una previsione con scadenza** (circa aprile 2027), ma **sul sovraffollamento**. Da confrontare con i posti consegnati dal Commissario e con il saldo dei posti (candidato F-003, `docs/registro-fatti.md`: dal 1.1.2025 al 31.3.2026 i posti disponibili nelle schede calano di 485, mentre il Governo dichiara +798 recuperati) [calcolato]. La nota del 2.12.2026 dice "oltre 2.000 posti" consegnati nella legislatura a settembre 2026 [VERIFICARE la definizione].
 
 #### V-007 · "L'Italia è verso gli ultimi in Europa per suicidi in carcere" (15.4.2025)
 
 - **Stato**: **smentita**, anche con i dati più recenti.
+- **In breve**: l'Italia non è tra gli ultimi. È **sopra la mediana europea** (10,9 contro 7,3 suicidi ogni 10.000 detenuti, dati del 2023) ed è **11ª su 24** Paesi dell'Unione con il dato, contando dal tasso più alto [verificata per i tassi, calcolato per la posizione].
 - **SPACE I 2024** (Consiglio d'Europa, edizione del 24.9.2025, doc-0074, tabella 28: suicidi del 2023 dentro gli istituti, per 10.000 detenuti al 31.1.2024):
   - Italia: 66 suicidi, **10,9 ogni 10.000 detenuti** [verificata];
   - mediana europea: **7,3** (44 amministrazioni) [verificata]: l'Italia è sopra;
