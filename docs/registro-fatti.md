@@ -272,3 +272,81 @@ Le schede trasparenza dovrebbero aggiornarsi ogni giorno, e lo fanno in blocco, 
 - perché l'aggiornamento si è interrotto per settimane nel novembre 2024, nell'ottobre-novembre 2025, nel settembre-ottobre 2026 e nel gennaio-febbraio 2026;
 - se nei blocchi i dati sono stati comunque raccolti;
 - se il DAP pubblicherà una serie storica invece di sovrascrivere il dato ogni giorno.
+
+---
+
+## F-003 · I posti "consegnati" e i posti nelle tabelle (candidato)
+
+**Stato**: candidato, non ancora un fatto. Aggiornato il 2026-12-04. Manca la verifica delle definizioni del DAP e una seconda fonte sui singoli istituti.
+
+Dati: `data/serie/saldo_posti.csv`, prodotto da `scripts/saldo_posti.py`.
+
+### Categoria
+
+**Mondo reale**, se regge: riguarda lo spazio in cella. Se lo scarto dipende solo dalle definizioni, diventa **trasparenza**.
+
+### Stato dell'arte
+
+- **Affermazioni del Governo**:
+  - risposta al CPT, CPT/Inf (2026) 44 (`doc-0073`, pubblicata il 4.11.2026): il DAP ha "restored" 290 posti nel 2025 e 508 nel primo trimestre 2026, cioè 798 posti dal 1.1.2025 al 31.3.2026 [verificata];
+    - il testo li definisce un *positive balance* tra posti recuperati e posti diventati indisponibili nello stesso periodo;
+    - l'allegato (*Prison Building Plan*, maggio 2026) aggiunge che i 508 sono un saldo netto con i posti persi "mainly due to malicious destructions" [verificata];
+  - nota Arenula70 del 2.12.2026 (`doc-0076`): "A settembre 2026 erano già stati consegnati oltre 2.000 posti nel corso della legislatura" [verificata].
+- **Chi ne ha scritto**: non ancora cercato [VERIFICARE in rassegna: Antigone, Garante nazionale, Dalla Stella].
+
+### Test "e quindi?"
+
+Se i posti dichiarati non compaiono nelle tabelle che il Ministero stesso pubblica, il sovraffollamento è misurato su una capienza che il Governo racconta come in crescita e che i dati mostrano ferma.
+
+### Affermazione e numero (tutti [calcolato] su dati pubblicati, con il metodo sotto)
+
+Stesso periodo del Governo, 1.1.2025 - 31.3.2026:
+
+| Grandezza | 2025 | 1° trim. 2026 | Totale | Governo |
+|---|---:|---:|---:|---:|
+| Capienza regolamentare, tabelle mensili del Ministero (somma degli aumenti / delle riduzioni per istituto) | +155 / −190 | +8 / −26 | **−53** netto | — |
+| Capienza nazionale a fine periodo | 51.312 (12.2024) → 51.277 (12.2025) | → 51.259 (3.2026) | −53 | — |
+| Posti non disponibili, schede DAP (189 istituti): posti chiusi / riaperti | 2.188 / 1.593 | 306 / 469 | 2.494 / 2.062 | — |
+| **Saldo dei posti disponibili** (posti della scheda − non disponibili) | **−630** | **+145** | **−485** | **+798** (DAP) |
+
+- Dal 1.1.2025 al 30.9.2026 il saldo dei posti disponibili è **−540**, la capienza regolamentare −17 (+308 / −325). I posti riaperti lordi sono 2.893: è l'unica grandezza vicina ai "oltre 2.000" della nota del 2.12.2026, ma nello stesso periodo se ne chiudono 3.466.
+- **Ritardo**: il MIT dichiara recuperati nel 1° trimestre 2026 230 posti per il DAP a Livorno (padiglione D) e Cagliari Uta (`doc-0073`, allegato). Nelle tabelle compaiono dopo: Livorno +37 di capienza e −91 posti non disponibili a luglio 2026; Cagliari Uta +91 di capienza a settembre 2026. In tutto circa 219 posti, con 4-6 mesi di ritardo.
+- **Vigevano**: capienza 242 fino a luglio 2025, 236 da agosto, 237 a dicembre, **160 a giugno 2026** (−77, il calo nazionale di giugno è quasi tutto qui). Nella stessa lettura i posti non disponibili passano da 222 a 11. I posti disponibili salgono da 15 a 149: per la scheda è un "recupero" di 134 posti, per la tabella è un taglio di 77 posti di capienza.
+- **Discrepanza interna del Governo**: totale del 1° trimestre 2026 793 nella tabella (MIT 273) e 780 nella sintesi dell'allegato (MIT 260) [DA CHIARIRE].
+
+### Fonti
+
+- Tabelle mensili del Ministero per istituto, `data/raw/ministero/*_capienze-per-istituto.csv`, 2019-01 - 2026-10 (manca 2025-06: resta il valore di maggio).
+- Schede trasparenza DAP: storico di Dalla Stella dal 5.10.2024 e nostre copie fino al 28.11.2026.
+- `doc-0073` (risposta del Governo al CPT, pagine 7-8 e allegato a pagina 51 del testo archiviato) e `doc-0076` (nota Arenula70 del 2.12.2026).
+
+### Metodo ed etichetta
+
+- Per ogni istituto e mese: ultima tabella del mese e ultima scheda con "dati aggiornati al" entro il mese.
+- Aumenti e riduzioni, posti chiusi e riaperti sono la somma delle variazioni **mensili nette per istituto**: chi chiude e riapre nello stesso mese non si vede, quindi i lordi sono un minimo.
+- Capienza (tabelle) e posti disponibili (schede) sono due grandezze diverse e non si sommano. Le schede coprono 189 istituti (50.574 posti a luglio 2025, contro 51.276 delle tabelle).
+- Righe delle tabelle senza corrispondenza in anagrafica: Camerino e Reggio Calabria "Panzera" nel 2019, Gjadër nel 2025-2026 (F-001). Escluse.
+- [calcolato]; i dati di partenza sono [verificata] come pubblicati.
+
+### Robustezza
+
+**Media.** Le serie sono pubbliche e il calcolo è riproducibile. Ma il DAP conta i posti "recuperati con manutenzione ordinaria", e non sappiamo:
+
+- se sono posti che le schede avevano segnato come non disponibili (allora devono comparire nei "riaperti");
+- o posti mai segnati come non disponibili.
+
+### Controprova
+
+- L'elenco del DAP dei 798 posti per istituto e data: se i singoli recuperi compaiono nelle schede come posti riaperti, lo scarto è di definizione (lordo contro netto, periodo, ritardo), non di sostanza.
+- **Verifiche aperte**:
+  1. **Vigevano**: i −77 di capienza sono un taglio definitivo (sezione dismessa o riconvertita) o un ricalcolo? E il nuovo padiglione PNRR da 80 posti previsto lì c'entra? [VERIFICARE: chiedere al DAP / PRAP Lombardia; cercare in rassegna]
+  2. **"Distruzioni dolose"**: le schede non dicono perché un posto è non disponibile. Servono i dati del DAP sui posti persi per danneggiamenti, per istituto e mese [VERIFICARE: domanda FOIA o diritto di replica; la FOIA si invia a mano].
+  3. Alba: gli 80 posti annunciati "a breve" non risultano ancora: a luglio 2026 la scheda segna 90 posti non disponibili su 138.
+
+### Notiziabilità
+
+- **Nuovo**: nessun confronto pubblico tra i posti dichiarati e le tabelle del Ministero risulta finora [VERIFICARE].
+- **Sorprendente**: nel periodo in cui il Governo dichiara +798 posti, i posti disponibili nelle schede calano di 485 e la capienza regolamentare di 53.
+- **Rilevante**: la capienza è il denominatore del sovraffollamento.
+
+**Domande per il DAP** (diritto di replica): elenco dei 798 posti per istituto e data; definizione di "posto recuperato"; posti persi per danneggiamenti per istituto e mese; perché i recuperi di Livorno e Cagliari entrano nelle tabelle mesi dopo.
