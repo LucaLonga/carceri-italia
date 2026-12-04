@@ -2,7 +2,7 @@
 archive/text/<id>.md, riga in archive/manifest.csv e, se richiesto, riga nella rassegna pubblica
 (data/rassegna/documenti.csv) con ambito calcolato dal testo e temi/affermazioni [DA COMPILARE: Luca].
 
-Il documento si legge da un file locale (--file) o si scarica (--url). --url-fonte è l'indirizzo pubblico del
+Il documento (PDF o pagina HTML) si legge da un file locale (--file) o si scarica (--url). --url-fonte è l'indirizzo pubblico del
 documento o, se non è noto, della pagina che lo pubblica (scritto nel manifest e nella rassegna).
 
 Uso: python scripts/archivia_documento.py --id cpt-inf-2026-43 --file ../_materiali/x.pdf --url-fonte URL \\
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 from ambito import etichetta_documento
-from archive_sources import CAMPI as CAMPI_MANIFEST, MANIFEST, pdf_a_markdown
+from archive_sources import CAMPI as CAMPI_MANIFEST, MANIFEST, html_a_markdown, pdf_a_markdown
 from common import ARCHIVE, DATA, ROOT, get, pubblica_in_release, release_gia_caricata, scrivi_testo, sha256, today
 from istituti_nel_testo import codici_dap
 
@@ -49,10 +49,12 @@ def main() -> int:
     if any(r["sha256"] == h for r in manifest):
         print("già in archivio (stessa sha256):", next(r["id"] for r in manifest if r["sha256"] == h))
         return 0
-    dest = ARCHIVE / "files" / a.id / f"{today()}.pdf"
+    pdf = contenuto[:5] == b"%PDF-"  # altrimenti è una pagina HTML (es. circolari pubblicate come pagina)
+    dest = ARCHIVE / "files" / a.id / f"{today()}.{'pdf' if pdf else 'html'}"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(contenuto)
-    md = pdf_a_markdown(contenuto, a.url_fonte)
+    md = (pdf_a_markdown(contenuto, a.url_fonte) if pdf
+          else html_a_markdown(contenuto.decode("utf-8", errors="replace"), a.url_fonte))
     scrivi_testo(a.id, md)
     release = release_gia_caricata(h, MANIFEST) or pubblica_in_release(dest, f"{a.id}_{dest.name}")
     with MANIFEST.open("a", newline="", encoding="utf-8") as f:
