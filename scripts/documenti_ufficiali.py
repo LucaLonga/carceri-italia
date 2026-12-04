@@ -9,6 +9,10 @@ Per ogni documento nuovo di un elenco:
      documenti-AAAA-MM, testo in archive/text/<id>.md, snapshot Wayback
      (si riusa uno snapshot recente se c'è già), riga in archive/manifest.csv e in data/rassegna/documenti.csv
      con temi, affermazioni e verifica [DA COMPILARE: Luca].
+     Se il testo ha parole chiave sui metodi di suicidio (stesso controllo di checks.py, .metodi-ammessi compreso), nel
+     pubblico restano solo i metadati (URL ufficiale, sha256, Wayback) e file_privato: niente testo, niente release.
+     Copia, testo e issue "revisione" li fa il repository privato (sorveglianza/documenti_privati.py), che legge
+     le righe del manifest con esito "privato: in attesa".
 Ogni documento visto finisce in archive/documenti_visti.csv, pertinente o no.
 La prima lettura di un elenco fa da base: i documenti già presenti si annotano come "base", senza scaricarli
 (con --arretrati N si analizzano anche gli N più recenti della base).
@@ -35,6 +39,7 @@ from bs4 import BeautifulSoup
 from archive_sources import CAMPI as CAMPI_MANIFEST, MANIFEST, html_a_markdown, pdf_a_markdown, wayback
 from common import ARCHIVE, DATA, ROOT, get, pubblica_in_release, release_gia_caricata, scrivi_testo, session, sha256, today
 from ambito import ambiti, conteggi, etichetta_documento
+from checks import metodi_nel_testo
 from istituti_nel_testo import SOGLIA_DOCUMENTI, codici_dap, punteggio, riconosci
 
 ELENCHI = ARCHIVE / "elenchi_ufficiali.yml"
@@ -143,15 +148,19 @@ def conserva(doc: dict, el: dict, titolo: str, usa_wayback: bool) -> str:
     dest = ARCHIVE / "files" / fid / f"{today()}{doc['estensione']}"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(doc["contenuto"])
-    scrivi_testo(fid, doc["testo"])
     h = sha256(doc["contenuto"])
-    release = release_gia_caricata(h, MANIFEST) or pubblica_in_release(dest, f"{fid}_{dest.name}")
+    privato = metodi_nel_testo(f"{fid}.md", doc["testo"])  # regola del 4.12.2026: metodi di suicidio → privato
+    if privato:
+        release, file_privato = "", f"privato: archive/text/{fid}.md; release documenti-privati/{fid}_{dest.name}"
+    else:
+        scrivi_testo(fid, doc["testo"])
+        release, file_privato = release_gia_caricata(h, MANIFEST) or pubblica_in_release(dest, f"{fid}_{dest.name}"), ""
     snap = wayback_recente(doc["url"]) if usa_wayback else ""
     with MANIFEST.open("a", newline="", encoding="utf-8") as f:
         csv.DictWriter(f, fieldnames=CAMPI_MANIFEST).writerow({
             "data": today(), "id": fid, "url": doc["url"], "sha256": h, "dimensione": len(doc["contenuto"]),
             "file": str(dest.relative_to(ROOT)), "release_url": release, "wayback": snap,
-            "esito": "salvato (documenti_ufficiali)"})
+            "esito": f"privato: in attesa ({privato} parole chiave sui metodi)" if privato else "salvato (documenti_ufficiali)"})
     if el.get("rassegna") == "no":  # tabelle statistiche salvate per archivio (es. cruscotto settimanale): niente rassegna
         return ""
     rid = prossimo_id_rassegna()
@@ -161,7 +170,7 @@ def conserva(doc: dict, el: dict, titolo: str, usa_wayback: bool) -> str:
         csv.DictWriter(f, fieldnames=cols).writerow({
             "id": rid, "data": data_dal_documento(doc["url"], titolo), "ente_o_testata": el["ente"], "tipo": el["tipo"],
             "ambito": doc.get("ambito", ""), "titolo": titolo, "url": doc["url"], "wayback": snap if snap.startswith("https://web.archive.org/web/") else "",
-            "archivebox": "", "file_privato": "", "codici_dap": ";".join(doc["codici_dap"]),
+            "archivebox": "", "file_privato": file_privato, "codici_dap": ";".join(doc["codici_dap"]),
             "temi": DA_COMPILARE, "affermazioni": DA_COMPILARE, "verifica_dati": DA_COMPILARE, "stato_giudiziario": "",
             "nota": f"aggiunto da documenti_ufficiali.py ({el['id']}, {today()}); punteggio {doc['punteggio']}"
                     + (f"; {doc['nota_testo']}" if doc.get("nota_testo") else "")

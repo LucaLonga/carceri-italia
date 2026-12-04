@@ -77,16 +77,20 @@ METODI = re.compile(r"impicca|impiccag|cappio|asfissia|inalazione di gas|bombole
                     re.IGNORECASE)
 
 
-def metodi_in_archivio() -> list[str]:
-    """File di archive/text/ con parole chiave sui metodi di suicidio, esclusi quelli in .metodi-ammessi."""
+def metodi_nel_testo(nome_file: str, testo: str) -> int:
+    """Quante parole chiave sui metodi di suicidio ci sono nel testo; 0 se il file è in .metodi-ammessi.
+    La usa anche documenti_ufficiali.py prima di scrivere un testo nel pubblico."""
     ammessi_p = ROOT / ".metodi-ammessi"
     ammessi = {l.split("#")[0].strip() for l in ammessi_p.read_text(encoding="utf-8").splitlines()
                if l.split("#")[0].strip()} if ammessi_p.exists() else set()
+    return 0 if nome_file in ammessi else len(METODI.findall(testo))
+
+
+def metodi_in_archivio() -> list[str]:
+    """File di archive/text/ con parole chiave sui metodi di suicidio, esclusi quelli in .metodi-ammessi."""
     out = []
     for p in sorted((ROOT / "archive" / "text").glob("*.md")):
-        if p.name in ammessi:
-            continue
-        n = len(METODI.findall(p.read_text(encoding="utf-8", errors="ignore")))
+        n = metodi_nel_testo(p.name, p.read_text(encoding="utf-8", errors="ignore"))
         if n:
             out.append(f"{p.name} ({n})")
     return out
