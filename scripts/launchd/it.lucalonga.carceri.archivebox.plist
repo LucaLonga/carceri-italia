@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!-- Terza copia delle fonti con ArchiveBox, ogni lunedì alle 09:00 (dopo la raccolta delle schede).
+<!-- Terza copia delle fonti con ArchiveBox: un giro per ogni lunedì (dalle 09:00, dopo la raccolta delle schede).
+     launchd lo lancia all'avvio e ogni ora; lo script esce subito se il giro dell'ultimo lunedì è già fatto,
+     altrimenti lo fa (anche in recupero, se il Mac era spento il lunedì).
      Gira solo dal disco interno: ~/Library/Application Support/carceri-italia/archivebox_servizio.sh
      (cloni dedicati, mai il repository di lavoro). Installazione: scripts/launchd/README.md. -->
 <plist version="1.0">
@@ -12,12 +14,10 @@
     <string>/bin/bash</string>
     <string>/Users/luca/Library/Application Support/carceri-italia/archivebox_servizio.sh</string>
   </array>
-  <key>StartCalendarInterval</key>
-  <dict>
-    <key>Weekday</key><integer>1</integer>
-    <key>Hour</key><integer>9</integer>
-    <key>Minute</key><integer>0</integer>
-  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StartInterval</key>
+  <integer>3600</integer>
   <key>StandardOutPath</key>
   <string>/Users/luca/Library/Logs/carceri-archivebox.log</string>
   <key>StandardErrorPath</key>
