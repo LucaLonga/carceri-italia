@@ -1,15 +1,15 @@
 mese,livello,id,codice_dap,nome,capienza,d_capienza,capienza_aumenti,capienza_riduzioni,posti_reg_scheda,posti_non_disp,posti_disp,istituti_con_scheda,d_posti_reg_scheda,d_non_disp,d_disp,posti_chiusi,posti_riaperti,saldo_disponibili,scheda_del
-2019-01,nazionale,,,Italia,50323,,,,,,,,,,,,,,
-2019-02,nazionale,,,Italia,50295,-28,4,32,,,,,,,,,,,
+2019-01,nazionale,,,Italia,50509,,,,,,,,,,,,,,
+2019-02,nazionale,,,Italia,50481,-28,4,32,,,,,,,,,,,
 2019-02,istituto,037,FF11,"Salerno ""Antonio Caputo""",370,4,,,,,,,,,,,,,
 2019-02,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",797,-28,,,,,,,,,,,,,
 2019-02,istituto,187,CC16,Venezia Santa Maria Maggiore,159,-4,,,,,,,,,,,,,
-2019-03,nazionale,,,Italia,50287,-8,0,8,,,,,,,,,,,
+2019-03,nazionale,,,Italia,50473,-8,0,8,,,,,,,,,,,
 2019-03,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1633,-2,,,,,,,,,,,,,
 2019-03,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",234,-4,,,,,,,,,,,,,
 2019-03,istituto,082,BB01,"Milano San Vittore ""Francesco Di Cataldo""",796,-1,,,,,,,,,,,,,
 2019-03,istituto,165,DD03,"Porto Azzurro ""Pasquale De Santis""",337,-1,,,,,,,,,,,,,
-2019-04,nazionale,,,Italia,50284,-3,22,25,,,,,,,,,,,
+2019-04,nazionale,,,Italia,50470,-3,22,25,,,,,,,,,,,
 2019-04,istituto,003,EE12,Sulmona,323,19,,,,,,,,,,,,,
 2019-04,istituto,004,EE17,Chieti,78,-1,,,,,,,,,,,,,
 2019-04,istituto,062,EE01,"Roma Rebibbia Nuovo Complesso ""Raffaele Cinotti""",1161,-6,,,,,,,,,,,,,
@@ -18,7 +18,7 @@ mese,livello,id,codice_dap,nome,capienza,d_capienza,capienza_aumenti,capienza_ri
 2019-04,istituto,137,KK09,Caltanissetta,178,-3,,,,,,,,,,,,,
 2019-04,istituto,157,KK03,"Trapani ""Pietro Cerulli""",554,-10,,,,,,,,,,,,,
 2019-04,istituto,177,DD23,Spoleto,449,-5,,,,,,,,,,,,,
-2019-05,nazionale,,,Italia,50301,17,39,22,,,,,,,,,,,
+2019-05,nazionale,,,Italia,50487,17,39,22,,,,,,,,,,,
 2019-05,istituto,030,FF03,"Aversa ""Filippo Saporito""",273,-3,,,,,,,,,,,,,
 2019-05,istituto,031,FF29,"Carinola ""Gian Battista Novelli""",557,-2,,,,,,,,,,,,,
 2019-05,istituto,042,BB07,Castelfranco Emilia,221,2,,,,,,,,,,,,,
@@ -29,17 +29,17 @@ mese,livello,id,codice_dap,nome,capienza,d_capienza,capienza_aumenti,capienza_ri
 2019-05,istituto,101,AA48,"Alessandria Cantiello, Gaeta",233,-4,,,,,,,,,,,,,
 2019-05,istituto,149,KK01,"Palermo Ucciardone ""Calogero Di Bona""",571,4,,,,,,,,,,,,,
 2019-05,istituto,182,CC18,Padova,171,24,,,,,,,,,,,,,
-2019-06,nazionale,,,Italia,50269,-32,2,34,,,,,,,,,,,
+2019-06,nazionale,,,Italia,50455,-32,2,34,,,,,,,,,,,
 2019-06,istituto,033,FF01,"Napoli Poggioreale ""Giuseppe Salvia""",1635,2,,,,,,,,,,,,,
 2019-06,istituto,053,CC10,"Udine ""Antonio Santoro""",90,-3,,,,,,,,,,,,,
 2019-06,istituto,069,AA02,Genova Marassi,525,-27,,,,,,,,,,,,,
 2019-06,istituto,168,DD02,Pisa,205,-1,,,,,,,,,,,,,
 2019-06,istituto,170,DD43,Prato,589,-3,,,,,,,,,,,,,
-2019-07,nazionale,,,Italia,50294,25,26,1,,,,,,,,,,,
+2019-07,nazionale,,,Italia,50480,25,26,1,,,,,,,,,,,
 2019-07,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",682,-1,,,,,,,,,,,,,
 2019-07,istituto,037,FF11,"Salerno ""Antonio Caputo""",394,24,,,,,,,,,,,,,
 2019-07,istituto,051,CC02,"Trieste ""Ernesto Mari""",145,2,,,,,,,,,,,,,
-2019-08,nazionale,,,Italia,50283,-11,1,12,,,,,,,,,,,
+2019-08,nazionale,,,Italia,50469,-11,1,12,,,,,,,,,,,
 2019-08,istituto,020,HH19,"Palmi ""Filippo Salsone""",139,1,,,,,,,,,,,,,
 2019-08,istituto,048,BB15,Rimini,118,-3,,,,,,,,,,,,,
 2019-08,istituto,111,AA42,"Torino ""Lorusso Cutugno""",1061,-1,,,,,,,,,,,,,
@@ -2000,3 +2000,28 @@ mese,livello,id,codice_dap,nome,capienza,d_capienza,capienza_aumenti,capienza_ri
 2026-11,istituto,173,DD17,Siena,,,,,58,4,54,,,4,-4,,,,2026-11-29
 2026-11,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",,,,,363,54,309,,,-1,1,,,,2026-11-29
 2026-11,istituto,189,CC17,"Verona ""Montorio""",,,,,335,9,326,,,7,-7,,,,2026-11-29
+2026-12,nazionale,,,Italia,,,,,50635,4492,46143,189,48,,,46,145,147,
+2026-12,istituto,016,HH11,"Catanzaro ""Ugo Caridi""",,,,,682,22,660,,,-1,1,,,,2026-12-06
+2026-12,istituto,023,HH07,"Vibo Valentia ""Nuovo Complesso""",,,,,406,103,303,,,1,-1,,,,2026-12-06
+2026-12,istituto,024,FF30,"Ariano Irpino ""Pasquale Campanello""",,,,,263,12,251,,,-35,35,,,,2026-12-06
+2026-12,istituto,027,FF68,"Sant'Angelo dei Lombardi ""Famiglietti, Forgetta, Bartolo""",,,,,124,14,110,,,5,-5,,,,2026-12-06
+2026-12,istituto,028,FF08,Benevento,,,,,259,22,237,,,-2,2,,,,2026-12-06
+2026-12,istituto,050,CC13,Pordenone,,,,,37,2,35,,,-2,2,,,,2026-12-06
+2026-12,istituto,061,EE28,"Roma Rebibbia femminile ""Germana Stefanini""",,,,,272,47,225,,,4,-4,,,,2026-12-06
+2026-12,istituto,072,AA16,"Sanremo ""Nuovo Complesso""",,,,,223,1,222,,,1,-1,,,,2026-12-06
+2026-12,istituto,080,BB20,Lodi,,,,,45,1,44,,,-1,1,,,,2026-12-06
+2026-12,istituto,083,BB22,Monza,,,,,413,0,413,,,-1,1,,,,2026-12-06
+2026-12,istituto,105,AA26,"Alba ""Giuseppe Montalto""",,,,,145,1,144,,7,-89,96,,,,2026-12-06
+2026-12,istituto,106,AA20,Cuneo,,,,,431,52,379,,,-1,1,,,,2026-12-06
+2026-12,istituto,110,AA27,Ivrea,,,,,195,23,172,,,-2,2,,,,2026-12-06
+2026-12,istituto,111,AA42,"Torino ""Lorusso Cutugno""",,,,,1119,24,1095,,,-2,2,,,,2026-12-06
+2026-12,istituto,115,FF05,"Bari ""Francesco Rucci""",,,,,292,36,256,,,-1,1,,,,2026-12-06
+2026-12,istituto,124,FF17,"Taranto ""Carmelo Magli""",,,,,500,71,429,,,1,-1,,,,2026-12-06
+2026-12,istituto,157,KK03,"Trapani ""Pietro Cerulli""",,,,,553,78,475,,,5,-5,,,,2026-12-06
+2026-12,istituto,160,DD27,Firenze Sollicciano,,,,,493,216,277,,,1,-1,,,,2026-12-06
+2026-12,istituto,163,DD08,Livorno,,,,,469,177,292,,41,26,15,,,,2026-12-06
+2026-12,istituto,175,CC30,"Trento ""Spini di Gardolo""",,,,,422,5,417,,,-3,3,,,,2026-12-06
+2026-12,istituto,176,DD55,"Perugia ""Nuovo complesso penitenziario Capanne""",,,,,363,55,308,,,1,-1,,,,2026-12-06
+2026-12,istituto,181,CC05,Belluno,,,,,86,4,82,,,-3,3,,,,2026-12-06
+2026-12,istituto,187,CC16,Venezia Santa Maria Maggiore,,,,,159,1,158,,,1,-1,,,,2026-12-06
+2026-12,istituto,189,CC17,"Verona ""Montorio""",,,,,335,7,328,,,-2,2,,,,2026-12-06
