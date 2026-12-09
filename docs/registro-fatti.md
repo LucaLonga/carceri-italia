@@ -22,7 +22,7 @@ Campi di ogni voce (§6 del piano, aggiornato il 3.12.2026):
 
 ## F-001 · Gjadër nelle statistiche del Ministero
 
-**Stato**: aperta (in attesa del diritto di replica al DAP), aggiornata il 2026-12-03 (decreto istitutivo trovato). Scheda completa: [`docs/schede/gjader.md`](schede/gjader.md).
+**Stato**: **archiviata** il 2026-12-09 (decisione di Luca): falsa pista per l'inchiesta. Gjadër compare nelle tabelle per le vicende già ampiamente coperte dall'informazione, e l'Atlante della Sicurezza ha già segnalato l'anomalia. Restano le osservazioni qui sotto. **Si riapre solo se** la riga ricompare nelle tabelle o nelle schede con presenze diverse da zero o fuori scala, o se cambia la capienza conteggiata. (Prima: aperta, in attesa del diritto di replica al DAP, aggiornata il 2026-12-03.) Scheda completa: [`docs/schede/gjader.md`](schede/gjader.md).
 
 ### Categoria
 
@@ -37,6 +37,7 @@ Campi di ogni voce (§6 del piano, aggiornato il 3.12.2026):
   - il Garante (Relazioni 2024 e 2025) e la Relazione sull'amministrazione della giustizia 2025 parlano della "struttura penitenziaria/detentiva" e del personale;
   - la mappa di SOS Patto elenca Gjadër tra i luoghi di detenzione dei migranti.
   - Nessun articolo trovato sulla riga nelle tabelle mensili del DAP [VERIFICARE in rassegna stampa].
+  - **Atlante della Sicurezza** (Jacopo Ottaviani, scheda "Carcere per carcere", aggiornata il 9.12.2026) segnala Gjadër tra gli istituti di Roma, con zero detenuti e conteggiato nella capienza nazionale: il fatto è già pubblico (notiziabilità: non nuovo).
 
 ### Test "e quindi?"
 
